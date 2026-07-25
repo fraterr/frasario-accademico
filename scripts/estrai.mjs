@@ -1,8 +1,12 @@
-// Estrae dal corpus i candidati fraseologici. Due passaggi complementari:
-//   1. n-grammi frequenti di 4–8 parole, indipendenti da qualsiasi lista —
-//      pescano le formule multi-parola a struttura fissa;
-//   2. i candidati che contengono un marcatore discorsivo noto vengono
-//      etichettati, perché sono i più probabili portatori di funzione retorica.
+// Estrae dal corpus i candidati fraseologici. Tre passaggi complementari,
+// tutti con lo stesso cancello (≥ --min articoli distinti):
+//   A. n-grammi contigui di 4–8 parole → connettivi fissi
+//      (con etichetta sui marcatori discorsivi noti);
+//   B. firme lessicali da data/firme.json → impalcature proposte a mano,
+//      con flessioni e sinonimi negli slot, attestate meccanicamente;
+//   C. skip-gram (1–2 posizioni libere) scoperti dal corpus → le formule
+//      che nessuno pensa di cercare. È il passaggio che impedisce al
+//      progetto di confermare soltanto le attese di chi lo cura.
 //
 // Il ranking è per NUMERO DI ARTICOLI DISTINTI, mai per frequenza grezza:
 // dodici occorrenze nello stesso articolo sono un tic d'autore, non evidenza.
@@ -293,3 +297,150 @@ stampa(
   candidati.filter(c => c.apertura >= 0.4 && c.articoli >= MIN_ARTICOLI + 2),
   'Aperture di frase (≥40% delle occorrenze a inizio frase)', 30
 );
+
+// ===========================================================================
+// Passaggio B — firme lessicali (data/firme.json)
+// ===========================================================================
+
+const percorsoFirme = join(RADICE, 'data', 'firme.json');
+if (existsSync(percorsoFirme)) {
+  const { firme } = JSON.parse(readFileSync(percorsoFirme, 'utf8'));
+  const esiti = [];
+  for (const firma of firme) {
+    const rePiena = new RegExp(firma.piena, 'i');
+    const reParz = firma.parziale ? new RegExp(firma.parziale, 'i') : null;
+    const articoli = new Map(); // chiave -> conteggio (piena)
+    const parzialiArt = new Set();
+    const esempi = [];
+    for (const doc of documenti) {
+      let n = 0;
+      for (const frase of doc.frasi) {
+        if (rePiena.test(frase.originale)) {
+          n++;
+          if (esempi.length < 4 && !esempi.some(e => e.articolo === doc.chiave)) {
+            esempi.push({ articolo: doc.chiave, frase: frase.originale });
+          }
+        } else if (reParz && reParz.test(frase.originale)) {
+          parzialiArt.add(doc.chiave);
+        }
+      }
+      if (n > 0) articoli.set(doc.chiave, n);
+    }
+    const riviste = [...new Set([...articoli.keys()].map(c => c.split('/')[0]))].sort();
+    const valutazione = valutaGenerico(riviste.map(r => ({ rivista: r })));
+    esiti.push({
+      tipo: 'firma',
+      funzione: firma.funzione,
+      nome: firma.nome,
+      piena: firma.piena,
+      articoli: articoli.size,
+      articoli_parziale: parzialiArt.size,
+      riviste,
+      ambiti: valutazione.ambiti,
+      generico_ammesso: valutazione.genericoAmmesso,
+      per_articolo: Object.fromEntries(articoli),
+      esempi: esempi.map(e => {
+        const m = metadati.get(e.articolo);
+        return { articolo: e.articolo, anno: m?.anno ?? null, url: m?.url ?? null, frase: e.frase };
+      }),
+    });
+  }
+  esiti.sort((a, b) => a.funzione.localeCompare(b.funzione) || b.articoli - a.articoli);
+  writeFileSync(join(dirOut, 'firme.jsonl'), esiti.map(e => JSON.stringify(e)).join('\n') + '\n', 'utf8');
+
+  const sopra = esiti.filter(e => e.articoli >= MIN_ARTICOLI);
+  console.log(`--- Passaggio B: ${esiti.length} firme sondate, ${sopra.length} attestate (≥${MIN_ARTICOLI} art.) → firme.jsonl ---`);
+  for (const e of esiti) {
+    const spia = e.generico_ammesso ? 'G' : e.ambiti.map(a => a[0]).join('') || '?';
+    const esito = e.articoli >= MIN_ARTICOLI ? ' ' : '✗';
+    console.log(`  ${esito} ${String(e.articoli).padStart(3)} art. ${e.riviste.length} riv. [${spia}] ${e.funzione} · ${e.nome}`);
+  }
+  console.log('');
+}
+
+// ===========================================================================
+// Passaggio C — skip-gram: sequenze con 1–2 posizioni libere, scoperte dal
+// corpus. Un pattern vale solo se le posizioni libere variano davvero:
+// almeno 3 riempimenti diversi, nessuno sopra il 90% delle occorrenze
+// (sennò è un n-gramma contiguo travestito, già colto dal passaggio A).
+// ===========================================================================
+
+// fianchi: solo bigrammi frequenti, per non far esplodere la memoria
+const SOGLIA_FIANCO = 5;
+const dfBigrammi = new Map();
+for (const doc of documenti) {
+  const visti = new Set();
+  for (const frase of doc.frasi) {
+    const t = frase.tokens;
+    for (let i = 0; i + 2 <= t.length; i++) {
+      const b = `${t[i]} ${t[i + 1]}`;
+      if (!visti.has(b)) { visti.add(b); dfBigrammi.set(b, (dfBigrammi.get(b) ?? 0) + 1); }
+    }
+  }
+}
+const fianchi = new Set();
+for (const [b, df] of dfBigrammi) if (df >= SOGLIA_FIANCO) fianchi.add(b);
+dfBigrammi.clear();
+
+const contenuto = tok => !GRAMMATICALI.has(tok) && tok.length >= 3;
+
+const skip = new Map(); // pattern -> {articoli: Map, riempimenti: Map, esempi: Map}
+for (const doc of documenti) {
+  for (const frase of doc.frasi) {
+    const t = frase.tokens;
+    for (let i = 0; i + 4 <= t.length; i++) {
+      const A = `${t[i]} ${t[i + 1]}`;
+      if (!fianchi.has(A)) continue;
+      for (let g = 1; g <= 2; g++) {
+        const j = i + 2 + g;
+        if (j + 2 > t.length) continue;
+        const B = `${t[j]} ${t[j + 1]}`;
+        if (!fianchi.has(B)) continue;
+        // almeno una parola piena fra i termini fissi, o è rumore grammaticale
+        if (![t[i], t[i + 1], t[j], t[j + 1]].some(contenuto)) continue;
+        const pattern = `${A} ${'_ '.repeat(g)}${B}`;
+        const riempimento = t.slice(i + 2, j).join(' ');
+        let v = skip.get(pattern);
+        if (!v) skip.set(pattern, v = { articoli: new Map(), riempimenti: new Map(), esempi: new Map() });
+        v.articoli.set(doc.chiave, (v.articoli.get(doc.chiave) ?? 0) + 1);
+        v.riempimenti.set(riempimento, (v.riempimenti.get(riempimento) ?? 0) + 1);
+        if (v.esempi.size < 3 && !v.esempi.has(doc.chiave)) v.esempi.set(doc.chiave, frase.originale);
+      }
+    }
+  }
+}
+
+const skipCandidati = [];
+for (const [pattern, v] of skip) {
+  if (v.articoli.size < MIN_ARTICOLI) continue;
+  if (v.riempimenti.size < 3) continue; // senza variazione non è uno skip-gram
+  const totale = [...v.riempimenti.values()].reduce((a, b) => a + b, 0);
+  const dominante = Math.max(...v.riempimenti.values());
+  if (dominante / totale >= 0.9) continue; // n-gramma contiguo travestito
+  const riviste = [...new Set([...v.articoli.keys()].map(c => c.split('/')[0]))].sort();
+  const valutazione = valutaGenerico(riviste.map(r => ({ rivista: r })));
+  skipCandidati.push({
+    tipo: 'skipgram',
+    pattern,
+    articoli: v.articoli.size,
+    riviste,
+    ambiti: valutazione.ambiti,
+    generico_ammesso: valutazione.genericoAmmesso,
+    riempimenti_distinti: v.riempimenti.size,
+    riempimenti: Object.fromEntries([...v.riempimenti].sort((a, b) => b[1] - a[1]).slice(0, 6)),
+    per_articolo: Object.fromEntries(v.articoli),
+    esempi: [...v.esempi].map(([chiave, frase]) => {
+      const m = metadati.get(chiave);
+      return { articolo: chiave, anno: m?.anno ?? null, url: m?.url ?? null, frase };
+    }),
+  });
+}
+skipCandidati.sort((a, b) => b.articoli - a.articoli || b.riempimenti_distinti - a.riempimenti_distinti);
+writeFileSync(join(dirOut, 'skipgrammi.jsonl'), skipCandidati.map(c => JSON.stringify(c)).join('\n') + '\n', 'utf8');
+
+console.log(`--- Passaggio C: ${skipCandidati.length} skip-gram sopra soglia (≥${MIN_ARTICOLI} art., ≥3 riempimenti, nessuno ≥90%) → skipgrammi.jsonl ---`);
+for (const c of skipCandidati.slice(0, 30)) {
+  const spia = c.generico_ammesso ? 'G' : c.ambiti.map(a => a[0]).join('') || '?';
+  const riemp = Object.entries(c.riempimenti).slice(0, 3).map(([r, n]) => `${r}(${n})`).join(', ');
+  console.log(`  ${String(c.articoli).padStart(3)} art. ${c.riviste.length} riv. [${spia}] ${c.pattern}  ← ${riemp}`);
+}
