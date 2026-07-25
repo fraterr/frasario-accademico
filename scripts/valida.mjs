@@ -5,7 +5,7 @@
 // uno schema JSON da solo non può esprimerli comunque.
 // Esce con codice 1 al primo insieme di errori trovato; la CI lo esegue a ogni push.
 
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -13,7 +13,12 @@ const RADICE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIR_FRASI = join(RADICE, 'data', 'frasi');
 const MAX_FUNZIONI_TASSONOMIA = 45;
 
+const leggiJson = (percorso, fallback) =>
+  existsSync(percorso) ? JSON.parse(readFileSync(percorso, 'utf8')) : fallback;
+
 const tassonomia = JSON.parse(readFileSync(join(RADICE, 'data', 'tassonomia.json'), 'utf8'));
+const provenienza = leggiJson(join(RADICE, 'data', 'provenienza.json'), {});
+const dismessi = new Set(leggiJson(join(RADICE, 'data', 'id-dismessi.json'), []));
 
 const errori = [];
 const errore = (file, rif, msg) => errori.push(`${file} · ${rif}: ${msg}`);
@@ -118,6 +123,7 @@ for (const macro of tassonomia.macroaree) {
       }
       if (idVisti.has(frase.id)) errore(nome, rif, `id duplicato (già presente in ${idVisti.get(frase.id)})`);
       else idVisti.set(frase.id, nome);
+      if (dismessi.has(frase.id)) errore(nome, rif, 'id dismesso: un id scartato non si riusa mai');
     } else if ('id' in frase) {
       errore(nome, rif, 'id deve essere una stringa');
     }
@@ -196,7 +202,36 @@ for (const macro of tassonomia.macroaree) {
     if ('stato' in frase && !statiValidi.has(frase.stato)) {
       errore(nome, rif, `stato "${frase.stato}" non valido (bozza | verificata)`);
     }
+    if (frase.stato === 'verificata' && typeof frase.id === 'string') {
+      const occ = provenienza[frase.id];
+      if (!Array.isArray(occ) || occ.length === 0) {
+        errore(nome, rif, 'frase verificata senza occorrenze in data/provenienza.json');
+      }
+    }
   });
+}
+
+// --- registro di provenienza -------------------------------------------------
+
+for (const [id, occ] of Object.entries(provenienza)) {
+  if (!idVisti.has(id) && !dismessi.has(id)) {
+    errore('provenienza.json', id, 'id inesistente (né in uso né dismesso)');
+  }
+  if (!Array.isArray(occ) || occ.length === 0) {
+    errore('provenienza.json', id, 'ogni voce deve essere un array non vuoto di occorrenze');
+    continue;
+  }
+  for (const o of occ) {
+    if (typeof o !== 'object' || o === null || typeof o.rivista !== 'string' || o.rivista.trim() === '' || !Number.isInteger(o.anno)) {
+      errore('provenienza.json', id, 'ogni occorrenza richiede "rivista" (stringa) e "anno" (intero)');
+      continue;
+    }
+    for (const campo of Object.keys(o)) {
+      if (!['rivista', 'anno', 'url', 'nota'].includes(campo)) {
+        errore('provenienza.json', id, `campo sconosciuto "${campo}" in un'occorrenza`);
+      }
+    }
+  }
 }
 
 // --- esito ------------------------------------------------------------------

@@ -49,7 +49,8 @@ E i requisiti tecnici:
       macroarea giusta, senza riusare id dismessi;
 - [ ] ogni segnaposto `{X}` dichiarato in `variabili` con una descrizione;
 - [ ] `stato: "bozza"` per le frasi nuove (la promozione a `verificata` è un
-      passaggio separato);
+      passaggio separato e richiede occorrenze documentate in
+      `data/provenienza.json`: rivista, anno, url);
 - [ ] `node scripts/valida.mjs` passa;
 - [ ] `node scripts/costruisci.mjs` eseguito e `data/frasario.json` aggiornato
       incluso nel PR.
