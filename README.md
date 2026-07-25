@@ -1,0 +1,105 @@
+# Frasario accademico italiano
+
+Una raccolta strutturata e aperta di formule fraseologiche dell'italiano
+accademico, organizzate per **funzione retorica**: come si segnala una lacuna
+nella letteratura, come si attenua una conclusione, come si introduce
+un'obiezione. Per intento è l'equivalente italiano dell'Academic Phrasebank
+dell'Università di Manchester — ma è costruito da zero su italiano accademico
+reale, non tradotto dall'inglese.
+
+Chi scrive una tesi o un articolo ha le idee; quello che spesso manca è il
+repertorio per incastonarle. Le guide universitarie italiane coprono le norme
+redazionali e non toccano la lingua: questo progetto copre la lingua.
+
+**Stato del progetto**: in costruzione. Le fondamenta del dato (schema,
+tassonomia, validazione, CI) sono pronte; le frasi presenti sono esempi in
+`bozza` che servono a esercitare la validazione. Il primo nucleo curato e il
+sito di consultazione arrivano nelle prossime fasi.
+
+## Il dataset è il progetto
+
+Il valore sta nei dati, non nel sito: il sito è una maschera di consultazione
+sopra un file JSON. L'intero dataset — frasi, tassonomia, note d'uso — è in
+[`data/frasario.json`](data/frasario.json), un unico file autodescrittivo,
+scaricabile e riutilizzabile sotto licenza [CC BY-SA 4.0](LICENSE-DATI.md).
+
+Tre righe per usarlo:
+
+```js
+const { frasi } = JSON.parse(fs.readFileSync('data/frasario.json', 'utf8'));
+const lacune = frasi.filter(f => f.funzione.includes('segnalare-lacuna'));
+lacune.forEach(f => console.log(f.testo));
+```
+
+## Com'è fatta una frase
+
+```json
+{
+  "id": "let-lacuna-001",
+  "testo": "La letteratura si è finora concentrata su {X}, mentre {Y} è rimasto ai margini dell'indagine.",
+  "variabili": [
+    { "nome": "X", "descrizione": "oggetto già studiato" },
+    { "nome": "Y", "descrizione": "oggetto trascurato" }
+  ],
+  "funzione": ["segnalare-lacuna"],
+  "sezione": ["introduzione", "stato-arte"],
+  "ambito": ["generico"],
+  "tipo_testo": ["articolo", "tesi", "progetto-ricerca"],
+  "registro": "formale-standard",
+  "note": "Efficace se {Y} è poi l'oggetto dichiarato del lavoro.",
+  "varianti": ["Se la ricerca su {X} è ormai consolidata, {Y} non ha ricevuto pari attenzione."],
+  "stato": "verificata"
+}
+```
+
+Il formato è documentato in [`data/schema.json`](data/schema.json); i valori
+ammessi per funzione, sezione, ambito e tipo di testo sono definiti in
+[`data/tassonomia.json`](data/tassonomia.json) (8 macroaree, 44 funzioni).
+Il campo `note` — quando usare la formula, quando no, quale errore evita — è
+la parte che distingue la raccolta da una lista di frasi.
+
+## Struttura del repository
+
+```
+data/
+  schema.json        formato della frase (JSON Schema, documentazione)
+  tassonomia.json    funzioni, ambiti, sezioni, registri
+  frasi/*.json       i sorgenti, un file per macroarea
+  frasario.json      GENERATO da scripts/costruisci.mjs — mai a mano
+scripts/
+  valida.mjs         valida i sorgenti contro schema e tassonomia
+  costruisci.mjs     unisce i sorgenti in frasario.json
+  statistiche.mjs    copertura per funzione, ambito, sezione
+sito/                il sito statico di consultazione (in arrivo)
+```
+
+## Comandi
+
+```bash
+node scripts/valida.mjs       # controlla i sorgenti; esce con errore se qualcosa non torna
+node scripts/costruisci.mjs   # rigenera data/frasario.json
+node scripts/statistiche.mjs  # mostra la copertura del dataset
+```
+
+Nessuna dipendenza da installare: basta Node ≥ 18. La CI esegue validazione e
+build a ogni push e verifica che `frasario.json` sia allineato ai sorgenti.
+
+## Da dove vengono le frasi
+
+Da italiano accademico reale, pubblicato e ad accesso aperto (archivi IRIS,
+riviste OJS italiane, DOAJ). Mai tradotte da risorse protette, mai generate in
+blocco da un modello linguistico: l'automazione può proporre candidati in
+`bozza`, ma solo la curatela umana promuove una frase a `verificata`.
+I criteri di ammissione sono in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Contribuire
+
+Solo via pull request — niente moduli web. La procedura, i criteri e due
+esempi (una PR ben fatta e una da rifiutare) sono in
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licenze
+
+- **Dati** (`data/`): [CC BY-SA 4.0](LICENSE-DATI.md) — chi arricchisce la
+  raccolta la restituisce.
+- **Codice**: [MIT](LICENSE-CODICE.md).
