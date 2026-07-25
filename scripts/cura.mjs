@@ -16,6 +16,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import readline from 'node:readline/promises';
 import { stdin, stdout } from 'node:process';
+import { valutaGenerico } from './riviste.mjs';
 
 const RADICE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PERCORSO_PROVENIENZA = join(RADICE, 'data', 'provenienza.json');
@@ -64,9 +65,40 @@ function mostra(f, posizione) {
   if (occ?.length) {
     console.log(`  provenienza (${occ.length} occorrenz${occ.length === 1 ? 'a' : 'e'}): ` +
       occ.map(o => `${o.rivista} ${o.anno}`).join('; '));
+    const v = valutaGenerico(occ);
+    console.log(`  attestazioni: ${v.riviste.length} rivist${v.riviste.length === 1 ? 'a' : 'e'}, ` +
+      `${v.ambiti.length} ambit${v.ambiti.length === 1 ? 'o' : 'i'} (${v.ambiti.join(', ') || 'nessuno noto'}) → ` +
+      (v.genericoAmmesso ? 'ambito "generico" ammesso' : `ambito proposto: ${v.ambiti.join(', ') || 'da definire a mano'}`));
   } else {
     console.log('  ⚠ nessuna provenienza registrata');
   }
+}
+
+// Confronta l'ambito dichiarato con quello che le attestazioni sostengono
+// e, se non coincidono, propone la correzione. Restituisce true se ok.
+async function verificaAmbito(f, s) {
+  const v = valutaGenerico(provenienza[f.id]);
+  const dichiaraGenerico = f.ambito.includes('generico');
+  if (dichiaraGenerico && !v.genericoAmmesso) {
+    console.log(`  ⚠ "generico" non sostenuto dalle attestazioni (servono ≥3 riviste e ≥2 ambiti; qui: ${v.riviste.length} e ${v.ambiti.length}).`);
+    if (v.ambiti.length === 0) {
+      console.log('  Nessun ambito ricavabile dalle occorrenze: correggi a mano prima di promuovere.');
+      return false;
+    }
+    const r = (await rl.question(`  applico l'ambito attestato [${v.ambiti.join(', ')}]? [s/N] > `)).trim().toLowerCase();
+    if (r !== 's') return false;
+    f.ambito = v.ambiti;
+    scriviJson(s.percorso, s.frasi);
+    console.log('  ambito aggiornato');
+  } else if (!dichiaraGenerico && v.genericoAmmesso) {
+    const r = (await rl.question('  le attestazioni sosterrebbero "generico": lo applico? [s/N] > ')).trim().toLowerCase();
+    if (r === 's') {
+      f.ambito = ['generico'];
+      scriviJson(s.percorso, s.frasi);
+      console.log('  ambito aggiornato a generico');
+    }
+  }
+  return true;
 }
 
 async function chiediProvenienza(id) {
@@ -100,6 +132,11 @@ while (i < coda.length) {
   if (scelta === 'v') {
     if (!provenienza[f.id]?.length && !(await chiediProvenienza(f.id))) {
       console.log('  Senza provenienza non si promuove: frase saltata.');
+      saltate++; i++;
+      continue;
+    }
+    if (!(await verificaAmbito(f, s))) {
+      console.log('  Promozione sospesa: frase saltata.');
       saltate++; i++;
       continue;
     }

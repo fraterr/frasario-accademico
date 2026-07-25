@@ -221,14 +221,27 @@ for (const [id, occ] of Object.entries(provenienza)) {
     errore('provenienza.json', id, 'ogni voce deve essere un array non vuoto di occorrenze');
     continue;
   }
+  const articoli = new Set();
   for (const o of occ) {
     if (typeof o !== 'object' || o === null || typeof o.rivista !== 'string' || o.rivista.trim() === '' || !Number.isInteger(o.anno)) {
       errore('provenienza.json', id, 'ogni occorrenza richiede "rivista" (stringa) e "anno" (intero)');
       continue;
     }
     for (const campo of Object.keys(o)) {
-      if (!['rivista', 'anno', 'url', 'nota'].includes(campo)) {
+      if (!['rivista', 'anno', 'articolo', 'conteggio', 'url', 'nota'].includes(campo)) {
         errore('provenienza.json', id, `campo sconosciuto "${campo}" in un'occorrenza`);
+      }
+    }
+    if ('conteggio' in o && (!Number.isInteger(o.conteggio) || o.conteggio < 1)) {
+      errore('provenienza.json', id, '"conteggio" deve essere un intero ≥ 1');
+    }
+    if ('articolo' in o) {
+      if (typeof o.articolo !== 'string' || o.articolo.trim() === '') {
+        errore('provenienza.json', id, '"articolo" deve essere una stringa non vuota');
+      } else if (articoli.has(`${o.rivista}/${o.articolo}`)) {
+        errore('provenienza.json', id, `articolo "${o.rivista}/${o.articolo}" ripetuto: un'occorrenza per articolo distinto, il conteggio interno va in "conteggio"`);
+      } else {
+        articoli.add(`${o.rivista}/${o.articolo}`);
       }
     }
   }
