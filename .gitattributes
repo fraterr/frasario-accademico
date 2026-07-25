@@ -1,0 +1,3 @@
+# Fine riga sempre LF, anche su Windows: gli script generano file con LF
+# e la CI confronta frasario.json con un diff — i CRLF creerebbero rumore.
+* text=auto eol=lf
