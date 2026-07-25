@@ -7,7 +7,13 @@
 // Riprende da dove si era interrotto: gli articoli già in metadata.jsonl non
 // si riscaricano. Zero dipendenze (fetch nativo di Node ≥ 18).
 //
-// Uso: node scripts/raccogli.mjs [--max 25] [--rivista id]
+// Uso: node scripts/raccogli.mjs [--max 25] [--rivista id] [--dal 2015]
+//
+// --dal filtra sull'anno di PUBBLICAZIONE (dc:date). Il parametro `from` di
+// OAI-PMH non serve allo scopo: filtra sul datestamp del record, che dopo le
+// migrazioni di piattaforma è uguale per tutti (su rpd.unibo.it è 2015-11-03
+// anche per articoli del 2006), quindi non discrimina nulla e la paginazione
+// parte comunque dalle annate più vecchie.
 //
 // Le riviste (con licenze, verifiche ed esclusioni) sono nel registro
 // condiviso scripts/riviste.mjs, documentato in docs/metodo-fonti.md.
@@ -28,6 +34,7 @@ const opzione = (nome, fallback) => {
 };
 const MAX = Number(opzione('--max', 25));
 const SOLO = opzione('--rivista', null);
+const DAL = Number(opzione('--dal', 0));
 
 const dormi = ms => new Promise(r => setTimeout(r, ms));
 const decodifica = s => s
@@ -73,6 +80,9 @@ async function raccogli(rivista) {
       const lingua = campi(record, 'language')[0] ?? '';
       if (!/^ita?$/.test(lingua)) continue;
 
+      const anno = Number((campi(record, 'date')[0] ?? '').slice(0, 4)) || null;
+      if (DAL && (!anno || anno < DAL)) continue;
+
       const galley = campi(record, 'relation')
         .map(r => r.match(/^(https?:\/\/.+\/article\/)view\/(\d+)\/(\d+)$/))
         .find(Boolean);
@@ -95,12 +105,11 @@ async function raccogli(rivista) {
         rivista: rivista.id,
         ambito: rivista.ambito,
         titolo: campi(record, 'title')[0] ?? '',
-        anno: Number((campi(record, 'date')[0] ?? '').slice(0, 4)) || null,
-        url: galley[0].replace('/article/', '/article/').replace(/download/, 'view'),
+        anno,
+        url: `${galley[1]}view/${galley[2]}/${galley[3]}`,
         pdf: `${articolo}.pdf`,
         licenza: rivista.licenza,
       };
-      voce.url = `${galley[1]}view/${galley[2]}/${galley[3]}`;
       appendFileSync(percorsoMeta, JSON.stringify(voce) + '\n', 'utf8');
       raccolti.add(articolo);
       nuovi++;
