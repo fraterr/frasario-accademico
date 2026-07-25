@@ -49,6 +49,19 @@ if (coda.length === 0) {
 }
 
 const rl = readline.createInterface({ input: stdin, output: stdout });
+
+// A stdin chiuso (Ctrl+D, o input da pipe che finisce) rl.question resta
+// appesa per sempre: la corsa con l'evento 'close' fa uscire pulito, e ogni
+// decisione già presa è comunque su disco.
+let chiuso = false;
+rl.on('close', () => { chiuso = true; });
+const chiedi = prompt => chiuso
+  ? Promise.resolve(null)
+  : Promise.race([
+      rl.question(prompt),
+      new Promise(risolvi => rl.once('close', () => risolvi(null))),
+    ]);
+
 const RE_SEGNAPOSTO = /\{([^{}]+)\}/g;
 const segnaposto = t => [...new Set([...t.matchAll(RE_SEGNAPOSTO)].map(x => x[1]))];
 
@@ -85,13 +98,13 @@ async function verificaAmbito(f, s) {
       console.log('  Nessun ambito ricavabile dalle occorrenze: correggi a mano prima di promuovere.');
       return false;
     }
-    const r = (await rl.question(`  applico l'ambito attestato [${v.ambiti.join(', ')}]? [s/N] > `)).trim().toLowerCase();
+    const r = (await chiedi(`  applico l'ambito attestato [${v.ambiti.join(', ')}]? [s/N] > `))?.trim().toLowerCase();
     if (r !== 's') return false;
     f.ambito = v.ambiti;
     scriviJson(s.percorso, s.frasi);
     console.log('  ambito aggiornato');
   } else if (!dichiaraGenerico && v.genericoAmmesso) {
-    const r = (await rl.question('  le attestazioni sosterrebbero "generico": lo applico? [s/N] > ')).trim().toLowerCase();
+    const r = (await chiedi('  le attestazioni sosterrebbero "generico": lo applico? [s/N] > '))?.trim().toLowerCase();
     if (r === 's') {
       f.ambito = ['generico'];
       scriviJson(s.percorso, s.frasi);
@@ -105,13 +118,22 @@ async function chiediProvenienza(id) {
   console.log('  Una frase verificata richiede occorrenze documentate. Inseriscile ora:');
   const occ = provenienza[id] ?? [];
   for (;;) {
-    const rivista = (await rl.question('    rivista (vuoto per terminare): ')).trim();
+    const rivista = (await chiedi('    rivista: '))?.trim();
     if (!rivista) break;
-    const anno = Number((await rl.question('    anno: ')).trim());
-    const url = (await rl.question('    url (facoltativo): ')).trim();
-    const voce = { rivista, anno };
+    const articolo = (await chiedi('    articolo (id nel corpus): '))?.trim();
+    const anno = Number((await chiedi('    anno: '))?.trim());
+    const conteggio = Number((await chiedi('    occorrenze in questo articolo [1]: '))?.trim()) || 1;
+    const url = (await chiedi('    url (facoltativo): '))?.trim();
+    if (!Number.isInteger(anno)) {
+      console.log('    anno non valido: occorrenza scartata.');
+      continue;
+    }
+    const voce = { rivista, anno, conteggio };
+    if (articolo) voce.articolo = articolo;
     if (url) voce.url = url;
     occ.push(voce);
+    const distinti = new Set(occ.map(o => `${o.rivista}/${o.articolo ?? '?'}`)).size;
+    console.log(`    registrata — ${distinti} articol${distinti === 1 ? 'o' : 'i'} distint${distinti === 1 ? 'o' : 'i'} finora (soglia: 3)`);
   }
   if (occ.length > 0) {
     provenienza[id] = occ;
@@ -126,8 +148,9 @@ let promosse = 0, scartate = 0, saltate = 0;
 while (i < coda.length) {
   const { s, f } = coda[i];
   mostra(f, i + 1);
-  const scelta = (await rl.question('[v]erificata  [s]carta  [m]odifica  [n]ota  [?] salta  [q] esci > '))
-    .trim().toLowerCase();
+  const risposta = await chiedi('[v]erificata  [s]carta  [m]odifica  [n]ota  [?] salta  [q] esci > ');
+  if (risposta === null) break; // stdin chiuso: esci senza perdere nulla
+  const scelta = risposta.trim().toLowerCase();
 
   if (scelta === 'v') {
     if (!provenienza[f.id]?.length && !(await chiediProvenienza(f.id))) {
@@ -145,7 +168,7 @@ while (i < coda.length) {
     console.log(`  ✓ ${f.id} promossa a verificata`);
     promosse++; i++;
   } else if (scelta === 's') {
-    const conferma = (await rl.question(`  scartare ${f.id}? l'id resta dismesso per sempre [s/N] > `)).trim().toLowerCase();
+    const conferma = (await chiedi(`  scartare ${f.id}? l'id resta dismesso per sempre [s/N] > `))?.trim().toLowerCase();
     if (conferma === 's') {
       s.frasi.splice(s.frasi.indexOf(f), 1);
       scriviJson(s.percorso, s.frasi);
@@ -155,14 +178,14 @@ while (i < coda.length) {
       scartate++; i++;
     }
   } else if (scelta === 'm') {
-    const nuovo = (await rl.question('  nuovo testo (vuoto per annullare): ')).trim();
+    const nuovo = (await chiedi('  nuovo testo (vuoto per annullare): '))?.trim();
     if (nuovo) {
       const variabili = [];
       for (const nome of segnaposto(nuovo)) {
         const esistente = (f.variabili ?? []).find(v => v.nome === nome);
         if (esistente) variabili.push(esistente);
         else {
-          const descrizione = (await rl.question(`    descrizione di {${nome}}: `)).trim();
+          const descrizione = (await chiedi(`    descrizione di {${nome}}: `))?.trim();
           variabili.push({ nome, descrizione: descrizione || 'da descrivere' });
         }
       }
@@ -180,7 +203,7 @@ while (i < coda.length) {
     // non avanza: la frase si ripresenta per la decisione
   } else if (scelta === 'n') {
     if (f.note) console.log(`  nota attuale: ${f.note}`);
-    const nota = (await rl.question('  nuova nota (vuoto per annullare): ')).trim();
+    const nota = (await chiedi('  nuova nota (vuoto per annullare): '))?.trim();
     if (nota) {
       f.note = nota;
       scriviJson(s.percorso, s.frasi);
