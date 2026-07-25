@@ -216,9 +216,12 @@ for (const [gram, v] of risultati) {
   const radice = radiceDi(gram);
   if (radice.split(' ').length < 3) continue; // sotto le tre parole non è una formula
   let g = perRadice.get(radice);
-  if (!g) perRadice.set(radice, g = { articoli: new Map(), esempi: new Map(), iniziali: 0, forme: new Set() });
+  if (!g) perRadice.set(radice, g = { articoli: new Map(), esempi: new Map(), iniziali: 0, occorrenze: 0, forme: new Set() });
   g.forme.add(gram);
   g.iniziali += v.iniziali;
+  // stesso perimetro del numeratore: la somma su tutte le forme, non il
+  // massimo per articolo, altrimenti l'apertura supera il 100%
+  g.occorrenze += [...v.articoli.values()].reduce((a, b) => a + b, 0);
   for (const [chiave, n] of v.articoli) g.articoli.set(chiave, Math.max(g.articoli.get(chiave) ?? 0, n));
   for (const [chiave, frase] of v.esempi) if (g.esempi.size < 4) g.esempi.set(chiave, frase);
 }
@@ -235,7 +238,6 @@ const candidati = [...perRadice]
     );
     const rivisteAttestate = [...new Set([...v.articoli.keys()].map(c => c.split('/')[0]))].sort();
     const valutazione = valutaGenerico(rivisteAttestate.map(r => ({ rivista: r })));
-    const occorrenzeTotali = [...v.articoli.values()].reduce((a, b) => a + b, 0);
     return {
       gram,
       forme: [...v.forme].sort(),
@@ -245,7 +247,7 @@ const candidati = [...perRadice]
       ambiti: valutazione.ambiti,
       generico_ammesso: valutazione.genericoAmmesso,
       marcatore: contieneMarcatore(gram),
-      apertura: Math.round((v.iniziali / occorrenzeTotali) * 100) / 100,
+      apertura: Math.round((v.iniziali / v.occorrenze) * 100) / 100,
       per_articolo: perArticolo,
       esempi: [...v.esempi].map(([chiave, frase]) => {
         const m = metadati.get(chiave);
