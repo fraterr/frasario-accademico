@@ -86,14 +86,25 @@ function pulisci(grezzo) {
   return tenute.join(' ').replace(/\s+/g, ' ').trim();
 }
 
+// Spie di note a piè di pagina e riferimenti bibliografici: pdftotext li
+// mescola alla prosa, e una frase così inquinata non è materiale utilizzabile.
+const RUMORE_CITAZIONE = /\b(trad\.|op\. cit\.|art\. cit\.|ibid|ivi,|cfr\.|vol\.|n\.|pp?\.\s*\d|a cura di|ed\.|eds\.|editore|università degli studi|isbn|issn|doi:)/i;
+const PAROLE_INGLESI = /\b(the|and|of|for|with|that|this|which|from|their)\b/gi;
+
 function inFrasi(testo) {
   return testo
     .split(/(?<=[.!?])\s+(?=[«"“A-ZÀ-Ý])/)
     .filter(f => {
-      if (f.length < 25 || f.length > 400) return false;
+      if (f.length < 40 || f.length > 400) return false;
       const lettere = (f.match(/[a-zà-ÿ]/gi) ?? []).length;
-      if (lettere / f.length < 0.7) return false;
+      if (lettere / f.length < 0.75) return false;
       if (/https?:|www\.|@/.test(f)) return false;
+      if (RUMORE_CITAZIONE.test(f)) return false;
+      // testo inglese: le riviste pubblicano abstract e saggi in inglese
+      const parole = f.split(/\s+/).length;
+      if (((f.match(PAROLE_INGLESI) ?? []).length) / parole > 0.08) return false;
+      // residui di numerazione di note e pagine
+      if (/(^|\s)\d{1,3}(\s|$)/.test(f.slice(0, 30))) return false;
       return true;
     });
 }
@@ -148,8 +159,9 @@ for (let k = 4; k <= 8; k++) {
         }
         const gram = t.slice(i, i + k).join(' ');
         let v = correnti.get(gram);
-        if (!v) correnti.set(gram, v = { articoli: new Map(), esempi: new Map() });
+        if (!v) correnti.set(gram, v = { articoli: new Map(), esempi: new Map(), iniziali: 0 });
         v.articoli.set(doc.chiave, (v.articoli.get(doc.chiave) ?? 0) + 1);
+        if (i === 0) v.iniziali++; // l'impalcatura retorica tende ad aprire la frase
         if (v.esempi.size < 3 && !v.esempi.has(doc.chiave)) v.esempi.set(doc.chiave, frase.originale);
       }
     }
@@ -176,27 +188,64 @@ for (const [gram, v] of risultati) {
   }
 }
 
+// --- accorpamento delle varianti flessive ----------------------------------
+// "per quanto riguarda la / il / le / i" sono la stessa formula spezzata
+// dall'articolo che segue: contate separate, occupano quattro righe e
+// sottostimano ciascuna l'attestazione reale. Si accorpano sulla radice,
+// cioè il gramma privato delle parole grammaticali ai margini.
+
+const GRAMMATICALI = new Set([
+  'il', 'lo', 'la', 'i', 'gli', 'le', 'un', 'uno', 'una', "l'", "un'",
+  'del', 'dello', 'della', 'dei', 'degli', 'delle', 'di', 'a', 'al', 'allo',
+  'alla', 'ai', 'agli', 'alle', 'da', 'dal', 'dalla', 'dai', 'dalle', 'in',
+  'nel', 'nello', 'nella', 'nei', 'negli', 'nelle', 'con', 'su', 'sul',
+  'sulla', 'sui', 'sulle', 'per', 'tra', 'fra', 'e', 'che', 'si', 'è',
+  'questo', 'questa', 'questi', 'queste', 'suo', 'sua', 'loro',
+]);
+
+const radiceDi = gram => {
+  const t = gram.split(' ');
+  while (t.length > 2 && GRAMMATICALI.has(t.at(-1))) t.pop();
+  while (t.length > 2 && GRAMMATICALI.has(t[0])) t.shift();
+  return t.join(' ');
+};
+
+const perRadice = new Map();
+for (const [gram, v] of risultati) {
+  if (daRimuovere.has(gram)) continue;
+  const radice = radiceDi(gram);
+  if (radice.split(' ').length < 3) continue; // sotto le tre parole non è una formula
+  let g = perRadice.get(radice);
+  if (!g) perRadice.set(radice, g = { articoli: new Map(), esempi: new Map(), iniziali: 0, forme: new Set() });
+  g.forme.add(gram);
+  g.iniziali += v.iniziali;
+  for (const [chiave, n] of v.articoli) g.articoli.set(chiave, Math.max(g.articoli.get(chiave) ?? 0, n));
+  for (const [chiave, frase] of v.esempi) if (g.esempi.size < 4) g.esempi.set(chiave, frase);
+}
+
 // --- candidati -------------------------------------------------------------
 
 const contieneMarcatore = gram =>
   MARCATORI.some(m => ` ${gram} `.includes(` ${m} `));
 
-const candidati = [...risultati]
-  .filter(([gram]) => !daRimuovere.has(gram))
+const candidati = [...perRadice]
   .map(([gram, v]) => {
     const perArticolo = Object.fromEntries(
       [...v.articoli].map(([chiave, n]) => [chiave, n])
     );
     const rivisteAttestate = [...new Set([...v.articoli.keys()].map(c => c.split('/')[0]))].sort();
     const valutazione = valutaGenerico(rivisteAttestate.map(r => ({ rivista: r })));
+    const occorrenzeTotali = [...v.articoli.values()].reduce((a, b) => a + b, 0);
     return {
       gram,
+      forme: [...v.forme].sort(),
       parole: gram.split(' ').length,
       articoli: v.articoli.size,
       riviste: rivisteAttestate,
       ambiti: valutazione.ambiti,
       generico_ammesso: valutazione.genericoAmmesso,
       marcatore: contieneMarcatore(gram),
+      apertura: Math.round((v.iniziali / occorrenzeTotali) * 100) / 100,
       per_articolo: perArticolo,
       esempi: [...v.esempi].map(([chiave, frase]) => {
         const m = metadati.get(chiave);
@@ -204,6 +253,7 @@ const candidati = [...risultati]
       }),
     };
   })
+  .filter(c => c.articoli >= MIN_ARTICOLI)
   .sort((a, b) =>
     b.articoli - a.articoli || b.riviste.length - a.riviste.length || b.parole - a.parole);
 
@@ -222,9 +272,16 @@ const stampa = (lista, titolo, n) => {
   console.log(`--- ${titolo} (primi ${Math.min(n, lista.length)}) ---`);
   for (const c of lista.slice(0, n)) {
     const spia = c.generico_ammesso ? 'G' : c.ambiti.map(a => a[0]).join('') || '?';
-    console.log(`  ${String(c.articoli).padStart(3)} art. · ${c.riviste.length} riv. [${spia}] ${c.gram}`);
+    const ap = c.apertura >= 0.2 ? ` ap.${Math.round(c.apertura * 100)}%` : '';
+    console.log(`  ${String(c.articoli).padStart(3)} art. · ${c.riviste.length} riv. [${spia}]${ap} ${c.gram}`);
   }
   console.log('');
 };
 stampa(conMarcatore, 'Con marcatore discorsivo', 30);
 stampa(candidati.filter(c => !c.marcatore), 'Senza marcatore (solo frequenza per articoli distinti)', 30);
+// le formule che aprono la frase sono le più preziose per chi è fermo
+// su un paragrafo: le mostriamo anche se non vincono sulla frequenza
+stampa(
+  candidati.filter(c => c.apertura >= 0.4 && c.articoli >= MIN_ARTICOLI + 2),
+  'Aperture di frase (≥40% delle occorrenze a inizio frase)', 30
+);
