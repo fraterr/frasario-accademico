@@ -1,17 +1,273 @@
 [
   {
     "id": "arg-concedere-001",
-    "testo": "Pur riconoscendo che {X}, va tuttavia osservato che {Y}.",
+    "testo": "Se da un lato {X}, dall'altro {Y}.",
     "variabili": [
-      { "nome": "X", "descrizione": "punto concesso alla tesi avversa" },
-      { "nome": "Y", "descrizione": "obiezione o precisazione che si vuole far valere" }
+      {
+        "nome": "X",
+        "descrizione": "punto concesso"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "punto che si vuole far pesare"
+      }
     ],
-    "funzione": ["concedere", "obiettare"],
-    "sezione": ["qualsiasi"],
-    "ambito": ["generico"],
-    "tipo_testo": ["articolo", "tesi", "recensione"],
+    "funzione": [
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "recensione"
+    ],
     "registro": "formale-standard",
-    "note": "La concessione funziona se {X} è un punto vero e rilevante della posizione avversa: concedere un dettaglio di comodo indebolisce l'obiezione che segue.",
+    "note": "Bilancia due verità in tensione; il punto proprio va nel secondo membro, posizione naturalmente enfatica. Non usarla se i due lati non sono entrambi difendibili.",
+    "esemplare": {
+      "articolo": "statoechiese/4614-4733",
+      "frase": "Tali eventi, se da un lato sono assolutamente necessari per il prosieguo dell'attività economica, dall'altro potrebbero alterare la condizione patrimoniale dei singoli soci."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-concedere-002",
+    "testo": "Se è vero che {X}, è altrettanto vero che {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "punto concesso"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "punto che si contrappone"
+      }
+    ],
+    "funzione": [
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "recensione"
+    ],
+    "registro": "formale-standard",
+    "note": "Concessione simmetrica: non gerarchizza, affianca. Quando si vuole che il secondo membro prevalga, meglio chiudere con «resta il fatto che».",
+    "varianti": [
+      "Se è vero che {X}, è anche vero che {Y}."
+    ],
+    "esemplare": {
+      "articolo": "rpd/7091-6817",
+      "frase": "Se è vero che nelle situazioni estreme è possibile rintracciare delle spiegazioni psichiatriche, è altrettanto vero che la mancanza di empatia è presente anche nell'ordinarietà, e gli atti esplicitati a volte rasentano l'assurdo e privano la relazione del volto stesso dell'umanità."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-concedere-003",
+    "testo": "{X}, pur non essendo {Y}, {Z}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "soggetto"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "requisito atteso che viene negato"
+      },
+      {
+        "nome": "Z",
+        "descrizione": "ciò che si afferma comunque"
+      }
+    ],
+    "funzione": [
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Concessione in miniatura dentro la frase: nega un requisito atteso e afferma lo stesso. Il gerundio risparmia un'intera subordinata concessiva.",
+    "esemplare": {
+      "articolo": "rpd/1506-882",
+      "frase": "I responsabili dei servizi comunali hanno sottolineato che, pur non essendo tematizzato esplicitamente nelle programmazioni, il gioco spontaneo nelle scuole è presente."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-concedere-004",
+    "testo": "Se è pur vero che {X}, è però altrettanto vero che {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "punto concesso"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "punto che si fa valere"
+      }
+    ],
+    "funzione": [
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Somma «pur» ed «è però»: la concessione più cerimoniosa della famiglia. In un testo asciutto preferire «se è vero che..., è altrettanto vero che...».",
+    "esemplare": {
+      "articolo": "enthymema/8082-8255",
+      "frase": "Se è pur vero che l'atto di minaccia è indifferente al bastone che brandisce e non userà, è però altrettanto vero che minacciando si brandisce un bastone perché risulta essere l'attrezzo adeguato alla minaccia."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-concedere-005",
+    "testo": "Non si può negare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "punto concesso, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "recensione"
+    ],
+    "registro": "formale-standard",
+    "note": "Concede il punto prima della replica e regge il congiuntivo («che esista»). Se non segue una replica, non è una concessione: è una resa.",
+    "esemplare": {
+      "articolo": "enthymema/1761-2011",
+      "frase": "Se esiste – e non si può negare che esista – un rapporto fra autore e lettore, occorre che l'intermediario si ponga il problema di quali siano i limiti della sua attività di interposizione."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-obiettare-001",
+    "testo": "Ma a ben vedere, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il secondo sguardo rivela"
+      }
+    ],
+    "funzione": [
+      "obiettare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "recensione"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncia il secondo sguardo che corregge l'apparenza. Funziona dopo aver esposto con onestà la posizione da rivedere, non come scorciatoia per liquidarla.",
+    "esemplare": {
+      "articolo": "enthymema/774-981",
+      "frase": "Ma a ben vedere, sostiene Menzio, tale etica non è affatto assente nella poesia mallarmena."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-obiettare-002",
+    "testo": "Tuttavia, le cose non stanno esattamente così: {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la correzione che si introduce"
+      }
+    ],
+    "funzione": [
+      "obiettare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Obiezione frontale con «esattamente» come ammortizzatore: non nega tutto, corregge. Le attestazioni vengono da una sola rivista: verificare in triage che non sia un tic d'autore.",
+    "esemplare": {
+      "articolo": "smp/10259-10256",
+      "frase": "Tuttavia, le cose non stanno esattamente così."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "arg-obiettare-003",
+    "testo": "Ciò non significa che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'inferenza indebita da bloccare, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "obiettare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Previene l'inferenza che il lettore starebbe per trarre; va piazzata subito dopo l'affermazione che potrebbe generarla. Regge il congiuntivo.",
+    "varianti": [
+      "Ciò però non significa che {X}."
+    ],
+    "esemplare": {
+      "articolo": "enthymema/1748-1998",
+      "frase": "Ciò non significa che tale distinzione non possa operare come «conseguenza» di un generale assunto interpretativo."
+    },
     "stato": "bozza"
   }
 ]

@@ -1,16 +1,515 @@
 [
   {
     "id": "int-attenuare-001",
-    "testo": "Nei limiti del campione esaminato, i dati suggeriscono che {X}.",
+    "testo": "Sembrerebbe lecito sostenere che {X}.",
     "variabili": [
-      { "nome": "X", "descrizione": "conclusione che si vuole avanzare con prudenza" }
+      {
+        "nome": "X",
+        "descrizione": "conclusione avanzata con cautela"
+      }
     ],
-    "funzione": ["attenuare"],
-    "sezione": ["risultati", "discussione"],
-    "ambito": ["generico"],
-    "tipo_testo": ["articolo", "tesi", "relazione"],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Doppia cautela: condizionale più «lecito». Da riservare alle conclusioni che scavalcano i dati; per attenuazioni di routine basta «sembra».",
+    "esemplare": {
+      "articolo": "enthymema/419-581",
+      "frase": "Alla luce di quanto brevemente osservato, sembrerebbe lecito sostenere la validità dell'analogia proposta, pur mantenendo la diversità degli ambiti di applicazione."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-002",
+    "testo": "Si direbbe che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "lettura proposta come impressione"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
     "registro": "formale-standard",
-    "note": "L'inciso iniziale dichiara il limite prima della conclusione, che il lettore riceve già ridimensionata. Non accumulare altre attenuazioni nella stessa frase («sembrerebbero suggerire»): una basta, due suonano evasive.",
+    "note": "Impersonale e lieve: presenta la lettura come impressione condivisibile più che come tesi. Con dati forti alle spalle suona falsa modestia: lì meglio asserire.",
+    "esemplare": {
+      "articolo": "enthymema/7970-7655",
+      "frase": "Si direbbe che la desidera, la vuole."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-003",
+    "testo": "Si può forse {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "verbo all'infinito con ciò che si avanza (parlare di..., vedere in...)"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Forse» dentro il modale: l'ipotesi resta avanzata ma revocabile. Regge bene le proposte terminologiche («si può forse parlare di...»).",
+    "esemplare": {
+      "articolo": "enthymema/2212-2439",
+      "frase": "Per quanto insolito, si può forse parlare di uno scetticismo costruttivo, moderato – chissà se Hume ne farà tesoro, pur non riferendosi mai esplicitamente a Montaigne?"
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-004",
+    "testo": "Non è azzardato ritenere che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ipotesi che gli indizi rendono plausibile"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Litote che attenua rafforzando: nega l'eccesso invece di dichiarare la cautela. Più assertiva di «sembrerebbe»: da usare quando gli indizi convergono.",
+    "esemplare": {
+      "articolo": "statoechiese/4679-4791",
+      "frase": "L'affermazione offre lo spunto per alcune riflessioni e forse non è azzardato ritenere che in essa si possa scorgere, oltre alla personale sensibilità del giurista piemontese, anche il segno di un mutato spirito dei tempi."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-005",
+    "testo": "{X} può contribuire, almeno in parte, a {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "fattore o intervento di cui si valuta l’effetto"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "effetto, ridimensionato dall’inciso"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "L'inciso «almeno in parte» ridimensiona la portata causale senza rinunciare alla tesi, e si sposta su qualsiasi verbo di effetto: spiegare, chiarire, giustificare.",
+    "esemplare": {
+      "articolo": "rpd/7090-6816",
+      "frase": "Ci piacerebbe che le parole che abbiamo speso possano contribuire, almeno in parte, a smontare rappresentazioni stereotipiche, a riflettere sulla parzialità sociale e culturale che una certa idea di educazione, certi modelli educativi, certe pratiche di accudimento e di interazione portano con sé."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-interpretare-001",
+    "testo": "Il che sta a significare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "interpretazione del dato appena esposto"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Il che» aggancia l'interpretazione a quanto appena detto; più discorsiva di «ciò significa». Adatta a esplicitare la portata di una norma, di un passo, di un risultato.",
+    "esemplare": {
+      "articolo": "enthymema/583-773",
+      "frase": "L'occhio sulla fronte non sta a significare che non vede e non intende se non ciò che è frutto di superbia."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-interpretare-002",
+    "testo": "{X} lascia intendere che {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la fonte o il dato da cui muove l’inferenza"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che se ne inferisce"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Attribuisce l'inferenza alla fonte, non all'autore: è il testo o il dato che «lascia intendere». L'attenuazione è implicita: l'inferenza resta rivedibile.",
+    "varianti": [
+      "{X} lascia supporre che {Y}."
+    ],
+    "esemplare": {
+      "articolo": "enthymema/418-577",
+      "frase": "Questa formulazione lascia intendere che i meccanismi essenziali del punto di vista rappresentato riguardano precisamente questa aspettualizzazione delle percezioni."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-interpretare-003",
+    "testo": "{X} induce a ritenere che {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la prova o la circostanza"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "conclusione verso cui la prova spinge"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Più impegnativa di «lascia intendere»: il dato spinge verso la conclusione. Il soggetto è sempre la prova, mai l'autore.",
+    "esemplare": {
+      "articolo": "statoechiese/880-1123",
+      "frase": "Proprio la volontà di riconoscere come enti ecclesiastici le sole associazioni pubbliche, induce a ritenere le aggregazioni di fedeli 73 L'art."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-interpretare-004",
+    "testo": "{X} è indice di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dato letto come sintomo"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il fenomeno di cui è sintomo"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Legge il dato come sintomo; formula asciutta cara alla prosa giuridica. Regge gli elenchi: «è indice di un mutamento, di una fiducia...».",
+    "esemplare": {
+      "articolo": "statoechiese/4902-4970",
+      "frase": "Innanzitutto perché è indice di un mutamento di posizione personale da parte dello stesso mons."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-001",
+    "testo": "Non è un caso che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "fatto letto come indizio, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Regge il congiuntivo («non è un caso che conduca...»). Trasforma una coincidenza in indizio: il legame va poi argomentato, altrimenti è allusività a buon mercato.",
+    "esemplare": {
+      "articolo": "enthymema/760-969",
+      "frase": "Non è un caso che il riferimento al passato conduca allo studio di Dante."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-002",
+    "testo": "Non c'è dubbio che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "affermazione da dare per acquisita"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dopo «non c'è dubbio che» l'indicativo è legittimo e più assertivo del congiuntivo. La variante «non v'è dubbio» alza il registro. Spenderla poco: un testo che non dubita mai insospettisce.",
+    "varianti": [
+      "Non v'è dubbio che {X}."
+    ],
+    "esemplare": {
+      "articolo": "enthymema/580-770",
+      "frase": "Non c'è dubbio che è questa caratteristica della scrittua inerte a impedirle di imitare la forma, dato che la sua forma non è un'attività."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-003",
+    "testo": "Resta il fatto che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "punto fermo che sopravvive alle obiezioni"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiude una concessione riportando il punto fermo: ciò che resta in piedi dopo le obiezioni appena riconosciute. Naturale dopo «pur», «sebbene», «nondimeno».",
+    "esemplare": {
+      "articolo": "enthymema/582-772",
+      "frase": "Resta il fatto che noi scopriamo i poteri della narrativa solamente tramite un atto di abbandono."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-004",
+    "testo": "Va da sé che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "affermazione presentata come ovvia"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara l'ovvietà condivisa e insieme la mette agli atti. Usarla per ciò che il lettore concederebbe comunque, non per la tesi principale: quella va argomentata.",
+    "esemplare": {
+      "articolo": "enthymema/418-577",
+      "frase": "Va da sé che questi due punti di vista non sono opposti; sono d'altronde spesso complementari e il punto di vista raccontato è seguito da frammenti di punto di vista rappresentato."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-005",
+    "testo": "Sta di fatto che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "dato che chiude la discussione ipotetica"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Riporta la discussione sul terreno fattuale dopo ipotesi o valutazioni divergenti; regge bene l'apertura di paragrafo. Spesso preceduta da una concessiva («che sia X o Y, sta di fatto che...»).",
+    "esemplare": {
+      "articolo": "enthymema/6699-6644",
+      "frase": "Forse la solidarietà tra i due atteggiamenti non è obbligata, ma sta di fatto che essi tendono quasi sempre ad associarsi."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-006",
+    "testo": "{X} è, senza ombra di dubbio, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "soggetto"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "predicato che si vuole rafforzare"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Inciso enfatico, un gradino sopra «senza dubbio». Una sola occorrenza per testo: ripetuta, svaluta sé stessa.",
+    "esemplare": {
+      "articolo": "enthymema/1760-2010",
+      "frase": "È piacevole senza ombra di dubbio."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "int-rafforzare-007",
+    "testo": "Non si può non {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "verbo all'infinito con il suo oggetto (rilevare che..., riconoscere che...)"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Litote per necessità argomentativa: presenta la propria mossa come obbligata. Il doppio «non» è volutamente enfatico; in un testo piano meglio «occorre».",
+    "esemplare": {
+      "articolo": "enthymema/790-1001",
+      "frase": "A lettura ultimata, poi, non si può non concordare con Irina Matveevna, secondo cui «i lavori su Tolstoj organizzano la biografia scientifica di Èjchenbaum»."
+    },
     "stato": "bozza"
   }
 ]

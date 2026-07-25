@@ -1,1 +1,2075 @@
-{}
+{
+  "arg-concedere-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "416-568",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/416/568"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "880-1123",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/880/1123"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1508-884",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1508/884"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "594-784",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/594/784"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4614-4733",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4614/4733"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2008,
+      "articolo": "1537-910",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1537/910"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10239-10236",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10239/10236"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2017,
+      "articolo": "7109-8256",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/7109/8256"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "894-1132",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/894/1132"
+    }
+  ],
+  "arg-concedere-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2012,
+      "articolo": "2213-2440",
+      "conteggio": 11,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/2213/2440"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6466-6393",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6466/6393"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2016,
+      "articolo": "6450-6236",
+      "conteggio": 3,
+      "url": "https://rpd.unibo.it/article/view/6450/6236"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6954-7155",
+      "conteggio": 7,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6954/7155"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "937-1163",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/937/1163"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2016,
+      "articolo": "6215-5982",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/6215/5982"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10216-10213",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10216/10213"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1755-2005",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1755/2005"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4669-4779",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4669/4779"
+    }
+  ],
+  "arg-concedere-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "417-573",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/417/573"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "946-1172",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/946/1172"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1506-882",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1506/882"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4826-5023",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4826/5023"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "952-1178",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/952/1178"
+    }
+  ],
+  "arg-concedere-004": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "419-581",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/419/581"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4608-4728",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4608/4728"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7641-7366",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/7641/7366"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 5,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "581-771",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/581/771"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4780-4853",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4780/4853"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1505-881",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1505/881"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10292-10289",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10292/10289"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "779-985",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/779/985"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4828-4900",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4828/4900"
+    }
+  ],
+  "arg-concedere-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1761-2011",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1761/2011"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4828-4900",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4828/4900"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1518-893",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1518/893"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10293-10290",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10293/10290"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6097-6674",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6097/6674"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6530-6482",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6530/6482"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2015,
+      "articolo": "10426-10423",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10426/10423"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10462-10459",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10462/10459"
+    }
+  ],
+  "arg-obiettare-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "774-981",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/774/981"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "909-1144",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/909/1144"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4956-5032",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4956/5032"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6423-6364",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6423/6364"
+    }
+  ],
+  "arg-obiettare-002": [
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10259-10256",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10259/10256"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10274-10271",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10274/10271"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10449-10446",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10449/10446"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10453-10450",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10453/10450"
+    }
+  ],
+  "arg-obiettare-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "580-770",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/580/770"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "954-1180",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/954/1180"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1458-840",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1458/840"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10270-10267",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10270/10267"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1748-1998",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1748/1998"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "889-1127",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/889/1127"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1492-868",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1492/868"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10287-10284",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10287/10284"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6692-6638",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6692/6638"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "950-1176",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/950/1176"
+    }
+  ],
+  "chi-limiti-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4854-5017",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4854/5017"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "865-1111",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/865/1111"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10461-10458",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10461/10458"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2017,
+      "articolo": "8329-8218",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/8329/8218"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "895-1133",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/895/1133"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10269-10266",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10269/10266"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6509-6435",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6509/6435"
+    }
+  ],
+  "chi-limiti-002": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "873-1119",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/873/1119"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10280-10277",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10280/10277"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    }
+  ],
+  "chi-sintesi-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4956-5032",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4956/5032"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 6,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1512-887",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1512/887"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10266-10263",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10266/10263"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "417-573",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/417/573"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4780-4853",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4780/4853"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2015,
+      "articolo": "5365-5099",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/5365/5099"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10241-10238",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10241/10238"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "418-577",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/418/577"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6466-6393",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6466/6393"
+    }
+  ],
+  "chi-sintesi-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "7705-7651",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/7705/7651"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4800-4869",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4800/4869"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1457-839",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1457/839"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10238-10235",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10238/10235"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1755-2005",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1755/2005"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4612-4731",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4612/4731"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1472-849",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1472/849"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1756-2006",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1756/2006"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4614-4733",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4614/4733"
+    }
+  ],
+  "chi-sintesi-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "586-776",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/586/776"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4927-4985",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4927/4985"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2018,
+      "articolo": "8326-8003",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/8326/8003"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10260-10257",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10260/10257"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "789-1000",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/789/1000"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10274-10271",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10274/10271"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4879-4944",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4879/4944"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10280-10277",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10280/10277"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2024,
+      "articolo": "4902-4970",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4902/4970"
+    }
+  ],
+  "chi-sintesi-004": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "419-581",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/419/581"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "892-1130",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/892/1130"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1467-845",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1467/845"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "759-968",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/759/968"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "952-1178",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/952/1178"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1513-888",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1513/888"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4455-5009",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4455/5009"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4810-4885",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4810/4885"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2016,
+      "articolo": "6215-5982",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/6215/5982"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6692-6638",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6692/6638"
+    }
+  ],
+  "chi-sintesi-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4956-5032",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4956/5032"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "958-1184",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/958/1184"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1489-865",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1489/865"
+    }
+  ],
+  "imp-obiettivo-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6691-6637",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6691/6637"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4800-4869",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4800/4869"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10264-10261",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10264/10261"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "419-581",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/419/581"
+    }
+  ],
+  "imp-obiettivo-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "584-774",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/584/774"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7084-6811",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7084/6811"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10212-10209",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10212/10209"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7098-6824",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7098/6824"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2015,
+      "articolo": "10418-10415",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10418/10415"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2015,
+      "articolo": "10432-10429",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10432/10429"
+    }
+  ],
+  "imp-struttura-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "585-775",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/585/775"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "892-1130",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/892/1130"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10217-10214",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10217/10214"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10233-10230",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10233/10230"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10261-10258",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10261/10258"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10269-10266",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10269/10266"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10271-10268",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10271/10268"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10274-10271",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10274/10271"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10296-10293",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10296/10293"
+    }
+  ],
+  "imp-struttura-002": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6414-6356",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6414/6356"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1513-888",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1513/888"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10287-10284",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10287/10284"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    }
+  ],
+  "imp-struttura-003": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4760-4849",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4760/4849"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10449-10446",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10449/10446"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10453-10450",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10453/10450"
+    }
+  ],
+  "imp-struttura-004": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "778-984",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/778/984"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "924-1152",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/924/1152"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1515-890",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1515/890"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4878-5031",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4878/5031"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2015,
+      "articolo": "5367-5101",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/5367/5101"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10207-10204",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10207/10204"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4905-5021",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4905/5021"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10221-10218",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10221/10218"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4954-5003",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4954/5003"
+    }
+  ],
+  "int-attenuare-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "417-573",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/417/573"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4723-4828",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4723/4828"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1454-836",
+      "conteggio": 3,
+      "url": "https://rpd.unibo.it/article/view/1454/836"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10271-10268",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10271/10268"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "419-581",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/419/581"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1506-882",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1506/882"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4826-5023",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4826/5023"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6409-6352",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6409/6352"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1513-888",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1513/888"
+    }
+  ],
+  "int-attenuare-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "7970-7655",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/7970/7655"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "866-1113",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/866/1113"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1518-893",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1518/893"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10235-10232",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10235/10232"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4455-5009",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4455/5009"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7641-7366",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7641/7366"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10449-10446",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10449/10446"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2017,
+      "articolo": "7109-8256",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/7109/8256"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10453-10450",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10453/10450"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "7261-7160",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/7261/7160"
+    }
+  ],
+  "int-attenuare-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1762-2012",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1762/2012"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4800-4869",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4800/4869"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2012,
+      "articolo": "2212-2439",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/2212/2439"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6413-6355",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6413/6355"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "414-556",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/414/556"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "586-776",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/586/776"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "764-973",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/764/973"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "788-999",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/788/999"
+    }
+  ],
+  "int-attenuare-004": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4679-4791",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4679/4791"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1516-891",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1516/891"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "936-1162",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/936/1162"
+    }
+  ],
+  "int-attenuare-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4956-5032",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4956/5032"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7090-6816",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7090/6816"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10238-10235",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10238/10235"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10300-10297",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10300/10297"
+    }
+  ],
+  "int-interpretare-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "583-773",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/583/773"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "905-1139",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/905/1139"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10277-10274",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10277/10274"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    }
+  ],
+  "int-interpretare-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "418-577",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/418/577"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2016,
+      "articolo": "6746-6690",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6746/6690"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "6708-6523",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/6708/6523"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10214-10211",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10214/10211"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4822-5022",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4822/5022"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6697-6642",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6697/6642"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "753-962",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/753/962"
+    }
+  ],
+  "int-interpretare-003": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4760-4849",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4760/4849"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10246-10243",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10246/10243"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "5072-5128",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/5072/5128"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2016,
+      "articolo": "6764-6702",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6764/6702"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "856-1099",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/856/1099"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "880-1123",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/880/1123"
+    }
+  ],
+  "int-interpretare-004": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4637-4750",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4637/4750"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2024,
+      "articolo": "4902-4970",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4902/4970"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6417-6359",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6417/6359"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "907-1143",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/907/1143"
+    }
+  ],
+  "int-rafforzare-001": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "580-770",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/580/770"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "907-1143",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/907/1143"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "6710-6525",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/6710/6525"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10209-10206",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10209/10206"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "760-969",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/760/969"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "952-1178",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/952/1178"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7091-6817",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7091/6817"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "763-972",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/763/972"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "874-1120",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/874/1120"
+    }
+  ],
+  "int-rafforzare-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "421-598",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/421/598"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "929-1156",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/929/1156"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1518-893",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1518/893"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 4,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2017,
+      "articolo": "8104-8248",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/8104/8248"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4736-4835",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4736/4835"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10282-10279",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10282/10279"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "580-770",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/580/770"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4828-4900",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4828/4900"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10232-10229",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10232/10229"
+    }
+  ],
+  "int-rafforzare-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "418-577",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/418/577"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "857-1102",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/857/1102"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7084-6811",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7084/6811"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10244-10241",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10244/10241"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "582-772",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/582/772"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "862-1108",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/862/1108"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10293-10290",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10293/10290"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "586-776",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/586/776"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "874-1120",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/874/1120"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    }
+  ],
+  "int-rafforzare-004": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "418-577",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/418/577"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6416-6358",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6416/6358"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1513-888",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1513/888"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6867-7157",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6867/7157"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4780-4853",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4780/4853"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "6713-6528",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/6713/6528"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10232-10229",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10232/10229"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2012,
+      "articolo": "2216-2443",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/2216/2443"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "941-1167",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/941/1167"
+    }
+  ],
+  "int-rafforzare-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4954-5003",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4954/5003"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "866-1113",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/866/1113"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10232-10229",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10232/10229"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "586-776",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/586/776"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "933-1159",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/933/1159"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10293-10290",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10293/10290"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4943-4992",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4943/4992"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6699-6644",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6699/6644"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10477-10474",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10477/10474"
+    }
+  ],
+  "int-rafforzare-006": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1760-2010",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1760/2010"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2016,
+      "articolo": "6746-6690",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6746/6690"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10477-10474",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10477/10474"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4943-4992",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4943/4992"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "939-1165",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/939/1165"
+    }
+  ],
+  "int-rafforzare-007": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "790-1001",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/790/1001"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "957-1183",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/957/1183"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1469-847",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1469/847"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "421-598",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/421/598"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4798-4867",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4798/4867"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1496-872",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1496/872"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10222-10219",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10222/10219"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "764-973",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/764/973"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4800-4869",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4800/4869"
+    }
+  ],
+  "let-lacuna-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1760-2010",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1760/2010"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10246-10243",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10246/10243"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2012,
+      "articolo": "2212-2439",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/2212/2439"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "579-769",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/579/769"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6699-6644",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6699/6644"
+    }
+  ],
+  "let-lacuna-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "775-982",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/775/982"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6509-6435",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6509/6435"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1493-869",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1493/869"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2015,
+      "articolo": "5359-5093",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/5359/5093"
+    }
+  ]
+}

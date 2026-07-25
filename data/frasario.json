@@ -2,7 +2,7 @@
   "nome": "Frasario accademico italiano",
   "descrizione": "Formule fraseologiche dell’italiano accademico, organizzate per funzione retorica.",
   "licenza": "CC BY-SA 4.0",
-  "totale": 5,
+  "totale": 39,
   "verificate": 0,
   "tassonomia": {
     "versione": 1,
@@ -411,11 +411,11 @@
   "frasi": [
     {
       "id": "imp-obiettivo-001",
-      "testo": "Il presente lavoro si propone di {X}.",
+      "testo": "Il presente contributo si propone di {X}.",
       "variabili": [
         {
           "nome": "X",
-          "descrizione": "obiettivo del lavoro, espresso con un verbo all'infinito"
+          "descrizione": "obiettivo del lavoro, con un verbo all'infinito"
         }
       ],
       "funzione": [
@@ -434,23 +434,192 @@
         "progetto-ricerca"
       ],
       "registro": "formale-standard",
-      "note": "Formula neutra e sicura. «Il presente lavoro» evita la prima persona; se la sede ammette l'io autoriale, «mi propongo di» è altrettanto legittimo. Non farla seguire da un elenco di quattro obiettivi: uno, al massimo due.",
+      "note": "«Il presente contributo» è la variante più comune negli articoli; in una tesi suona meglio «il presente lavoro». Un solo obiettivo per frase: gli elenchi di propositi si spezzano in frasi successive.",
       "varianti": [
-        "Obiettivo di questo contributo è {X}."
+        "Il presente lavoro si propone di {X}."
       ],
       "stato": "bozza"
     },
     {
-      "id": "let-lacuna-001",
-      "testo": "La letteratura si è finora concentrata su {X}, mentre {Y} è rimasto ai margini dell'indagine.",
+      "id": "imp-obiettivo-002",
+      "testo": "L'obiettivo è quello di {X}.",
       "variabili": [
         {
           "nome": "X",
-          "descrizione": "oggetto già studiato"
+          "descrizione": "obiettivo, con un verbo all'infinito"
+        }
+      ],
+      "funzione": [
+        "dichiarare-obiettivo"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Più asciutta di «si propone di», e funziona anche a metà testo per rimettere a fuoco. La costruzione «è quello di» è idiomatica: «l'obiettivo è di» suona monco.",
+      "stato": "bozza"
+    },
+    {
+      "id": "imp-struttura-001",
+      "testo": "Nelle pagine che seguono {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ciò che il testo farà, con il verbo al futuro"
+        }
+      ],
+      "funzione": [
+        "annunciare-struttura"
+      ],
+      "sezione": [
+        "introduzione"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Il futuro («cercherò di», «si vedrà») è la marca dell'annuncio; regge sia la prima persona sia l'impersonale. In un articolo breve un annuncio basta: ripetuto diventa un tic.",
+      "stato": "bozza"
+    },
+    {
+      "id": "imp-struttura-002",
+      "testo": "Come vedremo in seguito, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "anticipazione di quanto verrà mostrato"
+        }
+      ],
+      "funzione": [
+        "annunciare-struttura"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Rinvio in avanti che crea attesa senza dettagliare. Da usare solo se la promessa viene poi mantenuta in un punto riconoscibile del testo.",
+      "stato": "bozza"
+    },
+    {
+      "id": "imp-struttura-003",
+      "testo": "{X}, come meglio si vedrà, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "inizio dell'affermazione che l'inciso sospende"
         },
         {
           "nome": "Y",
-          "descrizione": "oggetto trascurato"
+          "descrizione": "seguito dell'affermazione"
+        }
+      ],
+      "funzione": [
+        "annunciare-struttura"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-sociali"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Inciso prolettico: promette l'approfondimento senza interrompere l'argomentazione. «Meglio» presuppone che il punto sia già stato toccato di sfuggita.",
+      "stato": "bozza"
+    },
+    {
+      "id": "imp-struttura-004",
+      "testo": "Il lavoro si articola in {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "numero e natura delle partizioni (capitoli, parti, sezioni)"
+        }
+      ],
+      "funzione": [
+        "annunciare-struttura"
+      ],
+      "sezione": [
+        "introduzione"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "recensione"
+      ],
+      "registro": "formale-standard",
+      "note": "Verbo tecnico dell'architettura testuale, più preciso di «si divide». In una recensione descrive la struttura altrui; in introduzione, la propria.",
+      "varianti": [
+        "Il testo si articola in {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "let-lacuna-002",
+      "testo": "Resta da capire {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "questione aperta, come interrogativa indiretta"
+        }
+      ],
+      "funzione": [
+        "segnalare-lacuna"
+      ],
+      "sezione": [
+        "stato-arte",
+        "discussione",
+        "conclusioni"
+      ],
+      "ambito": [
+        "scienze-sociali",
+        "scienze-umane"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Segnala l'aperto senza demolire l'esistente: adatta sia alla rassegna sia alla chiusura. Se la questione è l'oggetto del proprio lavoro, va detto subito dopo.",
+      "varianti": [
+        "Resta da stabilire {X}.",
+        "Resta da chiarire {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "let-lacuna-003",
+      "testo": "{X} rimane un aspetto ancora poco esplorato.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "oggetto della lacuna"
         }
       ],
       "funzione": [
@@ -469,27 +638,139 @@
         "progetto-ricerca"
       ],
       "registro": "formale-standard",
-      "note": "Efficace se {Y} è poi l'oggetto dichiarato del lavoro. Evitare se la lacuna è marginale: promette più di quanto il testo mantenga.",
+      "note": "Gradazione media fra il neutro «poco studiato» e il militante «trascurato»: registra la lacuna senza accusare nessuno.",
       "varianti": [
-        "Se la ricerca su {X} è ormai consolidata, {Y} non ha ricevuto pari attenzione."
+        "{X} è ancora poco studiato."
       ],
       "stato": "bozza"
     },
     {
       "id": "int-attenuare-001",
-      "testo": "Nei limiti del campione esaminato, i dati suggeriscono che {X}.",
+      "testo": "Sembrerebbe lecito sostenere che {X}.",
       "variabili": [
         {
           "nome": "X",
-          "descrizione": "conclusione che si vuole avanzare con prudenza"
+          "descrizione": "conclusione avanzata con cautela"
         }
       ],
       "funzione": [
         "attenuare"
       ],
       "sezione": [
-        "risultati",
-        "discussione"
+        "discussione",
+        "conclusioni"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-alto",
+      "note": "Doppia cautela: condizionale più «lecito». Da riservare alle conclusioni che scavalcano i dati; per attenuazioni di routine basta «sembra».",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-002",
+      "testo": "Si direbbe che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "lettura proposta come impressione"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Impersonale e lieve: presenta la lettura come impressione condivisibile più che come tesi. Con dati forti alle spalle suona falsa modestia: lì meglio asserire.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-003",
+      "testo": "Si può forse {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "verbo all'infinito con ciò che si avanza (parlare di..., vedere in...)"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-umane"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "«Forse» dentro il modale: l'ipotesi resta avanzata ma revocabile. Regge bene le proposte terminologiche («si può forse parlare di...»).",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-004",
+      "testo": "Non è azzardato ritenere che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ipotesi che gli indizi rendono plausibile"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "discussione",
+        "conclusioni"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-umane"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Litote che attenua rafforzando: nega l'eccesso invece di dichiarare la cautela. Più assertiva di «sembrerebbe»: da usare quando gli indizi convergono.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-005",
+      "testo": "{X} può contribuire, almeno in parte, a {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "fattore o intervento di cui si valuta l’effetto"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "effetto, ridimensionato dall’inciso"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "discussione",
+        "conclusioni"
       ],
       "ambito": [
         "generico"
@@ -500,25 +781,333 @@
         "relazione"
       ],
       "registro": "formale-standard",
-      "note": "L'inciso iniziale dichiara il limite prima della conclusione, che il lettore riceve già ridimensionata. Non accumulare altre attenuazioni nella stessa frase («sembrerebbero suggerire»): una basta, due suonano evasive.",
+      "note": "L'inciso «almeno in parte» ridimensiona la portata causale senza rinunciare alla tesi, e si sposta su qualsiasi verbo di effetto: spiegare, chiarire, giustificare.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-interpretare-001",
+      "testo": "Il che sta a significare che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "interpretazione del dato appena esposto"
+        }
+      ],
+      "funzione": [
+        "interpretare-risultato"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "«Il che» aggancia l'interpretazione a quanto appena detto; più discorsiva di «ciò significa». Adatta a esplicitare la portata di una norma, di un passo, di un risultato.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-interpretare-002",
+      "testo": "{X} lascia intendere che {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la fonte o il dato da cui muove l’inferenza"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "ciò che se ne inferisce"
+        }
+      ],
+      "funzione": [
+        "interpretare-risultato"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Attribuisce l'inferenza alla fonte, non all'autore: è il testo o il dato che «lascia intendere». L'attenuazione è implicita: l'inferenza resta rivedibile.",
+      "varianti": [
+        "{X} lascia supporre che {Y}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-interpretare-003",
+      "testo": "{X} induce a ritenere che {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la prova o la circostanza"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "conclusione verso cui la prova spinge"
+        }
+      ],
+      "funzione": [
+        "interpretare-risultato"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-sociali"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Più impegnativa di «lascia intendere»: il dato spinge verso la conclusione. Il soggetto è sempre la prova, mai l'autore.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-interpretare-004",
+      "testo": "{X} è indice di {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "il dato letto come sintomo"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "il fenomeno di cui è sintomo"
+        }
+      ],
+      "funzione": [
+        "interpretare-risultato"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Legge il dato come sintomo; formula asciutta cara alla prosa giuridica. Regge gli elenchi: «è indice di un mutamento, di una fiducia...».",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-001",
+      "testo": "Non è un caso che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "fatto letto come indizio, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Regge il congiuntivo («non è un caso che conduca...»). Trasforma una coincidenza in indizio: il legame va poi argomentato, altrimenti è allusività a buon mercato.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-002",
+      "testo": "Non c'è dubbio che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "affermazione da dare per acquisita"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Dopo «non c'è dubbio che» l'indicativo è legittimo e più assertivo del congiuntivo. La variante «non v'è dubbio» alza il registro. Spenderla poco: un testo che non dubita mai insospettisce.",
+      "varianti": [
+        "Non v'è dubbio che {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-003",
+      "testo": "Resta il fatto che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "punto fermo che sopravvive alle obiezioni"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Chiude una concessione riportando il punto fermo: ciò che resta in piedi dopo le obiezioni appena riconosciute. Naturale dopo «pur», «sebbene», «nondimeno».",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-004",
+      "testo": "Va da sé che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "affermazione presentata come ovvia"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Dichiara l'ovvietà condivisa e insieme la mette agli atti. Usarla per ciò che il lettore concederebbe comunque, non per la tesi principale: quella va argomentata.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-005",
+      "testo": "Sta di fatto che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "dato che chiude la discussione ipotetica"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Riporta la discussione sul terreno fattuale dopo ipotesi o valutazioni divergenti; regge bene l'apertura di paragrafo. Spesso preceduta da una concessiva («che sia X o Y, sta di fatto che...»).",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-006",
+      "testo": "{X} è, senza ombra di dubbio, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "soggetto"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "predicato che si vuole rafforzare"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Inciso enfatico, un gradino sopra «senza dubbio». Una sola occorrenza per testo: ripetuta, svaluta sé stessa.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-rafforzare-007",
+      "testo": "Non si può non {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "verbo all'infinito con il suo oggetto (rilevare che..., riconoscere che...)"
+        }
+      ],
+      "funzione": [
+        "rafforzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Litote per necessità argomentativa: presenta la propria mossa come obbligata. Il doppio «non» è volutamente enfatico; in un testo piano meglio «occorre».",
       "stato": "bozza"
     },
     {
       "id": "arg-concedere-001",
-      "testo": "Pur riconoscendo che {X}, va tuttavia osservato che {Y}.",
+      "testo": "Se da un lato {X}, dall'altro {Y}.",
       "variabili": [
         {
           "nome": "X",
-          "descrizione": "punto concesso alla tesi avversa"
+          "descrizione": "punto concesso"
         },
         {
           "nome": "Y",
-          "descrizione": "obiezione o precisazione che si vuole far valere"
+          "descrizione": "punto che si vuole far pesare"
         }
       ],
       "funzione": [
-        "concedere",
-        "obiettare"
+        "concedere"
       ],
       "sezione": [
         "qualsiasi"
@@ -532,20 +1121,369 @@
         "recensione"
       ],
       "registro": "formale-standard",
-      "note": "La concessione funziona se {X} è un punto vero e rilevante della posizione avversa: concedere un dettaglio di comodo indebolisce l'obiezione che segue.",
+      "note": "Bilancia due verità in tensione; il punto proprio va nel secondo membro, posizione naturalmente enfatica. Non usarla se i due lati non sono entrambi difendibili.",
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-concedere-002",
+      "testo": "Se è vero che {X}, è altrettanto vero che {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "punto concesso"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "punto che si contrappone"
+        }
+      ],
+      "funzione": [
+        "concedere"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "recensione"
+      ],
+      "registro": "formale-standard",
+      "note": "Concessione simmetrica: non gerarchizza, affianca. Quando si vuole che il secondo membro prevalga, meglio chiudere con «resta il fatto che».",
+      "varianti": [
+        "Se è vero che {X}, è anche vero che {Y}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-concedere-003",
+      "testo": "{X}, pur non essendo {Y}, {Z}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "soggetto"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "requisito atteso che viene negato"
+        },
+        {
+          "nome": "Z",
+          "descrizione": "ciò che si afferma comunque"
+        }
+      ],
+      "funzione": [
+        "concedere"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Concessione in miniatura dentro la frase: nega un requisito atteso e afferma lo stesso. Il gerundio risparmia un'intera subordinata concessiva.",
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-concedere-004",
+      "testo": "Se è pur vero che {X}, è però altrettanto vero che {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "punto concesso"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "punto che si fa valere"
+        }
+      ],
+      "funzione": [
+        "concedere"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-alto",
+      "note": "Somma «pur» ed «è però»: la concessione più cerimoniosa della famiglia. In un testo asciutto preferire «se è vero che..., è altrettanto vero che...».",
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-concedere-005",
+      "testo": "Non si può negare che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "punto concesso, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "concedere"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "recensione"
+      ],
+      "registro": "formale-standard",
+      "note": "Concede il punto prima della replica e regge il congiuntivo («che esista»). Se non segue una replica, non è una concessione: è una resa.",
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-obiettare-001",
+      "testo": "Ma a ben vedere, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ciò che il secondo sguardo rivela"
+        }
+      ],
+      "funzione": [
+        "obiettare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-umane"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "recensione"
+      ],
+      "registro": "formale-standard",
+      "note": "Annuncia il secondo sguardo che corregge l'apparenza. Funziona dopo aver esposto con onestà la posizione da rivedere, non come scorciatoia per liquidarla.",
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-obiettare-002",
+      "testo": "Tuttavia, le cose non stanno esattamente così: {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la correzione che si introduce"
+        }
+      ],
+      "funzione": [
+        "obiettare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "scienze-sociali"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Obiezione frontale con «esattamente» come ammortizzatore: non nega tutto, corregge. Le attestazioni vengono da una sola rivista: verificare in triage che non sia un tic d'autore.",
+      "stato": "bozza"
+    },
+    {
+      "id": "arg-obiettare-003",
+      "testo": "Ciò non significa che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "l'inferenza indebita da bloccare, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "obiettare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Previene l'inferenza che il lettore starebbe per trarre; va piazzata subito dopo l'affermazione che potrebbe generarla. Regge il congiuntivo.",
+      "varianti": [
+        "Ciò però non significa che {X}."
+      ],
       "stato": "bozza"
     },
     {
       "id": "chi-limiti-001",
-      "testo": "Il presente studio presenta alcuni limiti che è opportuno esplicitare: in primo luogo, {X}.",
+      "testo": "Non è questa la sede per {X}.",
       "variabili": [
         {
           "nome": "X",
-          "descrizione": "primo e più rilevante limite dello studio"
+          "descrizione": "questione riconosciuta ma rinviata"
         }
       ],
       "funzione": [
-        "dichiarare-limiti"
+        "dichiarare-limiti",
+        "delimitare-ambito"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Rinuncia dichiarata e cortese: ammette la questione, ne rinvia la trattazione. Se possibile indicare dove la sede sia (una nota, un altro lavoro), o suona elusiva.",
+      "stato": "bozza"
+    },
+    {
+      "id": "chi-limiti-002",
+      "testo": "Non potendo trattare in questa sede {X}, mi limito a {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ciò che si rinuncia a trattare"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "ciò che si offre comunque"
+        }
+      ],
+      "funzione": [
+        "dichiarare-limiti",
+        "delimitare-ambito"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-sociali"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "La versione onesta del taglio: dichiara il limite e consegna comunque qualcosa. La prima persona è legittima; l'impersonale («ci si limita») la irrigidisce.",
+      "stato": "bozza"
+    },
+    {
+      "id": "chi-sintesi-001",
+      "testo": "In definitiva, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "bilancio della linea di ragionamento"
+        }
+      ],
+      "funzione": [
+        "sintetizzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Chiude una linea di ragionamento, non necessariamente il testo. Più conclusiva di «insomma», meno solenne di «in conclusione».",
+      "stato": "bozza"
+    },
+    {
+      "id": "chi-sintesi-002",
+      "testo": "In conclusione, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "sintesi finale"
+        }
+      ],
+      "funzione": [
+        "sintetizzare"
+      ],
+      "sezione": [
+        "discussione",
+        "conclusioni"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Da spendere una volta sola: dice al lettore che può rallentare. Se il testo ha già una sezione «Conclusioni», aprirla così è ridondante.",
+      "stato": "bozza"
+    },
+    {
+      "id": "chi-sintesi-003",
+      "testo": "Sono questi, in estrema sintesi, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ciò che si è appena riassunto (i punti, i cardini, le linee)"
+        }
+      ],
+      "funzione": [
+        "sintetizzare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "recensione"
+      ],
+      "registro": "formale-standard",
+      "note": "Ricapitolazione retrospettiva: arriva dopo l'elenco, non prima. L'inciso funziona anche a metà frase: «possiamo sottolineare – in estrema sintesi – ...».",
+      "stato": "bozza"
+    },
+    {
+      "id": "chi-sintesi-004",
+      "testo": "Alla luce di quanto si è osservato, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "l'ultima mossa che il riepilogo prepara"
+        }
+      ],
+      "funzione": [
+        "sintetizzare"
       ],
       "sezione": [
         "discussione",
@@ -559,7 +1497,37 @@
         "tesi"
       ],
       "registro": "formale-standard",
-      "note": "Aprire con il limite più serio, non con quello più difendibile: l'ordine inverso si nota e suona reticente. Due o tre limiti bastano; un elenco lungo diventa un'autoaccusa.",
+      "note": "Trasforma il riepilogo in premessa: quanto detto diventa base per l'ultima mossa. Regge bene la proposta finale o la riformulazione della tesi.",
+      "stato": "bozza"
+    },
+    {
+      "id": "chi-sintesi-005",
+      "testo": "Come si è cercato di mostrare, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la tesi che il percorso ha sostenuto"
+        }
+      ],
+      "funzione": [
+        "sintetizzare"
+      ],
+      "sezione": [
+        "discussione",
+        "conclusioni"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "«Cercato» è modestia calcolata: rivendica il percorso ammettendone i limiti. Tipica dell'ultimo paragrafo, prima della tesi ribadita.",
+      "varianti": [
+        "Come si è cercato di mettere in evidenza, {X}."
+      ],
       "stato": "bozza"
     }
   ]

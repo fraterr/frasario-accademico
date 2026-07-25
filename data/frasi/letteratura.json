@@ -1,20 +1,74 @@
 [
   {
-    "id": "let-lacuna-001",
-    "testo": "La letteratura si è finora concentrata su {X}, mentre {Y} è rimasto ai margini dell'indagine.",
+    "id": "let-lacuna-002",
+    "testo": "Resta da capire {X}.",
     "variabili": [
-      { "nome": "X", "descrizione": "oggetto già studiato" },
-      { "nome": "Y", "descrizione": "oggetto trascurato" }
+      {
+        "nome": "X",
+        "descrizione": "questione aperta, come interrogativa indiretta"
+      }
     ],
-    "funzione": ["segnalare-lacuna"],
-    "sezione": ["introduzione", "stato-arte"],
-    "ambito": ["generico"],
-    "tipo_testo": ["articolo", "tesi", "progetto-ricerca"],
+    "funzione": [
+      "segnalare-lacuna"
+    ],
+    "sezione": [
+      "stato-arte",
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "scienze-sociali",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
     "registro": "formale-standard",
-    "note": "Efficace se {Y} è poi l'oggetto dichiarato del lavoro. Evitare se la lacuna è marginale: promette più di quanto il testo mantenga.",
+    "note": "Segnala l'aperto senza demolire l'esistente: adatta sia alla rassegna sia alla chiusura. Se la questione è l'oggetto del proprio lavoro, va detto subito dopo.",
     "varianti": [
-      "Se la ricerca su {X} è ormai consolidata, {Y} non ha ricevuto pari attenzione."
+      "Resta da stabilire {X}.",
+      "Resta da chiarire {X}."
     ],
+    "esemplare": {
+      "articolo": "enthymema/2212-2439",
+      "frase": "Se vi è consapevolezza della complessità e dell'instabilità di tutta la realtà, resta da capire come raccontarle e con quali strumenti."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "let-lacuna-003",
+    "testo": "{X} rimane un aspetto ancora poco esplorato.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "oggetto della lacuna"
+      }
+    ],
+    "funzione": [
+      "segnalare-lacuna"
+    ],
+    "sezione": [
+      "introduzione",
+      "stato-arte"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "progetto-ricerca"
+    ],
+    "registro": "formale-standard",
+    "note": "Gradazione media fra il neutro «poco studiato» e il militante «trascurato»: registra la lacuna senza accusare nessuno.",
+    "varianti": [
+      "{X} è ancora poco studiato."
+    ],
+    "esemplare": {
+      "articolo": "rpd/5359-5093",
+      "frase": "Fu dunque una figura centrale del movimento Montessoriano italiano del tempo, il cui ruolo, in questo ambito, è ancora poco conosciuto e non debitamente approfondito."
+    },
     "stato": "bozza"
   }
 ]

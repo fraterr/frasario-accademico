@@ -1,19 +1,197 @@
 [
   {
     "id": "imp-obiettivo-001",
-    "testo": "Il presente lavoro si propone di {X}.",
+    "testo": "Il presente contributo si propone di {X}.",
     "variabili": [
-      { "nome": "X", "descrizione": "obiettivo del lavoro, espresso con un verbo all'infinito" }
+      {
+        "nome": "X",
+        "descrizione": "obiettivo del lavoro, con un verbo all'infinito"
+      }
     ],
-    "funzione": ["dichiarare-obiettivo"],
-    "sezione": ["introduzione", "abstract"],
-    "ambito": ["generico"],
-    "tipo_testo": ["articolo", "tesi", "progetto-ricerca"],
+    "funzione": [
+      "dichiarare-obiettivo"
+    ],
+    "sezione": [
+      "introduzione",
+      "abstract"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "progetto-ricerca"
+    ],
     "registro": "formale-standard",
-    "note": "Formula neutra e sicura. «Il presente lavoro» evita la prima persona; se la sede ammette l'io autoriale, «mi propongo di» è altrettanto legittimo. Non farla seguire da un elenco di quattro obiettivi: uno, al massimo due.",
+    "note": "«Il presente contributo» è la variante più comune negli articoli; in una tesi suona meglio «il presente lavoro». Un solo obiettivo per frase: gli elenchi di propositi si spezzano in frasi successive.",
     "varianti": [
-      "Obiettivo di questo contributo è {X}."
+      "Il presente lavoro si propone di {X}."
     ],
+    "esemplare": {
+      "articolo": "enthymema/6691-6637",
+      "frase": "Il presente contributo si propone di delineare le principali modalità di rappresentazione della psichiatria e della sofferenza psichica in relazione, specificatamente, al tema della cura."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "imp-obiettivo-002",
+    "testo": "L'obiettivo è quello di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "obiettivo, con un verbo all'infinito"
+      }
+    ],
+    "funzione": [
+      "dichiarare-obiettivo"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Più asciutta di «si propone di», e funziona anche a metà testo per rimettere a fuoco. La costruzione «è quello di» è idiomatica: «l'obiettivo è di» suona monco.",
+    "esemplare": {
+      "articolo": "statoechiese/4817-4887",
+      "frase": "L'obiettivo è quello di ottenere un rendimento maggiore del 6% annuo per tutti i prestatori."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "imp-struttura-001",
+    "testo": "Nelle pagine che seguono {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il testo farà, con il verbo al futuro"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "introduzione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il futuro («cercherò di», «si vedrà») è la marca dell'annuncio; regge sia la prima persona sia l'impersonale. In un articolo breve un annuncio basta: ripetuto diventa un tic.",
+    "esemplare": {
+      "articolo": "enthymema/585-775",
+      "frase": "Nelle pagine che seguono cercherò quindi di rilevare alcune questioni teoriche e le loro implicazioni metodologiche, ma le conclusioni raggiunte non potranno che essere parziali e provvisorie."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "imp-struttura-002",
+    "testo": "Come vedremo in seguito, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "anticipazione di quanto verrà mostrato"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Rinvio in avanti che crea attesa senza dettagliare. Da usare solo se la promessa viene poi mantenuta in un punto riconoscibile del testo.",
+    "esemplare": {
+      "articolo": "rpd/1513-888",
+      "frase": "Come vedremo in seguito, alcune delle premesse fin qui esposte sono state confermate, mentre altre non hanno trovato riscontro nelle risposte raccolte."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "imp-struttura-003",
+    "testo": "{X}, come meglio si vedrà, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "inizio dell'affermazione che l'inciso sospende"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "seguito dell'affermazione"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Inciso prolettico: promette l'approfondimento senza interrompere l'argomentazione. «Meglio» presuppone che il punto sia già stato toccato di sfuggita.",
+    "esemplare": {
+      "articolo": "statoechiese/4760-4849",
+      "frase": "La distinzione formale tra funzionari pubblici e altri agenti del servizio pubblico amministrativo non è peraltro rilevante, dal momento che, come meglio si vedrà, gli aspetti della disciplina della funzione pubblica che toccano l'esercizio dell'obiezione di coscienza non si differenziano sostanzialmente per gli uni e per gli altri."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "imp-struttura-004",
+    "testo": "Il lavoro si articola in {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "numero e natura delle partizioni (capitoli, parti, sezioni)"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "introduzione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "recensione"
+    ],
+    "registro": "formale-standard",
+    "note": "Verbo tecnico dell'architettura testuale, più preciso di «si divide». In una recensione descrive la struttura altrui; in introduzione, la propria.",
+    "varianti": [
+      "Il testo si articola in {X}."
+    ],
+    "esemplare": {
+      "articolo": "enthymema/4878-5031",
+      "frase": "Il lavoro si articola in due volumi."
+    },
     "stato": "bozza"
   }
 ]

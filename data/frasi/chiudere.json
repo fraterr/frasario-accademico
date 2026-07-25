@@ -1,16 +1,228 @@
 [
   {
     "id": "chi-limiti-001",
-    "testo": "Il presente studio presenta alcuni limiti che è opportuno esplicitare: in primo luogo, {X}.",
+    "testo": "Non è questa la sede per {X}.",
     "variabili": [
-      { "nome": "X", "descrizione": "primo e più rilevante limite dello studio" }
+      {
+        "nome": "X",
+        "descrizione": "questione riconosciuta ma rinviata"
+      }
     ],
-    "funzione": ["dichiarare-limiti"],
-    "sezione": ["discussione", "conclusioni"],
-    "ambito": ["generico"],
-    "tipo_testo": ["articolo", "tesi"],
+    "funzione": [
+      "dichiarare-limiti",
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
     "registro": "formale-standard",
-    "note": "Aprire con il limite più serio, non con quello più difendibile: l'ordine inverso si nota e suona reticente. Due o tre limiti bastano; un elenco lungo diventa un'autoaccusa.",
+    "note": "Rinuncia dichiarata e cortese: ammette la questione, ne rinvia la trattazione. Se possibile indicare dove la sede sia (una nota, un altro lavoro), o suona elusiva.",
+    "esemplare": {
+      "articolo": "statoechiese/895-1133",
+      "frase": "Non è questa la sede per analizzare anche solo in superficie le teorie e le correnti di pensiero riconducibili alla schematizzazione oppositiva che si è tentato di delineare."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "chi-limiti-002",
+    "testo": "Non potendo trattare in questa sede {X}, mi limito a {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si rinuncia a trattare"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che si offre comunque"
+      }
+    ],
+    "funzione": [
+      "dichiarare-limiti",
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La versione onesta del taglio: dichiara il limite e consegna comunque qualcosa. La prima persona è legittima; l'impersonale («ci si limita») la irrigidisce.",
+    "esemplare": {
+      "articolo": "smp/10280-10277",
+      "frase": "Non potendo trattare in questa sede il problema in modo adeguato, mi limito ad aggiungere alcune considerazioni utili al nostro tema."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "chi-sintesi-001",
+    "testo": "In definitiva, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "bilancio della linea di ragionamento"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiude una linea di ragionamento, non necessariamente il testo. Più conclusiva di «insomma», meno solenne di «in conclusione».",
+    "esemplare": {
+      "articolo": "enthymema/8323-8210",
+      "frase": "In definitiva, qualsiasi ipotesi sull'origine evolutiva della narrazione non può assolutamente essere in grado di rispondere a tutte e quattro le domande di Tinbergen."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "chi-sintesi-002",
+    "testo": "In conclusione, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "sintesi finale"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Da spendere una volta sola: dice al lettore che può rallentare. Se il testo ha già una sezione «Conclusioni», aprirla così è ridondante.",
+    "esemplare": {
+      "articolo": "enthymema/1756-2006",
+      "frase": "In conclusione, non c'è modo migliore per testare la perspicuità delle tesi proposte che vederle all'opera direttamente."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "chi-sintesi-003",
+    "testo": "Sono questi, in estrema sintesi, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si è appena riassunto (i punti, i cardini, le linee)"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "recensione"
+    ],
+    "registro": "formale-standard",
+    "note": "Ricapitolazione retrospettiva: arriva dopo l'elenco, non prima. L'inciso funziona anche a metà frase: «possiamo sottolineare – in estrema sintesi – ...».",
+    "esemplare": {
+      "articolo": "enthymema/789-1000",
+      "frase": "Sono questi in estrema sintesi i cardini del pensiero di Meir Sternberg che si spera siano stati adeguatamente offerti al lettore italiano."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "chi-sintesi-004",
+    "testo": "Alla luce di quanto si è osservato, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ultima mossa che il riepilogo prepara"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Trasforma il riepilogo in premessa: quanto detto diventa base per l'ultima mossa. Regge bene la proposta finale o la riformulazione della tesi.",
+    "esemplare": {
+      "articolo": "enthymema/419-581",
+      "frase": "In conclusione e alla luce di quanto si è osservato in queste pagine, possiamo proporre una riformulazione della questione aggiungendo alle definizioni correnti alcune determinazioni fondamentali."
+    },
+    "stato": "bozza"
+  },
+  {
+    "id": "chi-sintesi-005",
+    "testo": "Come si è cercato di mostrare, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la tesi che il percorso ha sostenuto"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Cercato» è modestia calcolata: rivendica il percorso ammettendone i limiti. Tipica dell'ultimo paragrafo, prima della tesi ribadita.",
+    "varianti": [
+      "Come si è cercato di mettere in evidenza, {X}."
+    ],
+    "esemplare": {
+      "articolo": "enthymema/4956-5032",
+      "frase": "Come si è cercato di mostrare, infatti, la fusione di prima e terza persona non avviene solo in presenza di un full insight into minds of protagonists."
+    },
     "stato": "bozza"
   }
 ]
