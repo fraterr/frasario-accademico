@@ -256,8 +256,14 @@ const candidati = [...perRadice]
     };
   })
   .filter(c => c.articoli >= MIN_ARTICOLI)
-  .sort((a, b) =>
-    b.articoli - a.articoli || b.riviste.length - a.riviste.length || b.parole - a.parole);
+  // L'attestazione da sola premia il trasversale-ovvio («per quanto riguarda»),
+  // che passa la soglia e fallisce il criterio di non ovvietà. La coda di
+  // lavoro è: aperture di frase forti > marcatori discorsivi > il resto.
+  .sort((a, b) => {
+    const fascia = c => (c.apertura >= 0.4 ? 0 : c.marcatore ? 1 : 2);
+    return fascia(a) - fascia(b) || b.articoli - a.articoli ||
+      b.riviste.length - a.riviste.length || b.parole - a.parole;
+  });
 
 const dirOut = join(RADICE, 'corpus', '_estrazione');
 mkdirSync(dirOut, { recursive: true });
