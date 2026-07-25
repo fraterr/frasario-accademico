@@ -9,56 +9,15 @@
 //
 // Uso: node scripts/raccogli.mjs [--max 25] [--rivista id]
 //
-// Le riviste sono state scelte verificando a mano, prima di inserirle qui:
-// endpoint OAI-PMH funzionante, full text PDF scaricabile, prevalenza di
-// italiano, licenza aperta dichiarata, robots.txt senza riserve TDM/AI.
-// (Esclusa per questo "Argomenti" di Urbino: robots.txt con blocco esplicito
-// dei crawler AI, che trattiamo come opt-out ex art. 70-quater.)
+// Le riviste (con licenze, verifiche ed esclusioni) sono nel registro
+// condiviso scripts/riviste.mjs, documentato in docs/metodo-fonti.md.
 
-import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { RIVISTE } from './riviste.mjs';
 
 const RADICE = join(dirname(fileURLToPath(import.meta.url)), '..');
-
-const RIVISTE = [
-  {
-    id: 'enthymema',
-    nome: 'Enthymema (Univ. di Milano)',
-    ambito: 'scienze-umane',
-    oai: 'https://riviste.unimi.it/index.php/enthymema/oai',
-    attesaMs: 10000, // robots.txt di riviste.unimi.it: Crawl-delay 10
-    licenza: 'CC BY 4.0',
-    da: '2015-01-01',
-  },
-  {
-    id: 'statoechiese',
-    nome: 'Stato, Chiese e pluralismo confessionale (Univ. di Milano)',
-    ambito: 'giurisprudenza',
-    oai: 'https://riviste.unimi.it/index.php/statoechiese/oai',
-    attesaMs: 10000, // robots.txt di riviste.unimi.it: Crawl-delay 10
-    licenza: 'CC BY-SA 4.0',
-    da: '2015-01-01',
-  },
-  {
-    id: 'rpd',
-    nome: 'Ricerche di Pedagogia e Didattica (Univ. di Bologna)',
-    ambito: 'scienze-umane',
-    oai: 'https://rpd.unibo.it/oai',
-    attesaMs: 2000,
-    licenza: 'CC BY-NC-ND 4.0',
-    da: '2015-01-01',
-  },
-  {
-    id: 'smp',
-    nome: 'SocietàMutamentoPolitica (Firenze Univ. Press)',
-    ambito: 'scienze-sociali',
-    oai: 'https://oajournals.fupress.net/index.php/smp/oai',
-    attesaMs: 2000,
-    licenza: 'CC BY 4.0',
-    da: '2015-01-01',
-  },
-];
 
 const UA = 'frasario-accademico/0.1 (raccolta corpus per text e data mining, art. 70-ter l. 633/1941; repository: frasario-accademico)';
 
