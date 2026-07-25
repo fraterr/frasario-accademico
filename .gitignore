@@ -1,0 +1,5 @@
+# Corpus di testi sorgente: mai committato (vedi CONTRIBUTING.md, sezione fonti)
+corpus/
+
+node_modules/
+.DS_Store
