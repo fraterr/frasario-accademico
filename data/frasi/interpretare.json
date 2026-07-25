@@ -1,0 +1,16 @@
+[
+  {
+    "id": "int-attenuare-001",
+    "testo": "Nei limiti del campione esaminato, i dati suggeriscono che {X}.",
+    "variabili": [
+      { "nome": "X", "descrizione": "conclusione che si vuole avanzare con prudenza" }
+    ],
+    "funzione": ["attenuare"],
+    "sezione": ["risultati", "discussione"],
+    "ambito": ["generico"],
+    "tipo_testo": ["articolo", "tesi", "relazione"],
+    "registro": "formale-standard",
+    "note": "L'inciso iniziale dichiara il limite prima della conclusione, che il lettore riceve già ridimensionata. Non accumulare altre attenuazioni nella stessa frase («sembrerebbero suggerire»): una basta, due suonano evasive.",
+    "stato": "bozza"
+  }
+]

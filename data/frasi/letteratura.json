@@ -1,0 +1,20 @@
+[
+  {
+    "id": "let-lacuna-001",
+    "testo": "La letteratura si è finora concentrata su {X}, mentre {Y} è rimasto ai margini dell'indagine.",
+    "variabili": [
+      { "nome": "X", "descrizione": "oggetto già studiato" },
+      { "nome": "Y", "descrizione": "oggetto trascurato" }
+    ],
+    "funzione": ["segnalare-lacuna"],
+    "sezione": ["introduzione", "stato-arte"],
+    "ambito": ["generico"],
+    "tipo_testo": ["articolo", "tesi", "progetto-ricerca"],
+    "registro": "formale-standard",
+    "note": "Efficace se {Y} è poi l'oggetto dichiarato del lavoro. Evitare se la lacuna è marginale: promette più di quanto il testo mantenga.",
+    "varianti": [
+      "Se la ricerca su {X} è ormai consolidata, {Y} non ha ricevuto pari attenzione."
+    ],
+    "stato": "bozza"
+  }
+]

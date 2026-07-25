@@ -1,0 +1,16 @@
+[
+  {
+    "id": "chi-limiti-001",
+    "testo": "Il presente studio presenta alcuni limiti che è opportuno esplicitare: in primo luogo, {X}.",
+    "variabili": [
+      { "nome": "X", "descrizione": "primo e più rilevante limite dello studio" }
+    ],
+    "funzione": ["dichiarare-limiti"],
+    "sezione": ["discussione", "conclusioni"],
+    "ambito": ["generico"],
+    "tipo_testo": ["articolo", "tesi"],
+    "registro": "formale-standard",
+    "note": "Aprire con il limite più serio, non con quello più difendibile: l'ordine inverso si nota e suona reticente. Due o tre limiti bastano; un elenco lungo diventa un'autoaccusa.",
+    "stato": "bozza"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "arg-concedere-001",
+    "testo": "Pur riconoscendo che {X}, va tuttavia osservato che {Y}.",
+    "variabili": [
+      { "nome": "X", "descrizione": "punto concesso alla tesi avversa" },
+      { "nome": "Y", "descrizione": "obiezione o precisazione che si vuole far valere" }
+    ],
+    "funzione": ["concedere", "obiettare"],
+    "sezione": ["qualsiasi"],
+    "ambito": ["generico"],
+    "tipo_testo": ["articolo", "tesi", "recensione"],
+    "registro": "formale-standard",
+    "note": "La concessione funziona se {X} è un punto vero e rilevante della posizione avversa: concedere un dettaglio di comodo indebolisce l'obiezione che segue.",
+    "stato": "bozza"
+  }
+]

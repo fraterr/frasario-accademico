@@ -1,0 +1,19 @@
+[
+  {
+    "id": "imp-obiettivo-001",
+    "testo": "Il presente lavoro si propone di {X}.",
+    "variabili": [
+      { "nome": "X", "descrizione": "obiettivo del lavoro, espresso con un verbo all'infinito" }
+    ],
+    "funzione": ["dichiarare-obiettivo"],
+    "sezione": ["introduzione", "abstract"],
+    "ambito": ["generico"],
+    "tipo_testo": ["articolo", "tesi", "progetto-ricerca"],
+    "registro": "formale-standard",
+    "note": "Formula neutra e sicura. «Il presente lavoro» evita la prima persona; se la sede ammette l'io autoriale, «mi propongo di» è altrettanto legittimo. Non farla seguire da un elenco di quattro obiettivi: uno, al massimo due.",
+    "varianti": [
+      "Obiettivo di questo contributo è {X}."
+    ],
+    "stato": "bozza"
+  }
+]
