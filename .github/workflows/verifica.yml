@@ -1,0 +1,26 @@
+name: verifica
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Prepara Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Valida le frasi contro schema e tassonomia
+        run: node scripts/valida.mjs
+
+      - name: Rigenera il frasario
+        run: node scripts/costruisci.mjs
+
+      - name: Verifica che frasario.json committato sia allineato ai sorgenti
+        run: git diff --exit-code -- data/frasario.json
