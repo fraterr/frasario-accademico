@@ -77,6 +77,16 @@
           "items": { "type": "string", "minLength": 1 },
           "description": "Riformulazioni equivalenti, senza metadati propri. Stessi segnaposto dichiarati in variabili."
         },
+        "esemplare": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["articolo", "frase"],
+          "properties": {
+            "articolo": { "type": "string", "minLength": 1 },
+            "frase": { "type": "string", "minLength": 1 }
+          },
+          "description": "La frase reale del corpus, verbatim, da cui il testo è stato ricavato, con l'id dell'articolo (rivista/articolo). Obbligatorio per le bozze: in triage si confronta con il testo redatto per vedere se la redazione ha astratto o ha inventato. Resta nei sorgenti; costruisci.mjs lo esclude da frasario.json."
+        },
         "stato": {
           "enum": ["bozza", "verificata"],
           "description": "Solo le frasi verificate compaiono nel sito per impostazione predefinita. La promozione a verificata è un atto di curatela umana."

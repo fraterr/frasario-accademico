@@ -52,7 +52,7 @@ const RE_SEGNAPOSTO = /\{([^{}]+)\}/g;
 const RE_NOME_VARIABILE = /^[A-Z][A-Za-z0-9]*$/;
 const RE_PUNTEGGIATURA_FINALE = /[.!?…]["'»)\]]*$/;
 
-const CAMPI_NOTI = new Set(['id', 'testo', 'variabili', 'funzione', 'sezione', 'ambito', 'tipo_testo', 'registro', 'note', 'varianti', 'stato']);
+const CAMPI_NOTI = new Set(['id', 'testo', 'variabili', 'funzione', 'sezione', 'ambito', 'tipo_testo', 'registro', 'note', 'varianti', 'esemplare', 'stato']);
 const CAMPI_OBBLIGATORI = ['id', 'testo', 'funzione', 'sezione', 'ambito', 'tipo_testo', 'registro', 'stato'];
 
 const estraiSegnaposto = testo => [...testo.matchAll(RE_SEGNAPOSTO)].map(m => m[1]);
@@ -207,6 +207,18 @@ for (const macro of tassonomia.macroaree) {
       if (!Array.isArray(occ) || occ.length === 0) {
         errore(nome, rif, 'frase verificata senza occorrenze in data/provenienza.json');
       }
+    }
+    // una bozza deve nascere da una frase reale del corpus, non da un n-gramma
+    if ('esemplare' in frase) {
+      const e = frase.esemplare;
+      if (typeof e !== 'object' || e === null || Array.isArray(e) ||
+          typeof e.articolo !== 'string' || e.articolo.trim() === '' ||
+          typeof e.frase !== 'string' || e.frase.trim() === '' ||
+          Object.keys(e).some(c => c !== 'articolo' && c !== 'frase')) {
+        errore(nome, rif, 'esemplare deve avere esattamente "articolo" e "frase", non vuoti');
+      }
+    } else if (frase.stato === 'bozza') {
+      errore(nome, rif, 'bozza senza esemplare: ogni bozza nasce da una frase reale del corpus');
     }
   });
 }

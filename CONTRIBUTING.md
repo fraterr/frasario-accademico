@@ -48,6 +48,9 @@ E i requisiti tecnici:
 - [ ] `id` conforme (`{prefisso}-{funzione-abbreviata}-{NNN}`), nel file della
       macroarea giusta, senza riusare id dismessi;
 - [ ] ogni segnaposto `{X}` dichiarato in `variabili` con una descrizione;
+- [ ] campo `esemplare` con la frase reale, verbatim, da cui il testo è
+      ricavato e l'id dell'articolo: una bozza senza esemplare non passa la
+      validazione;
 - [ ] `stato: "bozza"` per le frasi nuove (la promozione a `verificata` è un
       passaggio separato e richiede occorrenze documentate in
       `data/provenienza.json`: rivista, anno, url);
