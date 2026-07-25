@@ -3,15 +3,49 @@
 Questo documento risponde alla domanda che un lettore critico farà per prima:
 *da dove vengono le frasi, e con quale diritto le avete estratte?*
 
-## Principio
+## Principio: proponi, poi attesta
 
-Le formule del frasario sono estratte da **italiano accademico reale,
-pubblicato e ad accesso aperto**. Non sono tradotte da risorse in altre
-lingue (in particolare non dall'Academic Phrasebank di Manchester, che è
-proprietà intellettuale di quell'ateneo) e non sono generate in blocco da
-modelli linguistici. L'automazione produce candidati; una frase entra nel
-dataset come `verificata` solo dopo curatela umana, con le occorrenze
-documentate in `data/provenienza.json` (rivista, anno, articolo).
+Il cancello d'ingresso nel dataset non è l'origine della proposta ma la sua
+**attestazione nel corpus**: una formula esiste se ricorre in almeno 3
+articoli distinti di italiano accademico reale, pubblicato e ad accesso
+aperto — altrimenti non esiste, chiunque l'abbia proposta. Le proposte
+possono venire dall'estrazione automatica, da una lista scritta a mano, o
+da un modello linguistico: è irrilevante, perché nessuna proposta entra
+senza superare l'attestazione, e ogni frase porta con sé esemplari reali
+(campo `esemplari`) e le occorrenze documentate in `data/provenienza.json`
+(rivista, anno, articolo, conteggio).
+
+Questa formulazione sostituisce una regola precedente («estrai, poi
+redigi») che vincolava l'origine invece del risultato: una verifica
+empirica sulle formule di attenuazione ha mostrato che l'estrazione a
+n-grammi vedeva solo una minima parte delle formule realmente attestate
+nel corpus. Restano fermi due divieti: nessuna traduzione da risorse
+protette (in particolare dall'Academic Phrasebank di Manchester, proprietà
+intellettuale di quell'ateneo), e nessuna immissione in blocco di frasi
+generate da modelli direttamente nel dataset — la generazione può al
+massimo produrre *proposte da attestare*, mai frasi.
+
+## Come nascono le proposte
+
+Tre passaggi complementari, tutti con lo stesso cancello (≥3 articoli
+distinti):
+
+1. **N-grammi contigui** (`scripts/estrai.mjs`, passaggio A): sequenze
+   fisse di 4–8 parole frequenti per articoli distinti. Resa: i connettivi
+   fissi («va da sé che», «non è un caso che»).
+2. **Firme lessicali** (`data/firme.json`, passaggio B): scheletri con
+   flessioni e sinonimi ammessi negli slot, proposti a mano e verificati
+   meccanicamente contro il corpus. Resa: le impalcature lunghe a lessico
+   variabile («è possibile ipotizzare che», «non è possibile escludere che»).
+3. **Skip-gram** (passaggio C): sequenze con 1–2 posizioni libere scoperte
+   dal corpus stesso, senza alcuna proposta umana. Resa: ciò che nessuno
+   pensa di cercare.
+
+Due regole di redazione discendono dall'attestazione: i segnaposto si
+mettono dove il corpus mostra variazione, non dove sembra naturale metterli;
+e ogni frase con segnaposto richiede **almeno due esemplari con riempimenti
+diversi dello stesso slot** (la validazione lo impone). Se i due esemplari
+non esistono, quello slot è contenuto congelato, non uno slot.
 
 ## Base giuridica dell'estrazione
 

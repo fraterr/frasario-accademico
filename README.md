@@ -95,11 +95,15 @@ Fonti, licenze, verifiche TDM ed esclusioni sono documentate testata per
 testata in [docs/metodo-fonti.md](docs/metodo-fonti.md); i criteri di
 ammissione sono in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Limite dichiarato**: il corpus attuale copre tre degli otto ambiti della
-tassonomia (scienze umane, scienze sociali, giurisprudenza). Economia,
-medicina, scienze naturali e ingegneria/informatica non hanno ancora
-copertura: il dataset non attribuisce a quegli ambiti frasi attestate finché
-non entrano fonti adeguate.
+**Difetto misurato, non solo dichiarato**: il corpus attuale copre tre
+degli otto ambiti della tassonomia (scienze umane, scienze sociali,
+giurisprudenza). Un confronto con una lista di controllo di formule di
+attenuazione ha mostrato che le impalcature tipiche della prosa
+quantitativa («potrebbe concorrere a spiegare», «l'estensione resta da
+dimostrare») sono proprio quelle assenti dal corpus: la mancanza di una
+testata scientifica non è un'ipotesi di limite, è un buco osservato nei
+dati. Economia, medicina, scienze naturali e ingegneria/informatica non
+ricevono frasi attestate finché non entrano fonti adeguate.
 
 ## Contribuire
 
