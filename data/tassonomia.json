@@ -1,0 +1,147 @@
+{
+  "versione": 1,
+  "macroaree": [
+    {
+      "id": "impostare",
+      "prefisso": "imp",
+      "etichetta": "Impostare",
+      "descrizione": "Aprire il lavoro: tema, rilevanza, definizioni, obiettivi, struttura.",
+      "funzioni": [
+        { "id": "introdurre-argomento", "etichetta": "Introdurre l'argomento", "descrizione": "Presentare il tema a un lettore che ancora non ne sa nulla." },
+        { "id": "stabilire-rilevanza", "etichetta": "Stabilire la rilevanza", "descrizione": "Spiegare perché il tema merita attenzione, adesso e in questa sede." },
+        { "id": "definire", "etichetta": "Definire un termine", "descrizione": "Fissare il significato di un termine prima di usarlo." },
+        { "id": "delimitare-ambito", "etichetta": "Delimitare l'ambito", "descrizione": "Dire cosa il lavoro non copre, prima che lo chieda il lettore." },
+        { "id": "dichiarare-obiettivo", "etichetta": "Dichiarare l'obiettivo", "descrizione": "Enunciare cosa il lavoro si propone di fare o dimostrare." },
+        { "id": "annunciare-struttura", "etichetta": "Annunciare la struttura", "descrizione": "Anticipare come è organizzato il testo che segue." }
+      ]
+    },
+    {
+      "id": "letteratura",
+      "prefisso": "let",
+      "etichetta": "Dialogare con la letteratura",
+      "descrizione": "Collocarsi rispetto a ciò che è già stato scritto.",
+      "funzioni": [
+        { "id": "riassumere-stato-arte", "etichetta": "Riassumere lo stato dell'arte", "descrizione": "Condensare in poche righe cosa si sa già sul tema." },
+        { "id": "attribuire-tesi", "etichetta": "Attribuire una tesi", "descrizione": "Riferire la posizione di un autore senza farla propria." },
+        { "id": "segnalare-lacuna", "etichetta": "Segnalare una lacuna", "descrizione": "Indicare cosa la ricerca esistente non ha ancora affrontato." },
+        { "id": "segnalare-consenso", "etichetta": "Segnalare un consenso", "descrizione": "Registrare un punto su cui gli studiosi concordano." },
+        { "id": "segnalare-disaccordo", "etichetta": "Segnalare un disaccordo", "descrizione": "Registrare un punto su cui la letteratura è divisa." },
+        { "id": "prendere-distanza", "etichetta": "Prendere le distanze", "descrizione": "Marcare con misura il proprio dissenso da una posizione altrui." },
+        { "id": "allinearsi", "etichetta": "Allinearsi a una posizione", "descrizione": "Dichiarare a quale filone o posizione il lavoro si accosta." }
+      ]
+    },
+    {
+      "id": "metodo",
+      "prefisso": "met",
+      "etichetta": "Metodo e materiali",
+      "descrizione": "Rendere conto di come si è lavorato e su cosa.",
+      "funzioni": [
+        { "id": "descrivere-corpus", "etichetta": "Descrivere corpus e materiali", "descrizione": "Presentare i materiali o i dati su cui si basa l'analisi." },
+        { "id": "descrivere-procedura", "etichetta": "Descrivere la procedura", "descrizione": "Esporre i passi seguiti, in modo replicabile." },
+        { "id": "giustificare-scelta-metodologica", "etichetta": "Giustificare una scelta metodologica", "descrizione": "Motivare perché si è scelto questo metodo e non un altro." },
+        { "id": "dichiarare-criteri", "etichetta": "Dichiarare i criteri", "descrizione": "Esplicitare i criteri di selezione, inclusione o classificazione." },
+        { "id": "riferire-strumenti", "etichetta": "Riferire gli strumenti", "descrizione": "Indicare strumenti, software o apparati impiegati." }
+      ]
+    },
+    {
+      "id": "risultati",
+      "prefisso": "ris",
+      "etichetta": "Presentare i dati",
+      "descrizione": "Esporre ciò che l'analisi ha prodotto, prima di interpretarlo.",
+      "funzioni": [
+        { "id": "introdurre-risultato", "etichetta": "Introdurre un risultato", "descrizione": "Aprire l'esposizione di un dato o di un esito dell'analisi." },
+        { "id": "rinviare-a-tabella", "etichetta": "Rinviare a tabella o figura", "descrizione": "Indirizzare il lettore a una tabella o figura senza duplicarla nel testo." },
+        { "id": "descrivere-andamento", "etichetta": "Descrivere un andamento", "descrizione": "Raccontare come una grandezza cresce, cala o si stabilizza." },
+        { "id": "quantificare", "etichetta": "Quantificare", "descrizione": "Dare i numeri di un fenomeno in forma discorsiva." },
+        { "id": "confrontare", "etichetta": "Confrontare", "descrizione": "Mettere a fronte due dati, gruppi o condizioni." },
+        { "id": "segnalare-anomalia", "etichetta": "Segnalare un'anomalia", "descrizione": "Evidenziare un dato che si discosta dal quadro generale." }
+      ]
+    },
+    {
+      "id": "interpretare",
+      "prefisso": "int",
+      "etichetta": "Interpretare",
+      "descrizione": "Passare dal dato al suo significato, dosando la forza delle affermazioni.",
+      "funzioni": [
+        { "id": "interpretare-risultato", "etichetta": "Interpretare un risultato", "descrizione": "Proporre una lettura di ciò che il dato significa." },
+        { "id": "ipotizzare-causa", "etichetta": "Ipotizzare una causa", "descrizione": "Avanzare una possibile spiegazione, dichiarandola tale." },
+        { "id": "attenuare", "etichetta": "Attenuare", "descrizione": "Ridurre la forza di un'affermazione per non promettere più di quanto i dati reggano." },
+        { "id": "rafforzare", "etichetta": "Rafforzare", "descrizione": "Dare pieno peso a un'affermazione ben sostenuta." },
+        { "id": "generalizzare-con-riserva", "etichetta": "Generalizzare con riserva", "descrizione": "Estendere il risultato oltre il caso studiato, dichiarandone i limiti." },
+        { "id": "contrastare-con-attese", "etichetta": "Contrastare con le attese", "descrizione": "Segnalare che il dato smentisce o sorprende rispetto alle ipotesi." }
+      ]
+    },
+    {
+      "id": "argomentare",
+      "prefisso": "arg",
+      "etichetta": "Argomentare",
+      "descrizione": "Condurre il ragionamento: concedere, obiettare, dedurre, esemplificare.",
+      "funzioni": [
+        { "id": "concedere", "etichetta": "Concedere", "descrizione": "Riconoscere un punto alla tesi avversa prima di rispondere." },
+        { "id": "obiettare", "etichetta": "Obiettare", "descrizione": "Introdurre un'obiezione, propria o altrui, a una tesi." },
+        { "id": "esemplificare", "etichetta": "Esemplificare", "descrizione": "Chiarire un'affermazione generale con un caso concreto." },
+        { "id": "riformulare", "etichetta": "Riformulare", "descrizione": "Ridire lo stesso concetto in altri termini per scioglierlo." },
+        { "id": "dedurre", "etichetta": "Dedurre", "descrizione": "Trarre una conseguenza da quanto appena stabilito." },
+        { "id": "porre-condizione", "etichetta": "Porre una condizione", "descrizione": "Vincolare la validità di un'affermazione a una condizione." }
+      ]
+    },
+    {
+      "id": "chiudere",
+      "prefisso": "chi",
+      "etichetta": "Chiudere",
+      "descrizione": "Tirare le fila: sintesi, limiti, prospettive, implicazioni.",
+      "funzioni": [
+        { "id": "sintetizzare", "etichetta": "Sintetizzare", "descrizione": "Ricapitolare i punti fermi del lavoro in chiusura." },
+        { "id": "dichiarare-limiti", "etichetta": "Dichiarare i limiti", "descrizione": "Ammettere i confini di validità del proprio studio." },
+        { "id": "indicare-ricerche-future", "etichetta": "Indicare ricerche future", "descrizione": "Segnalare cosa resta da fare e chi potrebbe farlo." },
+        { "id": "trarre-implicazioni", "etichetta": "Trarre le implicazioni", "descrizione": "Esplicitare le ricadute teoriche o pratiche dei risultati." }
+      ]
+    },
+    {
+      "id": "apparato",
+      "prefisso": "app",
+      "etichetta": "Apparato",
+      "descrizione": "Le parti di servizio: citazioni, ringraziamenti, dichiarazioni.",
+      "funzioni": [
+        { "id": "citare-riferire", "etichetta": "Citare e riferire", "descrizione": "Introdurre o incorniciare una citazione o un rinvio bibliografico." },
+        { "id": "ringraziare", "etichetta": "Ringraziare", "descrizione": "Formulare i ringraziamenti senza cerimonia eccessiva." },
+        { "id": "dichiarare-finanziamenti", "etichetta": "Dichiarare i finanziamenti", "descrizione": "Indicare fondi e progetti che hanno sostenuto il lavoro." },
+        { "id": "segnalare-traduzione-propria", "etichetta": "Segnalare una traduzione propria", "descrizione": "Avvertire che la traduzione di una citazione è dell'autore." }
+      ]
+    }
+  ],
+  "ambiti": [
+    { "id": "generico", "etichetta": "Generico (trasversale)" },
+    { "id": "scienze-umane", "etichetta": "Scienze umane" },
+    { "id": "scienze-sociali", "etichetta": "Scienze sociali" },
+    { "id": "scienze-naturali", "etichetta": "Scienze naturali" },
+    { "id": "medicina", "etichetta": "Medicina" },
+    { "id": "ingegneria-informatica", "etichetta": "Ingegneria e informatica" },
+    { "id": "giurisprudenza", "etichetta": "Giurisprudenza" },
+    { "id": "economia", "etichetta": "Economia" }
+  ],
+  "sezioni": [
+    { "id": "abstract", "etichetta": "Abstract" },
+    { "id": "introduzione", "etichetta": "Introduzione" },
+    { "id": "stato-arte", "etichetta": "Stato dell'arte" },
+    { "id": "metodo", "etichetta": "Metodo" },
+    { "id": "risultati", "etichetta": "Risultati" },
+    { "id": "discussione", "etichetta": "Discussione" },
+    { "id": "conclusioni", "etichetta": "Conclusioni" },
+    { "id": "apparato", "etichetta": "Apparato" },
+    { "id": "qualsiasi", "etichetta": "Qualsiasi sezione" }
+  ],
+  "tipi_testo": [
+    { "id": "articolo", "etichetta": "Articolo" },
+    { "id": "tesi", "etichetta": "Tesi" },
+    { "id": "abstract", "etichetta": "Abstract" },
+    { "id": "recensione", "etichetta": "Recensione" },
+    { "id": "progetto-ricerca", "etichetta": "Progetto di ricerca" },
+    { "id": "relazione", "etichetta": "Relazione" }
+  ],
+  "registri": [
+    { "id": "formale-standard", "etichetta": "Formale standard", "descrizione": "Il registro di default della prosa accademica: sorvegliato ma non ricercato." },
+    { "id": "formale-alto", "etichetta": "Formale alto", "descrizione": "Sostenuto, con costrutti e lessico ricercati; da usare con parsimonia." },
+    { "id": "piano", "etichetta": "Piano", "descrizione": "Diretto e disadorno; adatto a relazioni e testi didattici." }
+  ]
+}

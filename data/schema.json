@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "File di frasi del Frasario accademico italiano",
+  "description": "Ogni file in data/frasi/ è un array di frasi con questo formato. Lo schema documenta forma e tipi; i controlli che uno schema non può esprimere — valori ammessi da tassonomia.json, univocità globale degli id, coerenza tra segnaposto e variabili, coerenza prefisso/file — sono a carico di scripts/valida.mjs, che è la fonte di verità operativa.",
+  "type": "array",
+  "items": { "$ref": "#/$defs/frase" },
+  "$defs": {
+    "frase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "testo", "funzione", "sezione", "ambito", "tipo_testo", "registro", "stato"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(imp|let|met|ris|int|arg|chi|app)-[a-z]+(-[a-z]+)*-[0-9]{3}$",
+          "description": "Formato {prefisso-macroarea}-{funzione-abbreviata}-{progressivo}. Il prefisso è quello della macroarea del file che ospita la frase. Univoco su tutto il dataset; un id dismesso non si riusa mai."
+        },
+        "testo": {
+          "type": "string",
+          "minLength": 1,
+          "description": "La formula, con i segnaposto tra graffe ({X}). Una sola frase, o due se strettamente legate. Punteggiatura finale inclusa."
+        },
+        "variabili": {
+          "type": "array",
+          "description": "Obbligatorio se e solo se testo o varianti contengono segnaposto: ogni segnaposto deve avere qui la sua voce.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["nome", "descrizione"],
+            "properties": {
+              "nome": { "type": "string", "pattern": "^[A-Z][A-Za-z0-9]*$" },
+              "descrizione": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "funzione": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": { "type": "string" },
+          "description": "1–3 id di funzione dalla tassonomia. Se ne servono più di 3, la frase è troppo generica: si scarta."
+        },
+        "sezione": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string" },
+          "description": "Dove la frase tipicamente compare. Può essere [\"qualsiasi\"], e in quel caso è l'unico valore."
+        },
+        "ambito": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string" },
+          "description": "\"generico\" per le frasi trasversali (e in quel caso è l'unico valore). Le etichette specifiche sono restrizioni, non suggerimenti."
+        },
+        "tipo_testo": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string" },
+          "description": "Tipi di testo in cui la frase è appropriata."
+        },
+        "registro": {
+          "enum": ["formale-standard", "formale-alto", "piano"],
+          "description": "Uno solo."
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Quando usarla, quando no, quale errore evita. Facoltativa ma incoraggiata: è il campo che distingue il progetto da una lista di frasi."
+        },
+        "varianti": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Riformulazioni equivalenti, senza metadati propri. Stessi segnaposto dichiarati in variabili."
+        },
+        "stato": {
+          "enum": ["bozza", "verificata"],
+          "description": "Solo le frasi verificate compaiono nel sito per impostazione predefinita. La promozione a verificata è un atto di curatela umana."
+        }
+      }
+    }
+  }
+}
