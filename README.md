@@ -86,11 +86,20 @@ build a ogni push e verifica che `frasario.json` sia allineato ai sorgenti.
 
 ## Da dove vengono le frasi
 
-Da italiano accademico reale, pubblicato e ad accesso aperto (archivi IRIS,
-riviste OJS italiane, DOAJ). Mai tradotte da risorse protette, mai generate in
-blocco da un modello linguistico: l'automazione può proporre candidati in
-`bozza`, ma solo la curatela umana promuove una frase a `verificata`.
-I criteri di ammissione sono in [CONTRIBUTING.md](CONTRIBUTING.md).
+Da italiano accademico reale, pubblicato e ad accesso aperto (riviste OJS
+italiane raccolte via OAI-PMH). Mai tradotte da risorse protette, mai generate
+in blocco da un modello linguistico: l'automazione può proporre candidati in
+`bozza`, ma solo la curatela umana promuove una frase a `verificata`, e ogni
+frase verificata ha le sue occorrenze documentate in `data/provenienza.json`.
+Fonti, licenze, verifiche TDM ed esclusioni sono documentate testata per
+testata in [docs/metodo-fonti.md](docs/metodo-fonti.md); i criteri di
+ammissione sono in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+**Limite dichiarato**: il corpus attuale copre tre degli otto ambiti della
+tassonomia (scienze umane, scienze sociali, giurisprudenza). Economia,
+medicina, scienze naturali e ingegneria/informatica non hanno ancora
+copertura: il dataset non attribuisce a quegli ambiti frasi attestate finché
+non entrano fonti adeguate.
 
 ## Contribuire
 

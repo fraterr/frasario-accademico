@@ -1,0 +1,93 @@
+# Metodo e fonti del corpus
+
+Questo documento risponde alla domanda che un lettore critico farà per prima:
+*da dove vengono le frasi, e con quale diritto le avete estratte?*
+
+## Principio
+
+Le formule del frasario sono estratte da **italiano accademico reale,
+pubblicato e ad accesso aperto**. Non sono tradotte da risorse in altre
+lingue (in particolare non dall'Academic Phrasebank di Manchester, che è
+proprietà intellettuale di quell'ateneo) e non sono generate in blocco da
+modelli linguistici. L'automazione produce candidati; una frase entra nel
+dataset come `verificata` solo dopo curatela umana, con le occorrenze
+documentate in `data/provenienza.json` (rivista, anno, articolo).
+
+## Base giuridica dell'estrazione
+
+1. **Text and data mining.** L'estrazione di pattern fraseologici da opere
+   lecitamente accessibili ricade nelle eccezioni per estrazione di testo e
+   dati degli artt. 70-*ter* (ricerca scientifica) e 70-*quater* (uso
+   generale, salvo opt-out) della l. 633/1941, che recepiscono gli artt. 3 e
+   4 della direttiva (UE) 2019/790.
+2. **Natura dei frammenti estratti.** Le formule raccolte («nei limiti del
+   campione esaminato», «va tuttavia rilevato che») sono brevi, formulari e
+   prive di carattere creativo: non costituiscono espressione protetta, e la
+   loro raccolta non riproduce alcuna parte originale delle opere sorgenti.
+3. **Il corpus non è ridistribuito.** I PDF scaricati restano nella
+   directory locale `/corpus`, esclusa dal repository via `.gitignore`. Ciò
+   che viene pubblicato è soltanto il dataset di formule con i relativi
+   metadati di provenienza (rivista, anno, link all'articolo).
+4. **Rispetto dell'opt-out.** Prima di includere una fonte verifichiamo
+   `robots.txt` e `/.well-known/tdmrep.json` (TDM Reservation Protocol). Se
+   una fonte esprime una riserva — anche quando formalmente non indirizzata
+   al nostro strumento — la escludiamo (vedi sotto il caso *Argomenti*).
+
+Questa non è consulenza legale; se il progetto cresce, il quadro va
+verificato da chi di dovere.
+
+### Perché le licenze NC e ND non ostano all'estrazione
+
+Una delle riviste in corpus (RPD) pubblica con licenza CC BY-NC-ND. Le
+clausole NC (non commerciale) e ND (niente derivati) condizionano il
+riutilizzo dell'**opera protetta**: articoli, loro traduzioni, adattamenti.
+L'estrazione di formule fraseologiche non riutilizza l'opera in nessuno di
+questi sensi — i frammenti formulari non raggiungono la soglia di
+originalità e quindi non sono oggetto della licenza; l'attività di mining è
+coperta dalle eccezioni di legge, che operano a prescindere dalla licenza;
+e il corpus non viene né ripubblicato né ridistribuito. Le clausole NC e ND,
+in breve, non hanno presa su ciò che effettivamente preleviamo.
+
+## Riviste incluse
+
+Ogni testata è stata verificata a mano il 25 luglio 2026, prima
+dell'inclusione: endpoint OAI-PMH funzionante (`verb=Identify`), full text
+PDF scaricabile, prevalenza di italiano su un campione di 100 record,
+licenza dichiarata nelle pagine della rivista, `robots.txt` e
+`/.well-known/tdmrep.json` privi di riserve TDM.
+
+| Testata | Ateneo/editore | Ambito | Licenza | Endpoint OAI-PMH | Verifiche |
+|---|---|---|---|---|---|
+| Enthymema | Università di Milano | scienze umane (teoria della letteratura) | CC BY 4.0 | `riviste.unimi.it/index.php/enthymema/oai` | ok; robots: solo `Crawl-delay: 10`, rispettato dallo script |
+| Stato, Chiese e pluralismo confessionale | Università di Milano | giurisprudenza | CC BY-SA 4.0 | `riviste.unimi.it/index.php/statoechiese/oai` | ok; robots: solo `Crawl-delay: 10`, rispettato dallo script |
+| Ricerche di Pedagogia e Didattica | Università di Bologna | scienze umane (pedagogia) | CC BY-NC-ND 4.0 | `rpd.unibo.it/oai` | ok; robots senza riserve TDM; su NC/ND vedi sopra |
+| SocietàMutamentoPolitica | Firenze University Press | scienze sociali (sociologia) | CC BY 4.0 | `oajournals.fupress.net/index.php/smp/oai` | ok; robots senza riserve |
+
+La raccolta avviene esclusivamente via **OAI-PMH** — l'interfaccia che le
+riviste espongono deliberatamente per l'interoperabilità — con uno
+User-Agent che identifica il progetto, mai con scraping delle pagine web.
+
+## Testate valutate ed escluse
+
+| Testata | Ambito | Motivo dell'esclusione |
+|---|---|---|
+| Argomenti (Università di Urbino) | economia | `robots.txt` con blocco esplicito dei crawler AI (GPTBot, anthropic-ai, Claude-Web, CCBot, ...). Il blocco non nomina il nostro harvester, ma è una riserva dichiarata contro il mining da parte di sistemi AI: la trattiamo come opt-out ex art. 70-quater ed escludiamo la testata. |
+| Moneta e Credito (Sapienza) | economia | endpoint irraggiungibile (handshake TLS fallito con più client); impossibile verificare e raccogliere. |
+| Cambio (Firenze University Press) | scienze sociali | non più presente sui domini OJS attuali dell'editore. |
+
+## Limiti dichiarati di copertura
+
+Il corpus attuale copre **tre degli otto ambiti** della tassonomia
+(scienze umane, scienze sociali, giurisprudenza). Restano senza copertura:
+**economia, medicina, scienze naturali, ingegneria e informatica** — i primi
+per le esclusioni qui sopra, gli altri perché la produzione accademica
+italiana in quegli ambiti è in larga parte in inglese o su sedi non aperte.
+Le frasi di questi ambiti, quando arriveranno, richiederanno nuove fonti
+verificate con lo stesso metodo; fino ad allora il dataset non attribuisce
+a quegli ambiti alcuna frase attestata.
+
+Un secondo limite: le annate raccolte dipendono dall'ordine di restituzione
+degli endpoint OAI (che pagina per data di registrazione del *record*, non
+di pubblicazione). La composizione per annata è documentata nei
+`metadata.jsonl` del corpus, e va tenuta d'occhio: un corpus sbilanciato su
+un periodo può confermare artificialmente ipotesi sul registro.
