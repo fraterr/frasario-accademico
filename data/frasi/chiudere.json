@@ -24,46 +24,16 @@
     ],
     "registro": "formale-standard",
     "note": "Rinuncia dichiarata e cortese: ammette la questione, ne rinvia la trattazione. Se possibile indicare dove la sede sia (una nota, un altro lavoro), o suona elusiva.",
-    "esemplare": {
-      "articolo": "statoechiese/895-1133",
-      "frase": "Non è questa la sede per analizzare anche solo in superficie le teorie e le correnti di pensiero riconducibili alla schematizzazione oppositiva che si è tentato di delineare."
-    },
-    "stato": "bozza"
-  },
-  {
-    "id": "chi-limiti-002",
-    "testo": "Non potendo trattare in questa sede {X}, mi limito a {Y}.",
-    "variabili": [
+    "esemplari": [
       {
-        "nome": "X",
-        "descrizione": "ciò che si rinuncia a trattare"
+        "articolo": "statoechiese/895-1133",
+        "frase": "Non è questa la sede per analizzare anche solo in superficie le teorie e le correnti di pensiero riconducibili alla schematizzazione oppositiva che si è tentato di delineare."
       },
       {
-        "nome": "Y",
-        "descrizione": "ciò che si offre comunque"
+        "articolo": "smp/10269-10266",
+        "frase": "Non è questa la sede per ripercorrere un dibattito così complesso, ma appare importante sottolineare che alcuni nodi irrisolti nella storia italiana si ritrovano ancora nel dibattito contemporaneo."
       }
     ],
-    "funzione": [
-      "dichiarare-limiti",
-      "delimitare-ambito"
-    ],
-    "sezione": [
-      "qualsiasi"
-    ],
-    "ambito": [
-      "giurisprudenza",
-      "scienze-sociali"
-    ],
-    "tipo_testo": [
-      "articolo",
-      "tesi"
-    ],
-    "registro": "formale-standard",
-    "note": "La versione onesta del taglio: dichiara il limite e consegna comunque qualcosa. La prima persona è legittima; l'impersonale («ci si limita») la irrigidisce.",
-    "esemplare": {
-      "articolo": "smp/10280-10277",
-      "frase": "Non potendo trattare in questa sede il problema in modo adeguato, mi limito ad aggiungere alcune considerazioni utili al nostro tema."
-    },
     "stato": "bozza"
   },
   {
@@ -91,10 +61,16 @@
     ],
     "registro": "formale-standard",
     "note": "Chiude una linea di ragionamento, non necessariamente il testo. Più conclusiva di «insomma», meno solenne di «in conclusione».",
-    "esemplare": {
-      "articolo": "enthymema/8323-8210",
-      "frase": "In definitiva, qualsiasi ipotesi sull'origine evolutiva della narrazione non può assolutamente essere in grado di rispondere a tutte e quattro le domande di Tinbergen."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/8323-8210",
+        "frase": "In definitiva, qualsiasi ipotesi sull'origine evolutiva della narrazione non può assolutamente essere in grado di rispondere a tutte e quattro le domande di Tinbergen."
+      },
+      {
+        "articolo": "enthymema/4422-5020",
+        "frase": "Da questo punto di vista, dunque, l'arte diviene un mezzo di liberazione da questa violenza, attraverso la «violenza stessa della Natura» (13). In definitiva, può arrivare a crearsi un'opposizione fra esperienza della Natura e razionalità."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -123,10 +99,16 @@
     ],
     "registro": "formale-standard",
     "note": "Da spendere una volta sola: dice al lettore che può rallentare. Se il testo ha già una sezione «Conclusioni», aprirla così è ridondante.",
-    "esemplare": {
-      "articolo": "enthymema/1756-2006",
-      "frase": "In conclusione, non c'è modo migliore per testare la perspicuità delle tesi proposte che vederle all'opera direttamente."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/1756-2006",
+        "frase": "In conclusione, non c'è modo migliore per testare la perspicuità delle tesi proposte che vederle all'opera direttamente."
+      },
+      {
+        "articolo": "smp/10282-10279",
+        "frase": "Inoltre, si conviveva e ci si separava. In conclusione, la famiglia del passato non era una famiglia stabile."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -154,10 +136,16 @@
     ],
     "registro": "formale-standard",
     "note": "Ricapitolazione retrospettiva: arriva dopo l'elenco, non prima. L'inciso funziona anche a metà frase: «possiamo sottolineare – in estrema sintesi – ...».",
-    "esemplare": {
-      "articolo": "enthymema/789-1000",
-      "frase": "Sono questi in estrema sintesi i cardini del pensiero di Meir Sternberg che si spera siano stati adeguatamente offerti al lettore italiano."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/789-1000",
+        "frase": "Sono questi in estrema sintesi i cardini del pensiero di Meir Sternberg che si spera siano stati adeguatamente offerti al lettore italiano."
+      },
+      {
+        "articolo": "statoechiese/892-1130",
+        "frase": "Questo in estrema sintesi è ciò che alcune confessioni religiose stabiliscono per quanto riguarda il diritto-dovere dei genitori di educare i figli."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -185,10 +173,16 @@
     ],
     "registro": "formale-standard",
     "note": "Trasforma il riepilogo in premessa: quanto detto diventa base per l'ultima mossa. Regge bene la proposta finale o la riformulazione della tesi.",
-    "esemplare": {
-      "articolo": "enthymema/419-581",
-      "frase": "In conclusione e alla luce di quanto si è osservato in queste pagine, possiamo proporre una riformulazione della questione aggiungendo alle definizioni correnti alcune determinazioni fondamentali."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/419-581",
+        "frase": "In conclusione e alla luce di quanto si è osservato in queste pagine, possiamo proporre una riformulazione della questione aggiungendo alle definizioni correnti alcune determinazioni fondamentali."
+      },
+      {
+        "articolo": "statoechiese/892-1130",
+        "frase": "Alla luce di quanto appena detto, non è condivisibile l'affermazione di M."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -219,10 +213,16 @@
     "varianti": [
       "Come si è cercato di mettere in evidenza, {X}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/4956-5032",
-      "frase": "Come si è cercato di mostrare, infatti, la fusione di prima e terza persona non avviene solo in presenza di un full insight into minds of protagonists."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/4956-5032",
+        "frase": "Come si è cercato di mostrare, infatti, la fusione di prima e terza persona non avviene solo in presenza di un full insight into minds of protagonists."
+      },
+      {
+        "articolo": "statoechiese/954-1180",
+        "frase": "Nei Paesi europei, recettori di flussi migratori, la diversità culturale 'importata' dagli immigrati mette in crisi non solo gli equilibri socioeconomici, ma – come si è cercato di evidenziare nelle pagine precedenti – anche il diritto penale."
+      }
+    ],
     "stato": "bozza"
   }
 ]

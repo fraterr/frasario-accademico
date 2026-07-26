@@ -28,10 +28,16 @@
     "varianti": [
       "Il presente lavoro si propone di {X}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/6691-6637",
-      "frase": "Il presente contributo si propone di delineare le principali modalità di rappresentazione della psichiatria e della sofferenza psichica in relazione, specificatamente, al tema della cura."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/6691-6637",
+        "frase": "Il presente contributo si propone di delineare le principali modalità di rappresentazione della psichiatria e della sofferenza psichica in relazione, specificatamente, al tema della cura."
+      },
+      {
+        "articolo": "enthymema/419-581",
+        "frase": "Lasciando da parte la questione dei piaceri, il presente lavoro si propone di raggiungere un equilibrio analogo nel rapporto tra parti e intero, argomento estremamente significativo ora che nell'approccio alla temporalità narrativa stiamo volgendo da una trattazione empirica a una cogenza logica e teleologica."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -59,10 +65,16 @@
     ],
     "registro": "formale-standard",
     "note": "Più asciutta di «si propone di», e funziona anche a metà testo per rimettere a fuoco. La costruzione «è quello di» è idiomatica: «l'obiettivo è di» suona monco.",
-    "esemplare": {
-      "articolo": "statoechiese/4817-4887",
-      "frase": "L'obiettivo è quello di ottenere un rendimento maggiore del 6% annuo per tutti i prestatori."
-    },
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4817-4887",
+        "frase": "L'obiettivo è quello di ottenere un rendimento maggiore del 6% annuo per tutti i prestatori."
+      },
+      {
+        "articolo": "rpd/7098-6824",
+        "frase": "L'obiettivo è quello di attivare strategie di prevenzione a partire dal mondo giovanile, dalla famiglia alla scuola, all'università, alle istituzioni culturali extrascolastiche, agli spazi pubblici."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -89,10 +101,16 @@
     ],
     "registro": "formale-standard",
     "note": "Il futuro («cercherò di», «si vedrà») è la marca dell'annuncio; regge sia la prima persona sia l'impersonale. In un articolo breve un annuncio basta: ripetuto diventa un tic.",
-    "esemplare": {
-      "articolo": "enthymema/585-775",
-      "frase": "Nelle pagine che seguono cercherò quindi di rilevare alcune questioni teoriche e le loro implicazioni metodologiche, ma le conclusioni raggiunte non potranno che essere parziali e provvisorie."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/585-775",
+        "frase": "Nelle pagine che seguono cercherò quindi di rilevare alcune questioni teoriche e le loro implicazioni metodologiche, ma le conclusioni raggiunte non potranno che essere parziali e provvisorie."
+      },
+      {
+        "articolo": "smp/10261-10258",
+        "frase": "Nelle pagine che seguono tratterò di un solo colore, il “rosso”."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -119,10 +137,16 @@
     ],
     "registro": "formale-standard",
     "note": "Rinvio in avanti che crea attesa senza dettagliare. Da usare solo se la promessa viene poi mantenuta in un punto riconoscibile del testo.",
-    "esemplare": {
-      "articolo": "rpd/1513-888",
-      "frase": "Come vedremo in seguito, alcune delle premesse fin qui esposte sono state confermate, mentre altre non hanno trovato riscontro nelle risposte raccolte."
-    },
+    "esemplari": [
+      {
+        "articolo": "rpd/1513-888",
+        "frase": "Come vedremo in seguito, alcune delle premesse fin qui esposte sono state confermate, mentre altre non hanno trovato riscontro nelle risposte raccolte."
+      },
+      {
+        "articolo": "smp/10287-10284",
+        "frase": "Come vedremo in seguito, il modello mediterraneo di welfare è caratterizzato dall'importanza della famiglia (fondamentalmente delle donne) per quel che concerne l'offerta di forme assistenziali."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -154,10 +178,16 @@
     ],
     "registro": "formale-standard",
     "note": "Inciso prolettico: promette l'approfondimento senza interrompere l'argomentazione. «Meglio» presuppone che il punto sia già stato toccato di sfuggita.",
-    "esemplare": {
-      "articolo": "statoechiese/4760-4849",
-      "frase": "La distinzione formale tra funzionari pubblici e altri agenti del servizio pubblico amministrativo non è peraltro rilevante, dal momento che, come meglio si vedrà, gli aspetti della disciplina della funzione pubblica che toccano l'esercizio dell'obiezione di coscienza non si differenziano sostanzialmente per gli uni e per gli altri."
-    },
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4760-4849",
+        "frase": "La distinzione formale tra funzionari pubblici e altri agenti del servizio pubblico amministrativo non è peraltro rilevante, dal momento che, come meglio si vedrà, gli aspetti della disciplina della funzione pubblica che toccano l'esercizio dell'obiezione di coscienza non si differenziano sostanzialmente per gli uni e per gli altri."
+      },
+      {
+        "articolo": "smp/10449-10446",
+        "frase": "I partiti italiani, e ancor più i partiti di massa, come meglio si vedrà nel corso del presente saggio, costituivano l'alfa e l'omega del processo politico, a qualunque livello esso venisse considerato: dalla formazione dei governi sino all'organizzazione della raccolta di firme nel più piccolo e sperduto dei paesi."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -188,10 +218,16 @@
     "varianti": [
       "Il testo si articola in {X}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/4878-5031",
-      "frase": "Il lavoro si articola in due volumi."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/4878-5031",
+        "frase": "Il lavoro si articola in due volumi."
+      },
+      {
+        "articolo": "rpd/5367-5101",
+        "frase": "Il libro si articola in due parti."
+      }
+    ],
     "stato": "bozza"
   }
 ]

@@ -77,15 +77,19 @@
           "items": { "type": "string", "minLength": 1 },
           "description": "Riformulazioni equivalenti, senza metadati propri. Stessi segnaposto dichiarati in variabili."
         },
-        "esemplare": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["articolo", "frase"],
-          "properties": {
-            "articolo": { "type": "string", "minLength": 1 },
-            "frase": { "type": "string", "minLength": 1 }
+        "esemplari": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["articolo", "frase"],
+            "properties": {
+              "articolo": { "type": "string", "minLength": 1 },
+              "frase": { "type": "string", "minLength": 1 }
+            }
           },
-          "description": "La frase reale del corpus, verbatim, da cui il testo è stato ricavato, con l'id dell'articolo (rivista/articolo). Obbligatorio per le bozze: in triage si confronta con il testo redatto per vedere se la redazione ha astratto o ha inventato. Resta nei sorgenti; costruisci.mjs lo esclude da frasario.json."
+          "description": "Frasi reali del corpus, verbatim, da cui il testo è stato ricavato, con l'id dell'articolo (rivista/articolo). Obbligatorio per le bozze. Se la frase ha segnaposto servono ALMENO DUE esemplari, da articoli distinti, con riempimenti diversi dello stesso slot: se non esistono, lo slot è contenuto congelato e la frase va riformulata. La validazione lo impone. Resta nei sorgenti; costruisci.mjs lo esclude da frasario.json."
         },
         "stato": {
           "enum": ["bozza", "verificata"],

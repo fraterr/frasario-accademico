@@ -52,7 +52,7 @@ const RE_SEGNAPOSTO = /\{([^{}]+)\}/g;
 const RE_NOME_VARIABILE = /^[A-Z][A-Za-z0-9]*$/;
 const RE_PUNTEGGIATURA_FINALE = /[.!?…]["'»)\]]*$/;
 
-const CAMPI_NOTI = new Set(['id', 'testo', 'variabili', 'funzione', 'sezione', 'ambito', 'tipo_testo', 'registro', 'note', 'varianti', 'esemplare', 'stato']);
+const CAMPI_NOTI = new Set(['id', 'testo', 'variabili', 'funzione', 'sezione', 'ambito', 'tipo_testo', 'registro', 'note', 'varianti', 'esemplari', 'stato']);
 const CAMPI_OBBLIGATORI = ['id', 'testo', 'funzione', 'sezione', 'ambito', 'tipo_testo', 'registro', 'stato'];
 
 const estraiSegnaposto = testo => [...testo.matchAll(RE_SEGNAPOSTO)].map(m => m[1]);
@@ -208,17 +208,31 @@ for (const macro of tassonomia.macroaree) {
         errore(nome, rif, 'frase verificata senza occorrenze in data/provenienza.json');
       }
     }
-    // una bozza deve nascere da una frase reale del corpus, non da un n-gramma
-    if ('esemplare' in frase) {
-      const e = frase.esemplare;
-      if (typeof e !== 'object' || e === null || Array.isArray(e) ||
-          typeof e.articolo !== 'string' || e.articolo.trim() === '' ||
-          typeof e.frase !== 'string' || e.frase.trim() === '' ||
-          Object.keys(e).some(c => c !== 'articolo' && c !== 'frase')) {
-        errore(nome, rif, 'esemplare deve avere esattamente "articolo" e "frase", non vuoti');
+    // ogni frase nasce da frasi reali del corpus; se ha segnaposto, servono
+    // ALMENO DUE esemplari da articoli distinti (riempimenti diversi dello
+    // stesso slot), o lo slot è contenuto congelato
+    const haVariabili = Array.isArray(frase.variabili) && frase.variabili.length > 0;
+    if ('esemplari' in frase) {
+      const es = frase.esemplari;
+      if (!Array.isArray(es) || es.length === 0) {
+        errore(nome, rif, 'esemplari deve essere un array non vuoto');
+      } else {
+        for (const e of es) {
+          if (typeof e !== 'object' || e === null || Array.isArray(e) ||
+              typeof e.articolo !== 'string' || e.articolo.trim() === '' ||
+              typeof e.frase !== 'string' || e.frase.trim() === '' ||
+              Object.keys(e).some(c => c !== 'articolo' && c !== 'frase')) {
+            errore(nome, rif, 'ogni esemplare deve avere esattamente "articolo" e "frase", non vuoti');
+          }
+        }
+        const articoliDistinti = new Set(es.map(e => e.articolo)).size;
+        const frasiDistinte = new Set(es.map(e => e.frase)).size;
+        if (haVariabili && (es.length < 2 || articoliDistinti < 2 || frasiDistinte < 2)) {
+          errore(nome, rif, 'frase con segnaposto: servono almeno 2 esemplari distinti da articoli distinti');
+        }
       }
-    } else if (frase.stato === 'bozza') {
-      errore(nome, rif, 'bozza senza esemplare: ogni bozza nasce da una frase reale del corpus');
+    } else if (frase.stato === 'bozza' || haVariabili) {
+      errore(nome, rif, 'esemplari mancanti: ogni frase nasce da frasi reali del corpus');
     }
   });
 }

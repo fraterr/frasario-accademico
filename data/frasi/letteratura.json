@@ -30,10 +30,16 @@
       "Resta da stabilire {X}.",
       "Resta da chiarire {X}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/2212-2439",
-      "frase": "Se vi è consapevolezza della complessità e dell'instabilità di tutta la realtà, resta da capire come raccontarle e con quali strumenti."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/2212-2439",
+        "frase": "Se vi è consapevolezza della complessità e dell'instabilità di tutta la realtà, resta da capire come raccontarle e con quali strumenti."
+      },
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "Resta da capire se chaosmos è una mescolanza tra contrari, e non invece la sintesi impossibile tra correlativi agonistici."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -65,10 +71,16 @@
     "varianti": [
       "{X} è ancora poco studiato."
     ],
-    "esemplare": {
-      "articolo": "rpd/5359-5093",
-      "frase": "Fu dunque una figura centrale del movimento Montessoriano italiano del tempo, il cui ruolo, in questo ambito, è ancora poco conosciuto e non debitamente approfondito."
-    },
+    "esemplari": [
+      {
+        "articolo": "rpd/5359-5093",
+        "frase": "Fu dunque una figura centrale del movimento Montessoriano italiano del tempo, il cui ruolo, in questo ambito, è ancora poco conosciuto e non debitamente approfondito."
+      },
+      {
+        "articolo": "statoechiese/6509-6435",
+        "frase": "Non è questa la sede per approfondire un aspetto ancora poco esplorato del tema, tuttavia possiamo concludere con due osservazioni che mostrano una interrelazione tra la responsabilità retrospettiva e quella prospettica."
+      }
+    ],
     "stato": "bozza"
   }
 ]

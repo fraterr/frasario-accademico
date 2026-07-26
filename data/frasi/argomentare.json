@@ -28,10 +28,16 @@
     ],
     "registro": "formale-standard",
     "note": "Bilancia due verità in tensione; il punto proprio va nel secondo membro, posizione naturalmente enfatica. Non usarla se i due lati non sono entrambi difendibili.",
-    "esemplare": {
-      "articolo": "statoechiese/4614-4733",
-      "frase": "Tali eventi, se da un lato sono assolutamente necessari per il prosieguo dell'attività economica, dall'altro potrebbero alterare la condizione patrimoniale dei singoli soci."
-    },
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4614-4733",
+        "frase": "Tali eventi, se da un lato sono assolutamente necessari per il prosieguo dell'attività economica, dall'altro potrebbero alterare la condizione patrimoniale dei singoli soci."
+      },
+      {
+        "articolo": "enthymema/789-1000",
+        "frase": "Se da un lato XXXII David Herman, Cognitive Narratology, cit."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -66,10 +72,16 @@
     "varianti": [
       "Se è vero che {X}, è anche vero che {Y}."
     ],
-    "esemplare": {
-      "articolo": "rpd/7091-6817",
-      "frase": "Se è vero che nelle situazioni estreme è possibile rintracciare delle spiegazioni psichiatriche, è altrettanto vero che la mancanza di empatia è presente anche nell'ordinarietà, e gli atti esplicitati a volte rasentano l'assurdo e privano la relazione del volto stesso dell'umanità."
-    },
+    "esemplari": [
+      {
+        "articolo": "rpd/7091-6817",
+        "frase": "Se è vero che nelle situazioni estreme è possibile rintracciare delle spiegazioni psichiatriche, è altrettanto vero che la mancanza di empatia è presente anche nell'ordinarietà, e gli atti esplicitati a volte rasentano l'assurdo e privano la relazione del volto stesso dell'umanità."
+      },
+      {
+        "articolo": "statoechiese/891-1129",
+        "frase": "Senza dimenticare che, se è vero che, come osserva l'on."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -104,10 +116,16 @@
     ],
     "registro": "formale-standard",
     "note": "Concessione in miniatura dentro la frase: nega un requisito atteso e afferma lo stesso. Il gerundio risparmia un'intera subordinata concessiva.",
-    "esemplare": {
-      "articolo": "rpd/1506-882",
-      "frase": "I responsabili dei servizi comunali hanno sottolineato che, pur non essendo tematizzato esplicitamente nelle programmazioni, il gioco spontaneo nelle scuole è presente."
-    },
+    "esemplari": [
+      {
+        "articolo": "rpd/1506-882",
+        "frase": "I responsabili dei servizi comunali hanno sottolineato che, pur non essendo tematizzato esplicitamente nelle programmazioni, il gioco spontaneo nelle scuole è presente."
+      },
+      {
+        "articolo": "smp/10477-10474",
+        "frase": "Ma pur non essendo arrivato al punto di agire,visse tenendosi sempre pronto."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -138,10 +156,16 @@
     ],
     "registro": "formale-alto",
     "note": "Somma «pur» ed «è però»: la concessione più cerimoniosa della famiglia. In un testo asciutto preferire «se è vero che..., è altrettanto vero che...».",
-    "esemplare": {
-      "articolo": "enthymema/8082-8255",
-      "frase": "Se è pur vero che l'atto di minaccia è indifferente al bastone che brandisce e non userà, è però altrettanto vero che minacciando si brandisce un bastone perché risulta essere l'attrezzo adeguato alla minaccia."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/8082-8255",
+        "frase": "Se è pur vero che l'atto di minaccia è indifferente al bastone che brandisce e non userà, è però altrettanto vero che minacciando si brandisce un bastone perché risulta essere l'attrezzo adeguato alla minaccia."
+      },
+      {
+        "articolo": "enthymema/419-581",
+        "frase": "È pur vero che il dramma necessità di una compattezza unidirezio- 40."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -169,10 +193,16 @@
     ],
     "registro": "formale-standard",
     "note": "Concede il punto prima della replica e regge il congiuntivo («che esista»). Se non segue una replica, non è una concessione: è una resa.",
-    "esemplare": {
-      "articolo": "enthymema/1761-2011",
-      "frase": "Se esiste – e non si può negare che esista – un rapporto fra autore e lettore, occorre che l'intermediario si ponga il problema di quali siano i limiti della sua attività di interposizione."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/1761-2011",
+        "frase": "Se esiste – e non si può negare che esista – un rapporto fra autore e lettore, occorre che l'intermediario si ponga il problema di quali siano i limiti della sua attività di interposizione."
+      },
+      {
+        "articolo": "smp/10426-10423",
+        "frase": "Ciò detto, non si può negare che anche in Spagna il fenomeno del razzismo sostenuto da frange con posizioni estreme sia in aumento."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -201,10 +231,16 @@
     ],
     "registro": "formale-standard",
     "note": "Annuncia il secondo sguardo che corregge l'apparenza. Funziona dopo aver esposto con onestà la posizione da rivedere, non come scorciatoia per liquidarla.",
-    "esemplare": {
-      "articolo": "enthymema/774-981",
-      "frase": "Ma a ben vedere, sostiene Menzio, tale etica non è affatto assente nella poesia mallarmena."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/774-981",
+        "frase": "Ma a ben vedere, sostiene Menzio, tale etica non è affatto assente nella poesia mallarmena."
+      },
+      {
+        "articolo": "enthymema/788-999",
+        "frase": "Perché allora la contemporaneità, a ben vedere, non si è realizzata?"
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -231,10 +267,16 @@
     ],
     "registro": "formale-standard",
     "note": "Obiezione frontale con «esattamente» come ammortizzatore: non nega tutto, corregge. Le attestazioni vengono da una sola rivista: verificare in triage che non sia un tic d'autore.",
-    "esemplare": {
-      "articolo": "smp/10259-10256",
-      "frase": "Tuttavia, le cose non stanno esattamente così."
-    },
+    "esemplari": [
+      {
+        "articolo": "smp/10259-10256",
+        "frase": "Tuttavia, le cose non stanno esattamente così."
+      },
+      {
+        "articolo": "smp/10449-10446",
+        "frase": "Tuttavia, le cose non stanno esattamente in questo modo e meritano una più approfondita analisi."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -264,10 +306,16 @@
     "varianti": [
       "Ciò però non significa che {X}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/1748-1998",
-      "frase": "Ciò non significa che tale distinzione non possa operare come «conseguenza» di un generale assunto interpretativo."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/1748-1998",
+        "frase": "Ciò non significa che tale distinzione non possa operare come «conseguenza» di un generale assunto interpretativo."
+      },
+      {
+        "articolo": "rpd/6214-5981",
+        "frase": "Tutto ciò non significa che il sé sia l'autore o la radice del pensiero e delle sensazioni, né il suo luogo esclusivo” (Ibid."
+      }
+    ],
     "stato": "bozza"
   }
 ]

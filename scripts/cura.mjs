@@ -69,9 +69,9 @@ function mostra(f, posizione) {
   console.log('\n' + '─'.repeat(72));
   console.log(`[${posizione}/${coda.length}] ${f.id}`);
   console.log(`  ${f.testo}`);
-  if (f.esemplare) {
-    console.log(`  dal corpus (${f.esemplare.articolo}):`);
-    console.log(`    «${f.esemplare.frase}»`);
+  for (const e of f.esemplari ?? []) {
+    console.log(`  dal corpus (${e.articolo}):`);
+    console.log(`    «${e.frase}»`);
   }
   for (const v of f.variabili ?? []) console.log(`    {${v.nome}} = ${v.descrizione}`);
   for (const va of f.varianti ?? []) console.log(`  variante: ${va}`);

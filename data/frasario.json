@@ -2,7 +2,7 @@
   "nome": "Frasario accademico italiano",
   "descrizione": "Formule fraseologiche dell’italiano accademico, organizzate per funzione retorica.",
   "licenza": "CC BY-SA 4.0",
-  "totale": 39,
+  "totale": 38,
   "verificate": 0,
   "tassonomia": {
     "versione": 1,
@@ -1357,38 +1357,6 @@
       ],
       "registro": "formale-standard",
       "note": "Rinuncia dichiarata e cortese: ammette la questione, ne rinvia la trattazione. Se possibile indicare dove la sede sia (una nota, un altro lavoro), o suona elusiva.",
-      "stato": "bozza"
-    },
-    {
-      "id": "chi-limiti-002",
-      "testo": "Non potendo trattare in questa sede {X}, mi limito a {Y}.",
-      "variabili": [
-        {
-          "nome": "X",
-          "descrizione": "ciò che si rinuncia a trattare"
-        },
-        {
-          "nome": "Y",
-          "descrizione": "ciò che si offre comunque"
-        }
-      ],
-      "funzione": [
-        "dichiarare-limiti",
-        "delimitare-ambito"
-      ],
-      "sezione": [
-        "qualsiasi"
-      ],
-      "ambito": [
-        "giurisprudenza",
-        "scienze-sociali"
-      ],
-      "tipo_testo": [
-        "articolo",
-        "tesi"
-      ],
-      "registro": "formale-standard",
-      "note": "La versione onesta del taglio: dichiara il limite e consegna comunque qualcosa. La prima persona è legittima; l'impersonale («ci si limita») la irrigidisce.",
       "stato": "bozza"
     },
     {

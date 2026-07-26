@@ -24,10 +24,16 @@
     ],
     "registro": "formale-alto",
     "note": "Doppia cautela: condizionale più «lecito». Da riservare alle conclusioni che scavalcano i dati; per attenuazioni di routine basta «sembra».",
-    "esemplare": {
-      "articolo": "enthymema/419-581",
-      "frase": "Alla luce di quanto brevemente osservato, sembrerebbe lecito sostenere la validità dell'analogia proposta, pur mantenendo la diversità degli ambiti di applicazione."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/419-581",
+        "frase": "Alla luce di quanto brevemente osservato, sembrerebbe lecito sostenere la validità dell'analogia proposta, pur mantenendo la diversità degli ambiti di applicazione."
+      },
+      {
+        "articolo": "enthymema/4826-5023",
+        "frase": "Poi però c'era vitello e ananasso, sembrerebbe che insieme non c'entrano un cazzo invece era squisito."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -54,10 +60,16 @@
     ],
     "registro": "formale-standard",
     "note": "Impersonale e lieve: presenta la lettura come impressione condivisibile più che come tesi. Con dati forti alle spalle suona falsa modestia: lì meglio asserire.",
-    "esemplare": {
-      "articolo": "enthymema/7970-7655",
-      "frase": "Si direbbe che la desidera, la vuole."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "Si direbbe che la desidera, la vuole."
+      },
+      {
+        "articolo": "rpd/1518-893",
+        "frase": "Si direbbe che, mentre questi genitori ostentano una visione pedagogicamente emancipata sulla identità e sulla funzione dei giocattoli, i loro figli li smentiscono almeno in parte confermando ruoli e stereotipi ludici."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -85,10 +97,16 @@
     ],
     "registro": "formale-standard",
     "note": "«Forse» dentro il modale: l'ipotesi resta avanzata ma revocabile. Regge bene le proposte terminologiche («si può forse parlare di...»).",
-    "esemplare": {
-      "articolo": "enthymema/2212-2439",
-      "frase": "Per quanto insolito, si può forse parlare di uno scetticismo costruttivo, moderato – chissà se Hume ne farà tesoro, pur non riferendosi mai esplicitamente a Montaigne?"
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/2212-2439",
+        "frase": "Per quanto insolito, si può forse parlare di uno scetticismo costruttivo, moderato – chissà se Hume ne farà tesoro, pur non riferendosi mai esplicitamente a Montaigne?"
+      },
+      {
+        "articolo": "enthymema/788-999",
+        "frase": "Si può forse dire che la fenomenologia si evolve?"
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -117,10 +135,16 @@
     ],
     "registro": "formale-standard",
     "note": "Litote che attenua rafforzando: nega l'eccesso invece di dichiarare la cautela. Più assertiva di «sembrerebbe»: da usare quando gli indizi convergono.",
-    "esemplare": {
-      "articolo": "statoechiese/4679-4791",
-      "frase": "L'affermazione offre lo spunto per alcune riflessioni e forse non è azzardato ritenere che in essa si possa scorgere, oltre alla personale sensibilità del giurista piemontese, anche il segno di un mutato spirito dei tempi."
-    },
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4679-4791",
+        "frase": "L'affermazione offre lo spunto per alcune riflessioni e forse non è azzardato ritenere che in essa si possa scorgere, oltre alla personale sensibilità del giurista piemontese, anche il segno di un mutato spirito dei tempi."
+      },
+      {
+        "articolo": "statoechiese/936-1162",
+        "frase": "Se, peraltro, si considera che la Ucoii, autrice della contestata presa di posizione, è presente con il suo massimo dirigente nella Consulta, non è azzardato ritenere che il Consiglio scientifico segna la presa d'atto dell'insufficienza, se non proprio del fallimento, della Consulta nel perseguimento dei suoi compiti."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -153,10 +177,16 @@
     ],
     "registro": "formale-standard",
     "note": "L'inciso «almeno in parte» ridimensiona la portata causale senza rinunciare alla tesi, e si sposta su qualsiasi verbo di effetto: spiegare, chiarire, giustificare.",
-    "esemplare": {
-      "articolo": "rpd/7090-6816",
-      "frase": "Ci piacerebbe che le parole che abbiamo speso possano contribuire, almeno in parte, a smontare rappresentazioni stereotipiche, a riflettere sulla parzialità sociale e culturale che una certa idea di educazione, certi modelli educativi, certe pratiche di accudimento e di interazione portano con sé."
-    },
+    "esemplari": [
+      {
+        "articolo": "rpd/7090-6816",
+        "frase": "Ci piacerebbe che le parole che abbiamo speso possano contribuire, almeno in parte, a smontare rappresentazioni stereotipiche, a riflettere sulla parzialità sociale e culturale che una certa idea di educazione, certi modelli educativi, certe pratiche di accudimento e di interazione portano con sé."
+      },
+      {
+        "articolo": "statoechiese/937-1163",
+        "frase": "A questa classificazione sembra almeno in parte sovrapponibile quella, delineata da J."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -183,10 +213,16 @@
     ],
     "registro": "formale-standard",
     "note": "«Il che» aggancia l'interpretazione a quanto appena detto; più discorsiva di «ciò significa». Adatta a esplicitare la portata di una norma, di un passo, di un risultato.",
-    "esemplare": {
-      "articolo": "enthymema/583-773",
-      "frase": "L'occhio sulla fronte non sta a significare che non vede e non intende se non ciò che è frutto di superbia."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/583-773",
+        "frase": "L'occhio sulla fronte non sta a significare che non vede e non intende se non ciò che è frutto di superbia."
+      },
+      {
+        "articolo": "statoechiese/905-1139",
+        "frase": "Il che sta a significare che gli ideali di rispetto, tolleranza, eguale considerazione per ogni forma di credo, risultano propri del cristianesimo e addirittura prodromici all'avvento dello Stato di Diritto."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -220,10 +256,16 @@
     "varianti": [
       "{X} lascia supporre che {Y}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/418-577",
-      "frase": "Questa formulazione lascia intendere che i meccanismi essenziali del punto di vista rappresentato riguardano precisamente questa aspettualizzazione delle percezioni."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/418-577",
+        "frase": "Questa formulazione lascia intendere che i meccanismi essenziali del punto di vista rappresentato riguardano precisamente questa aspettualizzazione delle percezioni."
+      },
+      {
+        "articolo": "enthymema/4822-5022",
+        "frase": "Il titolo lascia intendere che, alla fine, la lezione di Eleonora e della sua «recitazione spirituale» è andata a segno."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -255,10 +297,16 @@
     ],
     "registro": "formale-standard",
     "note": "Più impegnativa di «lascia intendere»: il dato spinge verso la conclusione. Il soggetto è sempre la prova, mai l'autore.",
-    "esemplare": {
-      "articolo": "statoechiese/880-1123",
-      "frase": "Proprio la volontà di riconoscere come enti ecclesiastici le sole associazioni pubbliche, induce a ritenere le aggregazioni di fedeli 73 L'art."
-    },
+    "esemplari": [
+      {
+        "articolo": "statoechiese/880-1123",
+        "frase": "Proprio la volontà di riconoscere come enti ecclesiastici le sole associazioni pubbliche, induce a ritenere le aggregazioni di fedeli 73 L'art."
+      },
+      {
+        "articolo": "statoechiese/6427-6368",
+        "frase": "I continui cambiamenti della realtà sociale, inducono a ritenere che l'arcipelago d'isole sia ormai prossimo al ricongiungersi alla terra ferma, con conseguente giuridicizzazione dei nuovi rapporti familiari14."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -289,10 +337,16 @@
     ],
     "registro": "formale-standard",
     "note": "Legge il dato come sintomo; formula asciutta cara alla prosa giuridica. Regge gli elenchi: «è indice di un mutamento, di una fiducia...».",
-    "esemplare": {
-      "articolo": "statoechiese/4902-4970",
-      "frase": "Innanzitutto perché è indice di un mutamento di posizione personale da parte dello stesso mons."
-    },
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4902-4970",
+        "frase": "Innanzitutto perché è indice di un mutamento di posizione personale da parte dello stesso mons."
+      },
+      {
+        "articolo": "statoechiese/907-1143",
+        "frase": "La laicità è tolleranza del diverso da se, è applicazione a tutto campo del principio di uguaglianza, della pari dignità dei valori e delle appartenenze, è indice di neutralità delle istituzione è soprattutto metodo per la soluzione dei conflitti in campo religioso ed etico."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -319,10 +373,16 @@
     ],
     "registro": "formale-standard",
     "note": "Regge il congiuntivo («non è un caso che conduca...»). Trasforma una coincidenza in indizio: il legame va poi argomentato, altrimenti è allusività a buon mercato.",
-    "esemplare": {
-      "articolo": "enthymema/760-969",
-      "frase": "Non è un caso che il riferimento al passato conduca allo studio di Dante."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/760-969",
+        "frase": "Non è un caso che il riferimento al passato conduca allo studio di Dante."
+      },
+      {
+        "articolo": "enthymema/6705-6650",
+        "frase": "Evidentemente non è un caso che questo libro si apra con il problema dei classici, e del canone."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -352,10 +412,16 @@
     "varianti": [
       "Non v'è dubbio che {X}."
     ],
-    "esemplare": {
-      "articolo": "enthymema/580-770",
-      "frase": "Non c'è dubbio che è questa caratteristica della scrittua inerte a impedirle di imitare la forma, dato che la sua forma non è un'attività."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/580-770",
+        "frase": "Non c'è dubbio che è questa caratteristica della scrittua inerte a impedirle di imitare la forma, dato che la sua forma non è un'attività."
+      },
+      {
+        "articolo": "smp/10293-10290",
+        "frase": "Non c'è dubbio che Jules e Jim riflette anche la loro relazione."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -382,10 +448,16 @@
     ],
     "registro": "formale-standard",
     "note": "Chiude una concessione riportando il punto fermo: ciò che resta in piedi dopo le obiezioni appena riconosciute. Naturale dopo «pur», «sebbene», «nondimeno».",
-    "esemplare": {
-      "articolo": "enthymema/582-772",
-      "frase": "Resta il fatto che noi scopriamo i poteri della narrativa solamente tramite un atto di abbandono."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/582-772",
+        "frase": "Resta il fatto che noi scopriamo i poteri della narrativa solamente tramite un atto di abbandono."
+      },
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "Resta il fatto che Heidegger non accenna minimamente alla non-coincidenza dell'Esserci con se stesso."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -412,10 +484,16 @@
     ],
     "registro": "formale-standard",
     "note": "Dichiara l'ovvietà condivisa e insieme la mette agli atti. Usarla per ciò che il lettore concederebbe comunque, non per la tesi principale: quella va argomentata.",
-    "esemplare": {
-      "articolo": "enthymema/418-577",
-      "frase": "Va da sé che questi due punti di vista non sono opposti; sono d'altronde spesso complementari e il punto di vista raccontato è seguito da frammenti di punto di vista rappresentato."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/418-577",
+        "frase": "Va da sé che questi due punti di vista non sono opposti; sono d'altronde spesso complementari e il punto di vista raccontato è seguito da frammenti di punto di vista rappresentato."
+      },
+      {
+        "articolo": "rpd/7086-6813",
+        "frase": "Va da sé che questa seconda alternativa è più costosa della prima."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -442,10 +520,16 @@
     ],
     "registro": "formale-standard",
     "note": "Riporta la discussione sul terreno fattuale dopo ipotesi o valutazioni divergenti; regge bene l'apertura di paragrafo. Spesso preceduta da una concessiva («che sia X o Y, sta di fatto che...»).",
-    "esemplare": {
-      "articolo": "enthymema/6699-6644",
-      "frase": "Forse la solidarietà tra i due atteggiamenti non è obbligata, ma sta di fatto che essi tendono quasi sempre ad associarsi."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "Forse la solidarietà tra i due atteggiamenti non è obbligata, ma sta di fatto che essi tendono quasi sempre ad associarsi."
+      },
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Tanto altro Sta di fatto che non del solo Bergson, o dei loro interpreti nostrani Frank e Losskij, si nutrono i futuri membri dell'Opojaz."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -476,10 +560,16 @@
     ],
     "registro": "formale-standard",
     "note": "Inciso enfatico, un gradino sopra «senza dubbio». Una sola occorrenza per testo: ripetuta, svaluta sé stessa.",
-    "esemplare": {
-      "articolo": "enthymema/1760-2010",
-      "frase": "È piacevole senza ombra di dubbio."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/1760-2010",
+        "frase": "È piacevole senza ombra di dubbio."
+      },
+      {
+        "articolo": "statoechiese/939-1165",
+        "frase": "Nella medesima prospettiva di ridimensionare il ruolo dell'Ortodossia si pone senza ombra di dubbio l'art."
+      }
+    ],
     "stato": "bozza"
   },
   {
@@ -506,10 +596,16 @@
     ],
     "registro": "formale-standard",
     "note": "Litote per necessità argomentativa: presenta la propria mossa come obbligata. Il doppio «non» è volutamente enfatico; in un testo piano meglio «occorre».",
-    "esemplare": {
-      "articolo": "enthymema/790-1001",
-      "frase": "A lettura ultimata, poi, non si può non concordare con Irina Matveevna, secondo cui «i lavori su Tolstoj organizzano la biografia scientifica di Èjchenbaum»."
-    },
+    "esemplari": [
+      {
+        "articolo": "enthymema/790-1001",
+        "frase": "A lettura ultimata, poi, non si può non concordare con Irina Matveevna, secondo cui «i lavori su Tolstoj organizzano la biografia scientifica di Èjchenbaum»."
+      },
+      {
+        "articolo": "enthymema/4948-4997",
+        "frase": "Non si può non accennare almeno ad un'altra opera: Tam, za stenoj (Là, oltre la parete), ciclo distopico «in quattro ottave»."
+      }
+    ],
     "stato": "bozza"
   }
 ]

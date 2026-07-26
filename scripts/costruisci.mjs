@@ -16,8 +16,8 @@ const frasi = [];
 for (const macro of tassonomia.macroaree) {
   const percorso = join(RADICE, 'data', 'frasi', `${macro.id}.json`);
   for (const frase of JSON.parse(readFileSync(percorso, 'utf8'))) {
-    // l'esemplare serve alla curatela, non all'utente finale
-    const { esemplare, ...pubblica } = frase;
+    // gli esemplari servono alla curatela, non all'utente finale
+    const { esemplari, ...pubblica } = frase;
     frasi.push(pubblica);
   }
 }
