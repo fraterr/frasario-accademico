@@ -22,5 +22,8 @@ jobs:
       - name: Rigenera il frasario
         run: node scripts/costruisci.mjs
 
-      - name: Verifica che frasario.json committato sia allineato ai sorgenti
-        run: git diff --exit-code -- data/frasario.json
+      - name: Rigenera le pagine statiche, la sitemap e il robots
+        run: node scripts/pagine.mjs
+
+      - name: Verifica che i file generati committati siano allineati ai sorgenti
+        run: git diff --exit-code -- data/frasario.json sito/funzioni sitemap.xml robots.txt

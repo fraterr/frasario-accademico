@@ -184,3 +184,17 @@ mark.trovato { background: var(--evidenziatore); color: #161a20; border-radius: 
   max-width: 40rem; margin: 2rem auto; padding: 1rem 1.2rem;
   background: var(--scheda); border: 2px dashed var(--penna); border-radius: .6rem;
 }
+
+/* --- pagine statiche per funzione --- */
+.statico { max-width: 46rem; margin: 1.2rem auto; padding: 0 1rem; }
+.testata-statica h1 { margin: .2rem 0; font-size: 1.5rem; }
+.briciole { font-size: .85rem; color: var(--matita); margin: 0; }
+.briciole a { color: var(--penna); text-decoration: none; }
+.testata-statica .scarica { margin: .4rem 0 1rem; }
+.indice-funzioni { list-style: none; padding: 0; margin: .3rem 0 1rem; }
+.indice-funzioni li { padding: .3rem 0; border-bottom: 1px solid var(--bordo); }
+.indice-funzioni .conta { font-family: var(--mono); font-size: .78rem; color: var(--matita); }
+.statico h2 {
+  font-size: .8rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--matita); margin: 1.4rem 0 .2rem;
+}

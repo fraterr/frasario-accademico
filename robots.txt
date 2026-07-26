@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /corpus/
+
+Sitemap: https://frasario-accademico.practicalhumanism.workers.dev/sitemap.xml
