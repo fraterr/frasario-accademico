@@ -196,9 +196,15 @@
   function avvia(dati) {
     TASSO = dati.tassonomia;
     FRASI = dati.frasi;
+    const ordineFn = {};
+    let posizione = 0;
     for (const m of TASSO.macroaree) for (const f of m.funzioni) {
       etichetta[f.id] = f.etichetta; descrizioneFn[f.id] = f.descrizione;
+      ordineFn[f.id] = posizione++;
     }
+    // ordina secondo la tassonomia, non per id: si parte dall'impostare
+    FRASI.sort((a, b) =>
+      (ordineFn[a.funzione[0]] - ordineFn[b.funzione[0]]) || a.id.localeCompare(b.id));
     for (const gruppo of [TASSO.sezioni, TASSO.ambiti, TASSO.tipi_testo, TASSO.registri]) {
       for (const v of gruppo) etichetta[v.id] = v.etichetta;
     }
