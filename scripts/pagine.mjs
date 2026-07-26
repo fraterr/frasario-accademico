@@ -72,7 +72,7 @@ ${varianti}${nota}
 }
 
 // --- una pagina per funzione ------------------------------------------------
-const urls = [`${BASE}/`, `${BASE}/sito/`, `${BASE}/sito/funzioni/index.html`];
+const urls = [`${BASE}/`, `${BASE}/sito/`, `${BASE}/sito/funzioni/`];
 let generate = 0;
 for (const m of tassonomia.macroaree) {
   for (const fn of m.funzioni) {
@@ -80,7 +80,7 @@ for (const m of tassonomia.macroaree) {
     if (mie.length === 0) continue;
     const titolo = `${fn.etichetta}: ${mie.length} formule — Frasario accademico italiano`;
     const descrizione = `${fn.descrizione} ${mie.length} formule dell'italiano accademico con note d'uso, attestate in riviste reali. Es.: ${mie.slice(0, 2).map(f => `«${f.testo}»`).join(' ')}`.slice(0, 300);
-    const percorso = `/sito/funzioni/${fn.id}.html`;
+    const percorso = `/sito/funzioni/${fn.id}`; // Cloudflare serve gli asset senza estensione
     const html = `${testa(titolo, descrizione, percorso)}
 <div class="statico">
 <header class="testata-statica">
@@ -112,7 +112,7 @@ const sezioniIndice = tassonomia.macroaree.map(m => {
 writeFileSync(join(DIR, 'index.html'), `${testa(
   'Tutte le funzioni — Frasario accademico italiano',
   `${verificate.length} formule dell'italiano accademico organizzate per funzione retorica: attenuare, obiettare, concedere, sintetizzare. Estratte da riviste reali, con note d'uso. Dataset aperto CC BY-SA 4.0.`,
-  '/sito/funzioni/index.html')}
+  '/sito/funzioni/')}
 <div class="statico">
 <header class="testata-statica">
 <p class="briciole"><a href="../index.html">Frasario accademico italiano</a></p>
