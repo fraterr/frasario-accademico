@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Se usi questo dataset o il sito, citalo così. Dopo la pubblicazione su Zenodo, aggiungi il DOI qui sotto."
+title: "Frasario accademico italiano"
+type: dataset
+authors:
+  - name: "Frasario accademico italiano — contributori"
+    website: "https://github.com/fraterr/frasario-accademico"
+repository-code: "https://github.com/fraterr/frasario-accademico"
+url: "https://frasario-accademico.practicalhumanism.workers.dev"
+license: CC-BY-SA-4.0
+keywords:
+  - italiano accademico
+  - scrittura accademica
+  - fraseologia
+  - academic phrasebank
+  - formule fraseologiche
+  - tesi di laurea
+  - linguistica dei corpora
+abstract: >-
+  Raccolta aperta e strutturata di formule fraseologiche dell'italiano
+  accademico, organizzate per funzione retorica (attenuare, obiettare,
+  concedere, sintetizzare...). Ogni formula è estratta da riviste
+  accademiche italiane ad accesso aperto ed è attestata in almeno tre
+  articoli distinti, con esemplari reali, note d'uso e provenienza
+  documentata. Include un sito statico di consultazione con ricerca
+  full-text e filtri.
