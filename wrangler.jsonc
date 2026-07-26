@@ -1,0 +1,10 @@
+// Configurazione per il deploy su Cloudflare (Workers con asset statici).
+// Nessun codice server: pubblica l'intero repository così com'è.
+// Il sito è in /sito/, il dataset scaricabile in /data/frasario.json.
+{
+  "name": "frasario-accademico",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": "."
+  }
+}
