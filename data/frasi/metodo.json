@@ -74,6 +74,44 @@
     "stato": "verificata"
   },
   {
+    "id": "met-corpus-004",
+    "testo": "Il caso di studio riguarda {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'oggetto del caso"
+      }
+    ],
+    "funzione": [
+      "descrivere-corpus"
+    ],
+    "sezione": [
+      "metodo",
+      "introduzione"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "ingegneria-informatica"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara l'approccio per casi: un oggetto delimitato studiato in profondità. Il perché proprio quel caso va detto subito dopo.",
+    "esemplari": [
+      {
+        "articolo": "ida/45-45",
+        "frase": "Riportiamo poi la metodologia utilizzata e la sua applicazione al caso di studio."
+      },
+      {
+        "articolo": "ida/14-14",
+        "frase": "Curina per la fornitura dei dati informativi sulle aziende caso di studio; il Dott."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "met-criteri-001",
     "testo": "Sulla base di {X}, {Y}.",
     "variabili": [
@@ -149,6 +187,46 @@
       {
         "articolo": "statoechiese/4927-4985",
         "frase": "Brevi considerazioni alla luce di un'imminente riforma della cost. ap."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-criteri-005",
+    "testo": "Ai sensi di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la norma di riferimento"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che ne discende"
+      }
+    ],
+    "funzione": [
+      "dichiarare-criteri"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Il rinvio normativo per eccellenza: la norma va citata con precisione (articolo, comma, fonte). Fuori dal diritto e dalla normativa tecnica non ha ragione d'essere.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/891-1129",
+        "frase": "Stipulazione di intese ai sensi dell'articolo 8 della costituzione; IV."
+      },
+      {
+        "articolo": "statoechiese/4669-4779",
+        "frase": "Si l'espressione andasse punita ai sensi della più grave previsione contenuta all'art. 14."
       }
     ],
     "stato": "verificata"
@@ -304,6 +382,47 @@
       {
         "articolo": "statoechiese/6530-6482",
         "frase": "Il giudizio personale del Vescovo si avvale della collaborazione di tre funzioni: l'istruttore, l'assessore e il notaio."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-strumenti-002",
+    "testo": "{X} è stato ottenuto mediante {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il risultato o il dato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "lo strumento o il metodo"
+      }
+    ],
+    "funzione": [
+      "riferire-strumenti",
+      "descrivere-procedura"
+    ],
+    "sezione": [
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Mediante» è il connettivo strumentale della prosa tecnica; nella prosa comune, «con» o «attraverso».",
+    "esemplari": [
+      {
+        "articolo": "riid/126-104",
+        "frase": "Di Paolo, Le intercettazioni mediante l'uso di captatore informatico, in A."
+      },
+      {
+        "articolo": "statoechiese/4614-4733",
+        "frase": "Gli enti ecclesiastici menzionati svolgono in forma indiretta un'attività commerciale mediante l'utilizzo del modello della s.r.l."
       }
     ],
     "stato": "verificata"

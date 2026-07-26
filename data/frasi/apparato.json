@@ -237,6 +237,116 @@
     "stato": "verificata"
   },
   {
+    "id": "app-finanziamenti-001",
+    "testo": "Il presente lavoro è stato svolto nell'ambito del progetto {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "nome e acronimo del progetto"
+      }
+    ],
+    "funzione": [
+      "dichiarare-finanziamenti"
+    ],
+    "sezione": [
+      "apparato"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "relazione",
+      "progetto-ricerca"
+    ],
+    "registro": "formale-standard",
+    "note": "Il progetto va citato con il nome ufficiale completo di acronimo e, se richiesto dal finanziatore, di codice.",
+    "esemplari": [
+      {
+        "articolo": "ida/23-23",
+        "frase": "Il presente lavoro, condotto nell'ambito del progetto europeo AQUAREHAB (FP7 - G."
+      },
+      {
+        "articolo": "rpd/5355-5089",
+        "frase": "La valutazione formativa per la didattica della matematica nell'ambito del progetto FAMT&L."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-finanziamenti-002",
+    "testo": "La ricerca è stata finanziata da {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ente finanziatore"
+      }
+    ],
+    "funzione": [
+      "dichiarare-finanziamenti"
+    ],
+    "sezione": [
+      "apparato"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "relazione",
+      "progetto-ricerca"
+    ],
+    "registro": "formale-standard",
+    "note": "Molti finanziatori impongono una formula esatta di riconoscimento: verificarla nel bando prima di improvvisare.",
+    "esemplari": [
+      {
+        "articolo": "ida/5-5",
+        "frase": "La combustione è inoltre saltuariamente supportata da gasolio."
+      },
+      {
+        "articolo": "rpd/5354-5088",
+        "frase": "Tale assunzione è stata supportata dall'analisi visuale degli istogrammi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-finanziamenti-003",
+    "testo": "Il lavoro è stato realizzato con il contributo di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ente o il fondo"
+      }
+    ],
+    "funzione": [
+      "dichiarare-finanziamenti"
+    ],
+    "sezione": [
+      "apparato"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "«Contributo» è la parola neutra che copre fondi, borse e sostegni materiali. La specificità è cortesia verso il finanziatore.",
+    "esemplari": [
+      {
+        "articolo": "smp/10233-10230",
+        "frase": "Ma è soprattutto con il contributo di Karl Marx che la crisi assume il significato di momento di svolta, di decisione ultima dopo la quale la società vivrà in modo nuovo."
+      },
+      {
+        "articolo": "riid/66-49",
+        "frase": "Se infatti oggi le istituzioni scolastiche con il supporto della famiglia forniscono all'individuo gli strumenti necessari ad affrontare le sfide del mondo reale, altrettanto non può dirsi con riguardo al mondo digitale."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "app-ringraziare-001",
     "testo": "Desidero ringraziare {X} per {Y}.",
     "variabili": [

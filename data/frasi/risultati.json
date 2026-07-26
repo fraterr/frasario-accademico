@@ -265,6 +265,87 @@
     "stato": "verificata"
   },
   {
+    "id": "ris-andamento-008",
+    "testo": "Si osserva un incremento di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la grandezza che cresce, con la misura"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento",
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "ingegneria-informatica"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La coppia osservazione + direzione: il verbo impersonale tiene il tono referenziale. Speculare con «riduzione».",
+    "varianti": [
+      "Si osserva una riduzione di {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "ida/12-12",
+        "frase": "Benzo(a)pirene Per la stazione Machiavelli si osserva una diminuzione ad agosto rispetto al valore di luglio, una situazione statica tra settembre e novembre ed un netto aumento a dicembre."
+      },
+      {
+        "articolo": "ida/45-45",
+        "frase": "Le trote giovani mostrano un'elevata percentuale di giorni critici (nc% = 50%) in Primavera (AMG), ossia quando al disgelo si osserva un aumento delle portate (Figura 3) e quindi delle velocità."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-009",
+    "testo": "{X} in funzione di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la grandezza dipendente"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la variabile indipendente"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "risultati",
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il costrutto matematico della dipendenza: dichiara quale variabile guida e quale risponde.",
+    "esemplari": [
+      {
+        "articolo": "rpd/7084-6811",
+        "frase": "Ancora oggi tutto è in funzione dei miei figli."
+      },
+      {
+        "articolo": "riid/119-99",
+        "frase": "Lo scambio diventa accettabile in funzione di che cosa si riceve."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "ris-anomalia-001",
     "testo": "Fa eccezione {X}.",
     "variabili": [
@@ -717,6 +798,87 @@
     "stato": "verificata"
   },
   {
+    "id": "ris-confronto-011",
+    "testo": "A parità di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la condizione tenuta ferma"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la differenza che emerge"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il ceteris paribus in italiano: isola la variabile confrontata tenendo ferme le altre. Rigorosa e trasversale.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/764-973",
+        "frase": "Sicuri che un altro, a parità di strumenti, non avrebbe fatto di meglio?"
+      },
+      {
+        "articolo": "ida/72-72",
+        "frase": "Ridurre i fanghi significa, a parità di caratteristiche finali, ridurre i costi di smaltimento."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-012",
+    "testo": "Rispetto al caso {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso di riferimento"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "lo scostamento osservato"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "risultati",
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Confronto con il caso di riferimento (base case): tipico della prosa modellistica e sperimentale.",
+    "esemplari": [
+      {
+        "articolo": "ida/22-22",
+        "frase": "Tutti gli agenti di condizionamento hanno ottenuto risultati migliori rispetto al caso di elettrolita non condizionato."
+      },
+      {
+        "articolo": "ida/46-46",
+        "frase": "In Figura 2 è mostrata visivamente la migliore qualità dei metalli non ferrosi estratti con la tecnologia a secco rispetto al caso ad umido."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "ris-quantificare-001",
     "testo": "La maggior parte di {X} {Y}.",
     "variabili": [
@@ -830,6 +992,88 @@
       {
         "articolo": "enthymema/4956-5032",
         "frase": "Eppure, la ricostruzione fin qui effettuata è in larga misura tendenziosa."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-quantificare-004",
+    "testo": "{X} risulta pari a {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la grandezza"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il valore, con unità di misura"
+      }
+    ],
+    "funzione": [
+      "quantificare"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Pari a» è il connettivo del valore esatto; con «circa» dichiara l'approssimazione. L'unità di misura non si omette mai.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1518-893",
+        "frase": "Abbiamo raccolto 57 risposte pari al 26% di tutti i questionari."
+      },
+      {
+        "articolo": "ida/19-19",
+        "frase": "Il consumo di energia elettrica dell'impianto è pari a 96 kWh/t."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-quantificare-005",
+    "testo": "{X} è dell'ordine di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la grandezza"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'ordine di grandezza"
+      }
+    ],
+    "funzione": [
+      "quantificare",
+      "attenuare"
+    ],
+    "sezione": [
+      "risultati",
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Quantifica per ordine di grandezza: onesta quando la precisione non è disponibile o non serve.",
+    "esemplari": [
+      {
+        "articolo": "ida/36-36",
+        "frase": "Nel caso di utilizzo di dosi più elevate, sono sufficienti tempi di contatto inferiori, dell'ordine dei 6 minuti."
+      },
+      {
+        "articolo": "ida/22-22",
+        "frase": "Si stima che densità di corrente dell'ordine di 4-5 A m-2 siano le massime ammissibili per garantire che l'elettrolita non si surriscaldi."
       }
     ],
     "stato": "verificata"
@@ -986,6 +1230,43 @@
     "stato": "verificata"
   },
   {
+    "id": "ris-risultato-007",
+    "testo": "I risultati ottenuti mostrano che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'esito"
+      }
+    ],
+    "funzione": [
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "risultati",
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La presentazione d'esito canonica della prosa tecnica. «Ottenuti» sottolinea il percorso sperimentale; omettibile senza perdita.",
+    "esemplari": [
+      {
+        "articolo": "rpd/9192-9373",
+        "frase": "Di seguito verranno illustrati i risultati ottenuti."
+      },
+      {
+        "articolo": "ida/4-4",
+        "frase": "I risultati ottenuti sono estendibili all'acquisto di 0,5 kg di pasta."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "ris-tabella-001",
     "testo": "Come mostra {X}, {Y}.",
     "variabili": [
@@ -1096,6 +1377,86 @@
       {
         "articolo": "smp/10449-10446",
         "frase": "Anche qui, come si vede, una chiara attinenza con una dimensione sacro-religiosa."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-tabella-004",
+    "testo": "Come mostrato in Figura {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il numero della figura o tabella"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che vi si legge"
+      }
+    ],
+    "funzione": [
+      "rinviare-a-tabella"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "ingegneria-informatica",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il rinvio tecnico standard: participio + collocazione. «Figura» e «Tabella» maiuscoli quando numerati, per convenzione.",
+    "varianti": [
+      "Come riportato in Tabella {X}, {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "ida/46-46",
+        "frase": "La situazione è, però, piuttosto diversificata nel paese, come riportato in Tabella 2."
+      },
+      {
+        "articolo": "ida/27-27",
+        "frase": "I volumi complessivi risulterebbero ridotti di circa il 36% come riportato in tabella 2."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-tabella-005",
+    "testo": "I risultati sono riportati in Tabella {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il numero della tabella"
+      }
+    ],
+    "funzione": [
+      "rinviare-a-tabella"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Rinvio secco senza lettura incorporata: adatto quando la tabella parla da sé e il commento segue.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4615-4734",
+        "frase": "I relativi verbali sono riportati in M.I."
+      },
+      {
+        "articolo": "ida/21-21",
+        "frase": "I dati di abbondanza sono riportati in Figura 6."
       }
     ],
     "stato": "verificata"

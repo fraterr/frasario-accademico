@@ -431,6 +431,222 @@
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4669/4779"
     }
   ],
+  "app-finanziamenti-001": [
+    {
+      "rivista": "rpd",
+      "anno": 2015,
+      "articolo": "5355-5089",
+      "conteggio": 25,
+      "url": "https://rpd.unibo.it/article/view/5355/5089"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10219-10216",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10219/10216"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "23-23",
+      "conteggio": 3,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/23/23"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2019,
+      "articolo": "41-31",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/41/31"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2008,
+      "articolo": "1532-905",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1532/905"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "38-38",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/38/38"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2021,
+      "articolo": "74-56",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/74/56"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2008,
+      "articolo": "1536-909",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1536/909"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10268-10265",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10268/10265"
+    }
+  ],
+  "app-finanziamenti-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "414-556",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/414/556"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4713-4823",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4713/4823"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1464-843",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1464/843"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 4,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "38-38",
+      "conteggio": 4,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/38/38"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2019,
+      "articolo": "23-24",
+      "conteggio": 2,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/23/24"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2009,
+      "articolo": "415-564",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/415/564"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2008,
+      "articolo": "1538-911",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1538/911"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    }
+  ],
+  "app-finanziamenti-003": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1197-1424",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1197/1424"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1501-877",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1501/877"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2015,
+      "articolo": "10417-10414",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10417/10414"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2014,
+      "articolo": "13-13",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/13/13"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2021,
+      "articolo": "66-49",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/66/49"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "871-1117",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/871/1117"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10473-10470",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10473/10470"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "28-28",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/28/28"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "942-1168",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/942/1168"
+    }
+  ],
   "app-ringraziare-001": [
     {
       "rivista": "enthymema",
@@ -15975,6 +16191,57 @@
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4800/4869"
     }
   ],
+  "let-disaccordo-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "581-771",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/581/771"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "927-1155",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/927/1155"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10300-10297",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10300/10297"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2019,
+      "articolo": "17-19",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/17/19"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "940-1166",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/940/1166"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "90-71",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/90/71"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "95-76",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/95/76"
+    }
+  ],
   "let-distanza-001": [
     {
       "rivista": "enthymema",
@@ -16910,6 +17177,78 @@
       "url": "https://rpd.unibo.it/article/view/1503/879"
     }
   ],
+  "met-corpus-004": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "14-14",
+      "conteggio": 24,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/14/14"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4880-4945",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4880/4945"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "40-40",
+      "conteggio": 4,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/40/40"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "45-45",
+      "conteggio": 4,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/45/45"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "74-74",
+      "conteggio": 4,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/74/74"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "67-67",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/67/67"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "15-15",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/15/15"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "27-27",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/27/27"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "39-39",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/39/39"
+    }
+  ],
   "met-criteri-001": [
     {
       "rivista": "enthymema",
@@ -17052,6 +17391,78 @@
       "articolo": "4614-4733",
       "conteggio": 4,
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4614/4733"
+    }
+  ],
+  "met-criteri-005": [
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4669-4779",
+      "conteggio": 13,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4669/4779"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2008,
+      "articolo": "1525-900",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1525/900"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10461-10458",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10461/10458"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "12-12",
+      "conteggio": 3,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/12/12"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "103-83",
+      "conteggio": 3,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/103/83"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4614-4733",
+      "conteggio": 7,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4614/4733"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7084-6811",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7084/6811"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10271-10268",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10271/10268"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "26-26",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/26/26"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "117-97",
+      "conteggio": 3,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/117/97"
     }
   ],
   "met-procedura-001": [
@@ -17340,6 +17751,78 @@
       "articolo": "1489-865",
       "conteggio": 1,
       "url": "https://rpd.unibo.it/article/view/1489/865"
+    }
+  ],
+  "met-strumenti-002": [
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4826-5023",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4826/5023"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4614-4733",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4614/4733"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2008,
+      "articolo": "1539-912",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1539/912"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10224-10221",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10224/10221"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "15-15",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/15/15"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "126-104",
+      "conteggio": 2,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/126/104"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "6707-6522",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/6707/6522"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "14-14",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/14/14"
     }
   ],
   "ris-andamento-001": [
@@ -17732,6 +18215,122 @@
       "articolo": "953-1179",
       "conteggio": 1,
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/953/1179"
+    }
+  ],
+  "ris-andamento-008": [
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "11-11",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/11/11"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "12-12",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/12/12"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "45-45",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/45/45"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "46-46",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/46/46"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "59-59",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/59/59"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "75-75",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/75/75"
+    }
+  ],
+  "ris-andamento-009": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "581-771",
+      "conteggio": 5,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/581/771"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6412-6354",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6412/6354"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1473-850",
+      "conteggio": 4,
+      "url": "https://rpd.unibo.it/article/view/1473/850"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 4,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "58-58",
+      "conteggio": 10,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/58/58"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "104-84",
+      "conteggio": 4,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/104/84"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4634-5026",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4634/5026"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2016,
+      "articolo": "6729-6683",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6729/6683"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1508-884",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1508/884"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 3,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
     }
   ],
   "ris-anomalia-001": [
@@ -18591,6 +19190,150 @@
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4613/4732"
     }
   ],
+  "ris-confronto-011": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "586-776",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/586/776"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4800-4869",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4800/4869"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7086-6813",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7086/6813"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10262-10259",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10262/10259"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "11-11",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/11/11"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2021,
+      "articolo": "62-45",
+      "conteggio": 2,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/62/45"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6692-6638",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6692/6638"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6423-6364",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6423/6364"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "37-37",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/37/37"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "112-92",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/112/92"
+    }
+  ],
+  "ris-confronto-012": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "587-777",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/587/777"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "880-1123",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/880/1123"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2016,
+      "articolo": "10471-10468",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10471/10468"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2014,
+      "articolo": "4-4",
+      "conteggio": 10,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/4/4"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "104-84",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/104/84"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2016,
+      "articolo": "6954-7155",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/6954/7155"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10287-10284",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10287/10284"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "22-22",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/22/22"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2019,
+      "articolo": "20-22",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/20/22"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    }
+  ],
   "ris-quantificare-001": [
     {
       "rivista": "enthymema",
@@ -18805,6 +19548,150 @@
       "articolo": "4679-4791",
       "conteggio": 1,
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4679/4791"
+    }
+  ],
+  "ris-quantificare-004": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1745-1995",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1745/1995"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4669-4779",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4669/4779"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1493-869",
+      "conteggio": 4,
+      "url": "https://rpd.unibo.it/article/view/1493/869"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10225-10222",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10225/10222"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "64-64",
+      "conteggio": 15,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/64/64"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "117-97",
+      "conteggio": 5,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/117/97"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4455-5009",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4455/5009"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4817-4887",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4817/4887"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2020,
+      "articolo": "9458-11227",
+      "conteggio": 4,
+      "url": "https://rpd.unibo.it/article/view/9458/11227"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10213-10210",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10213/10210"
+    }
+  ],
+  "ris-quantificare-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "581-771",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/581/771"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4615-4734",
+      "conteggio": 3,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4615/4734"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7639-7362",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7639/7362"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10277-10274",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10277/10274"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "15-15",
+      "conteggio": 3,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/15/15"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "104-84",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/104/84"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4927-4985",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4927/4985"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10295-10292",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10295/10292"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "49-49",
+      "conteggio": 3,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/49/49"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2021,
+      "articolo": "64-47",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/64/47"
     }
   ],
   "ris-risultato-002": [
@@ -19095,6 +19982,78 @@
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4713/4823"
     }
   ],
+  "ris-risultato-007": [
+    {
+      "rivista": "enthymema",
+      "anno": 2017,
+      "articolo": "8104-8248",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/8104/8248"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6631-6564",
+      "conteggio": 2,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6631/6564"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2019,
+      "articolo": "9192-9373",
+      "conteggio": 5,
+      "url": "https://rpd.unibo.it/article/view/9192/9373"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2012,
+      "articolo": "10298-10295",
+      "conteggio": 2,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10298/10295"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "11-11",
+      "conteggio": 7,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/11/11"
+    },
+    {
+      "rivista": "riid",
+      "anno": 2022,
+      "articolo": "104-84",
+      "conteggio": 1,
+      "url": "https://www.rivistaitalianadiinformaticaediritto.it/index.php/RIID/article/view/104/84"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1760-2010",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1760/2010"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2011,
+      "articolo": "922-1150",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/922/1150"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2006,
+      "articolo": "1463-842",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/1463/842"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2010,
+      "articolo": "10214-10211",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10214/10211"
+    }
+  ],
   "ris-tabella-001": [
     {
       "rivista": "enthymema",
@@ -19309,6 +20268,150 @@
       "articolo": "6415-6357",
       "conteggio": 1,
       "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6415/6357"
+    }
+  ],
+  "ris-tabella-004": [
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10262-10259",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10262/10259"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "27-27",
+      "conteggio": 3,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/27/27"
+    },
+    {
+      "rivista": "smp",
+      "anno": 2011,
+      "articolo": "10274-10271",
+      "conteggio": 1,
+      "url": "https://oajournals.fupress.net/index.php/smp/article/view/10274/10271"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "19-19",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/19/19"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "22-22",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/22/22"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "33-33",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/33/33"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "42-42",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/42/42"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2016,
+      "articolo": "64-64",
+      "conteggio": 2,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/64/64"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "11-11",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/11/11"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "12-12",
+      "conteggio": 1,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/12/12"
+    }
+  ],
+  "ris-tabella-005": [
+    {
+      "rivista": "enthymema",
+      "anno": 2011,
+      "articolo": "1183-1392",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/1183/1392"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "4615-4734",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/4615/4734"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2017,
+      "articolo": "7086-6813",
+      "conteggio": 2,
+      "url": "https://rpd.unibo.it/article/view/7086/6813"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "36-36",
+      "conteggio": 5,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/36/36"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2015,
+      "articolo": "4959-5008",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/4959/5008"
+    },
+    {
+      "rivista": "statoechiese",
+      "anno": 2015,
+      "articolo": "6631-6564",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/statoechiese/article/view/6631/6564"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2007,
+      "articolo": "1511-886",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/1511/886"
+    },
+    {
+      "rivista": "ida",
+      "anno": 2015,
+      "articolo": "41-41",
+      "conteggio": 4,
+      "url": "https://www.ingegneriadellambiente.net/ojs/index.php/ida/article/view/41/41"
+    },
+    {
+      "rivista": "enthymema",
+      "anno": 2010,
+      "articolo": "580-770",
+      "conteggio": 1,
+      "url": "https://riviste.unimi.it/index.php/enthymema/article/view/580/770"
+    },
+    {
+      "rivista": "rpd",
+      "anno": 2018,
+      "articolo": "7752-8001",
+      "conteggio": 1,
+      "url": "https://rpd.unibo.it/article/view/7752/8001"
     }
   ]
 }

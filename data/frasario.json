@@ -2,8 +2,8 @@
   "nome": "Frasario accademico italiano",
   "descrizione": "Formule fraseologiche dell’italiano accademico, organizzate per funzione retorica.",
   "licenza": "CC BY-SA 4.0",
-  "totale": 293,
-  "verificate": 292,
+  "totale": 309,
+  "verificate": 308,
   "tassonomia": {
     "versione": 1,
     "macroaree": [
@@ -2019,6 +2019,26 @@
       "stato": "verificata"
     },
     {
+      "id": "let-disaccordo-005",
+      "testo": "Sul punto si registrano orientamenti contrapposti.",
+      "funzione": [
+        "segnalare-disaccordo"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "«Orientamenti» è il termine tecnico del disaccordo giurisprudenziale e dottrinale; in altre discipline: «posizioni», «letture».",
+      "stato": "verificata"
+    },
+    {
       "id": "let-distanza-001",
       "testo": "A differenza di quanto sostenuto da {X}, {Y}.",
       "variabili": [
@@ -2486,6 +2506,34 @@
       "stato": "verificata"
     },
     {
+      "id": "met-corpus-004",
+      "testo": "Il caso di studio riguarda {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "l'oggetto del caso"
+        }
+      ],
+      "funzione": [
+        "descrivere-corpus"
+      ],
+      "sezione": [
+        "metodo",
+        "introduzione"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "ingegneria-informatica"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Dichiara l'approccio per casi: un oggetto delimitato studiato in profondità. Il perché proprio quel caso va detto subito dopo.",
+      "stato": "verificata"
+    },
+    {
       "id": "met-criteri-001",
       "testo": "Sulla base di {X}, {Y}.",
       "variabili": [
@@ -2543,6 +2591,36 @@
       ],
       "registro": "formale-standard",
       "note": "Il quadro illuminante va nominato con precisione: «alla luce di quanto sopra» è la versione pigra.",
+      "stato": "verificata"
+    },
+    {
+      "id": "met-criteri-005",
+      "testo": "Ai sensi di {X}, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la norma di riferimento"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "ciò che ne discende"
+        }
+      ],
+      "funzione": [
+        "dichiarare-criteri"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-alto",
+      "note": "Il rinvio normativo per eccellenza: la norma va citata con precisione (articolo, comma, fonte). Fuori dal diritto e dalla normativa tecnica non ha ragione d'essere.",
       "stato": "verificata"
     },
     {
@@ -2658,6 +2736,37 @@
       ],
       "registro": "formale-standard",
       "note": "«Avvalersi» nobilita lo strumento: adatto a categorie e quadri teorici più che a software.",
+      "stato": "verificata"
+    },
+    {
+      "id": "met-strumenti-002",
+      "testo": "{X} è stato ottenuto mediante {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "il risultato o il dato"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "lo strumento o il metodo"
+        }
+      ],
+      "funzione": [
+        "riferire-strumenti",
+        "descrivere-procedura"
+      ],
+      "sezione": [
+        "metodo"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "«Mediante» è il connettivo strumentale della prosa tecnica; nella prosa comune, «con» o «attraverso».",
       "stato": "verificata"
     },
     {
@@ -2853,6 +2962,67 @@
       ],
       "registro": "formale-standard",
       "note": "La perifrasi progressiva («si va affermando») dice gradualità e incompiutezza insieme: il processo non è concluso.",
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-andamento-008",
+      "testo": "Si osserva un incremento di {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la grandezza che cresce, con la misura"
+        }
+      ],
+      "funzione": [
+        "descrivere-andamento",
+        "introdurre-risultato"
+      ],
+      "sezione": [
+        "risultati"
+      ],
+      "ambito": [
+        "ingegneria-informatica"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "La coppia osservazione + direzione: il verbo impersonale tiene il tono referenziale. Speculare con «riduzione».",
+      "varianti": [
+        "Si osserva una riduzione di {X}."
+      ],
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-andamento-009",
+      "testo": "{X} in funzione di {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la grandezza dipendente"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "la variabile indipendente"
+        }
+      ],
+      "funzione": [
+        "descrivere-andamento"
+      ],
+      "sezione": [
+        "risultati",
+        "metodo"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Il costrutto matematico della dipendenza: dichiara quale variabile guida e quale risponde.",
       "stato": "verificata"
     },
     {
@@ -3188,6 +3358,67 @@
       "stato": "verificata"
     },
     {
+      "id": "ris-confronto-011",
+      "testo": "A parità di {X}, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la condizione tenuta ferma"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "la differenza che emerge"
+        }
+      ],
+      "funzione": [
+        "confrontare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Il ceteris paribus in italiano: isola la variabile confrontata tenendo ferme le altre. Rigorosa e trasversale.",
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-confronto-012",
+      "testo": "Rispetto al caso {X}, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "il caso di riferimento"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "lo scostamento osservato"
+        }
+      ],
+      "funzione": [
+        "confrontare"
+      ],
+      "sezione": [
+        "risultati",
+        "discussione"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Confronto con il caso di riferimento (base case): tipico della prosa modellistica e sperimentale.",
+      "stato": "verificata"
+    },
+    {
       "id": "ris-quantificare-001",
       "testo": "La maggior parte di {X} {Y}.",
       "variabili": [
@@ -3273,6 +3504,68 @@
       ],
       "registro": "formale-standard",
       "note": "Quantifica e attenua insieme: molto, ma non tutto. Dove esiste il numero, il numero è meglio.",
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-quantificare-004",
+      "testo": "{X} risulta pari a {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la grandezza"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "il valore, con unità di misura"
+        }
+      ],
+      "funzione": [
+        "quantificare"
+      ],
+      "sezione": [
+        "risultati"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "«Pari a» è il connettivo del valore esatto; con «circa» dichiara l'approssimazione. L'unità di misura non si omette mai.",
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-quantificare-005",
+      "testo": "{X} è dell'ordine di {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la grandezza"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "l'ordine di grandezza"
+        }
+      ],
+      "funzione": [
+        "quantificare",
+        "attenuare"
+      ],
+      "sezione": [
+        "risultati",
+        "discussione"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Quantifica per ordine di grandezza: onesta quando la precisione non è disponibile o non serve.",
       "stato": "verificata"
     },
     {
@@ -3387,6 +3680,33 @@
       "stato": "verificata"
     },
     {
+      "id": "ris-risultato-007",
+      "testo": "I risultati ottenuti mostrano che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "l'esito"
+        }
+      ],
+      "funzione": [
+        "introdurre-risultato"
+      ],
+      "sezione": [
+        "risultati",
+        "discussione"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "La presentazione d'esito canonica della prosa tecnica. «Ottenuti» sottolinea il percorso sperimentale; omettibile senza perdita.",
+      "stato": "verificata"
+    },
+    {
       "id": "ris-tabella-001",
       "testo": "Come mostra {X}, {Y}.",
       "variabili": [
@@ -3469,6 +3789,66 @@
       ],
       "registro": "formale-standard",
       "note": "Compagna breve di «come si può osservare»: funziona se il materiale è davvero sotto gli occhi.",
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-tabella-004",
+      "testo": "Come mostrato in Figura {X}, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "il numero della figura o tabella"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "ciò che vi si legge"
+        }
+      ],
+      "funzione": [
+        "rinviare-a-tabella"
+      ],
+      "sezione": [
+        "risultati"
+      ],
+      "ambito": [
+        "ingegneria-informatica",
+        "scienze-sociali"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Il rinvio tecnico standard: participio + collocazione. «Figura» e «Tabella» maiuscoli quando numerati, per convenzione.",
+      "varianti": [
+        "Come riportato in Tabella {X}, {Y}."
+      ],
+      "stato": "verificata"
+    },
+    {
+      "id": "ris-tabella-005",
+      "testo": "I risultati sono riportati in Tabella {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "il numero della tabella"
+        }
+      ],
+      "funzione": [
+        "rinviare-a-tabella"
+      ],
+      "sezione": [
+        "risultati"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Rinvio secco senza lettura incorporata: adatto quando la tabella parla da sé e il commento segue.",
       "stato": "verificata"
     },
     {
@@ -8582,6 +8962,86 @@
       ],
       "registro": "formale-standard",
       "note": "Delega dichiarata: il tema esiste, la trattazione è altrove. Compagna naturale di «non è questa la sede».",
+      "stato": "verificata"
+    },
+    {
+      "id": "app-finanziamenti-001",
+      "testo": "Il presente lavoro è stato svolto nell'ambito del progetto {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "nome e acronimo del progetto"
+        }
+      ],
+      "funzione": [
+        "dichiarare-finanziamenti"
+      ],
+      "sezione": [
+        "apparato"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "relazione",
+        "progetto-ricerca"
+      ],
+      "registro": "formale-standard",
+      "note": "Il progetto va citato con il nome ufficiale completo di acronimo e, se richiesto dal finanziatore, di codice.",
+      "stato": "verificata"
+    },
+    {
+      "id": "app-finanziamenti-002",
+      "testo": "La ricerca è stata finanziata da {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "l'ente finanziatore"
+        }
+      ],
+      "funzione": [
+        "dichiarare-finanziamenti"
+      ],
+      "sezione": [
+        "apparato"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "relazione",
+        "progetto-ricerca"
+      ],
+      "registro": "formale-standard",
+      "note": "Molti finanziatori impongono una formula esatta di riconoscimento: verificarla nel bando prima di improvvisare.",
+      "stato": "verificata"
+    },
+    {
+      "id": "app-finanziamenti-003",
+      "testo": "Il lavoro è stato realizzato con il contributo di {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "l'ente o il fondo"
+        }
+      ],
+      "funzione": [
+        "dichiarare-finanziamenti"
+      ],
+      "sezione": [
+        "apparato"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "«Contributo» è la parola neutra che copre fondi, borse e sostegni materiali. La specificità è cortesia verso il finanziatore.",
       "stato": "verificata"
     },
     {

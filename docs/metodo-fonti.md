@@ -109,6 +109,8 @@ licenza dichiarata nelle pagine della rivista, `robots.txt` e
 | Stato, Chiese e pluralismo confessionale | Università di Milano | giurisprudenza | CC BY-SA 4.0 | `riviste.unimi.it/index.php/statoechiese/oai` | ok; robots: solo `Crawl-delay: 10`, rispettato dallo script |
 | Ricerche di Pedagogia e Didattica | Università di Bologna | scienze umane (pedagogia) | CC BY-NC-ND 4.0 | `rpd.unibo.it/oai` | ok; robots senza riserve TDM; su NC/ND vedi sopra |
 | SocietàMutamentoPolitica | Firenze University Press | scienze sociali (sociologia) | CC BY 4.0 | `oajournals.fupress.net/index.php/smp/oai` | ok; robots senza riserve |
+| Ingegneria dell'Ambiente | Assoc. Ingegneria dell'Ambiente (Milano) | ingegneria | Open Access, senza licenza CC dichiarata (TDM ex art. 70-ter; il corpus non è ridistribuito) | `ingegneriadellambiente.net/ojs/index.php/ida/oai` | ok (verificata il 26/7/2026); 100% italiano su campione di 100 record; robots senza riserve |
+| Rivista italiana di informatica e diritto | CNR-IGSG | ingegneria e informatica (informatica giuridica; prosa a dominante giuridica) | CC BY-NC-SA 4.0 | `rivistaitalianadiinformaticaediritto.it/index.php/riid/oai` | ok (verificata il 26/7/2026); 91% italiano; robots senza riserve |
 
 La raccolta avviene esclusivamente via **OAI-PMH** — l'interfaccia che le
 riviste espongono deliberatamente per l'interoperabilità — con uno
@@ -119,17 +121,21 @@ User-Agent che identifica il progetto, mai con scraping delle pagine web.
 | Testata | Ambito | Motivo dell'esclusione |
 |---|---|---|
 | Argomenti (Università di Urbino) | economia | `robots.txt` con blocco esplicito dei crawler AI (GPTBot, anthropic-ai, Claude-Web, CCBot, ...). Il blocco non nomina il nostro harvester, ma è una riserva dichiarata contro il mining da parte di sistemi AI: la trattiamo come opt-out ex art. 70-quater ed escludiamo la testata. |
-| Moneta e Credito (Sapienza) | economia | endpoint irraggiungibile (handshake TLS fallito con più client); impossibile verificare e raccogliere. |
+| Moneta e Credito (Sapienza) | economia | endpoint irraggiungibile (handshake TLS fallito con più client, riverificato a luglio 2026); impossibile verificare e raccogliere. |
 | Cambio (Firenze University Press) | scienze sociali | non più presente sui domini OJS attuali dell'editore. |
+| Acta Biomedica e Medicina Historica (Mattioli 1885) | medicina | endpoint OAI-PMH funzionante ma 100% dei record campionati in inglese: fuori dall'oggetto del progetto. |
+| Rivista Italiana di Economia Demografia e Statistica (SIEDS) | economia | dominio della piattaforma non più raggiungibile. |
+| Sinappsi (INAPP) | economia/lavoro | piattaforma OJS non raggiungibile. |
 
 ## Limiti dichiarati di copertura
 
-Il corpus attuale copre **tre degli otto ambiti** della tassonomia
-(scienze umane, scienze sociali, giurisprudenza). Restano senza copertura:
-**economia, medicina, scienze naturali, ingegneria e informatica** — i primi
-per le esclusioni qui sopra, gli altri perché la produzione accademica
-italiana in quegli ambiti è in larga parte in inglese o su sedi non aperte.
-Le frasi di questi ambiti, quando arriveranno, richiederanno nuove fonti
+Il corpus copre **quattro degli otto ambiti** della tassonomia (scienze
+umane, scienze sociali, giurisprudenza e — dal luglio 2026 — ingegneria e
+informatica). Restano senza copertura **economia, medicina e scienze
+naturali**: le testate italiane ad accesso aperto in quegli ambiti, dove
+esistono, pubblicano in inglese, sono irraggiungibili o riservano
+esplicitamente il mining (le esclusioni sono documentate qui sopra). Le
+frasi di questi ambiti, quando arriveranno, richiederanno nuove fonti
 verificate con lo stesso metodo; fino ad allora il dataset non attribuisce
 a quegli ambiti alcuna frase attestata.
 

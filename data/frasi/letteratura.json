@@ -192,6 +192,36 @@
     "stato": "verificata"
   },
   {
+    "id": "let-disaccordo-005",
+    "testo": "Sul punto si registrano orientamenti contrapposti.",
+    "funzione": [
+      "segnalare-disaccordo"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Orientamenti» è il termine tecnico del disaccordo giurisprudenziale e dottrinale; in altre discipline: «posizioni», «letture».",
+    "esemplari": [
+      {
+        "articolo": "riid/17-19",
+        "frase": "Per un inquadramento della sentenza in questione nell'ambito dei diversi orientamenti giurisprudenziali si veda C."
+      },
+      {
+        "articolo": "statoechiese/940-1166",
+        "frase": "I due orientamenti partono da presupposti che divergono in modo sostanziale e, di conseguenza, giungono a conclusioni opposte."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "let-distanza-001",
     "testo": "A differenza di quanto sostenuto da {X}, {Y}.",
     "variabili": [

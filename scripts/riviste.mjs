@@ -42,6 +42,24 @@ export const RIVISTE = [
     licenza: 'CC BY 4.0',
     da: '2015-01-01',
   },
+  {
+    id: 'ida',
+    nome: "Ingegneria dell'Ambiente",
+    ambito: 'ingegneria-informatica',
+    oai: 'https://www.ingegneriadellambiente.net/ojs/index.php/ida/oai',
+    attesaMs: 2000,
+    licenza: 'Open Access (senza licenza CC dichiarata)',
+    da: '2014-01-01',
+  },
+  {
+    id: 'riid',
+    nome: 'Rivista italiana di informatica e diritto (CNR-IGSG)',
+    ambito: 'ingegneria-informatica',
+    oai: 'https://www.rivistaitalianadiinformaticaediritto.it/index.php/riid/oai',
+    attesaMs: 2000,
+    licenza: 'CC BY-NC-SA 4.0',
+    da: '2019-01-01',
+  },
 ];
 
 export const AMBITO_DI_RIVISTA = new Map(RIVISTE.map(r => [r.id, r.ambito]));
