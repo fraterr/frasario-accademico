@@ -1,7 +1,15 @@
 cff-version: 1.2.0
-message: "Se usi questo dataset o il sito, citalo così. Dopo la pubblicazione su Zenodo, aggiungi il DOI qui sotto."
+message: "Se usi questo dataset o il sito, citalo così."
 title: "Frasario accademico italiano"
 type: dataset
+doi: 10.5281/zenodo.21597710
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21597710
+    description: "Concept DOI: rappresenta tutte le versioni e punta sempre all'ultima."
+  - type: doi
+    value: 10.5281/zenodo.21597711
+    description: "Versione v1.0.0 (309 formule, 44 funzioni)."
 authors:
   - name: "Frasario accademico italiano — contributori"
     website: "https://github.com/fraterr/frasario-accademico"

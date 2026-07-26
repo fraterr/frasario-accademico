@@ -1,5 +1,7 @@
 # Frasario accademico italiano
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21597710.svg)](https://doi.org/10.5281/zenodo.21597710)
+
 Una raccolta strutturata e aperta di formule fraseologiche dell'italiano
 accademico, organizzate per **funzione retorica**: come si segnala una lacuna
 nella letteratura, come si attenua una conclusione, come si introduce
@@ -111,6 +113,18 @@ ricevono frasi attestate finché non entrano fonti adeguate.
 Solo via pull request — niente moduli web. La procedura, i criteri e due
 esempi (una PR ben fatta e una da rifiutare) sono in
 [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Come citare
+
+Il dataset è archiviato su Zenodo e ha un DOI:
+
+> Frasario accademico italiano — contributori. *Frasario accademico
+> italiano* [dataset]. Zenodo. https://doi.org/10.5281/zenodo.21597710
+
+Il DOI qui sopra punta sempre all'ultima versione; per citare una versione
+specifica (es. v1.0.0: `10.5281/zenodo.21597711`) usa il DOI di quella
+release su Zenodo. I metadati completi sono in [`CITATION.cff`](CITATION.cff)
+(GitHub mostra «Cite this repository» nella barra laterale).
 
 ## Licenze
 
