@@ -1,1 +1,311 @@
-[]
+[
+  {
+    "id": "met-corpus-002",
+    "testo": "Sono stati esaminati {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "i materiali, con la loro quantificazione"
+      }
+    ],
+    "funzione": [
+      "descrivere-corpus",
+      "descrivere-procedura"
+    ],
+    "sezione": [
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Passivo di protocollo: impersonale e replicabile. Il numero esatto dei materiali va qui, non altrove.",
+    "esemplari": [
+      {
+        "articolo": "rpd/5354-5088",
+        "frase": "Analisi dei dati I dati quantitativi sono stati analizzati utilizzando il programma statistico SPSS."
+      },
+      {
+        "articolo": "rpd/6443-6229",
+        "frase": "Il risultato finale è stata l'elaborazione di materiali e di percorsi didattici che sono stati raccolti e pubblicati in un sito Internet dedicato."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-corpus-003",
+    "testo": "I dati sono stati raccolti {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "come, dove e quando"
+      }
+    ],
+    "funzione": [
+      "descrivere-corpus",
+      "descrivere-procedura"
+    ],
+    "sezione": [
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La frase della tracciabilità: chi volesse rifare il percorso deve poterlo fare da qui.",
+    "esemplari": [
+      {
+        "articolo": "rpd/9045-10012",
+        "frase": "Sui dati a disposizione è stata condotta un'analisi della varianza 2x2 per gruppi bilanciati."
+      },
+      {
+        "articolo": "rpd/6445-6238",
+        "frase": "La decisione, infatti, non viene completamente guidata o basata, quasi in forma deterministica, sui dati raccolti."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-criteri-001",
+    "testo": "Sulla base di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il criterio o i dati assunti"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'operazione o la conclusione"
+      }
+    ],
+    "funzione": [
+      "dichiarare-criteri"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il connettivo del fondamento: tutto ciò che segue poggia su ciò che precede. Il criterio va nominato con precisione.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4608-4728",
+        "frase": "ALICINO, La legislazione sulla base di intese."
+      },
+      {
+        "articolo": "statoechiese/4609-4729",
+        "frase": "ALICINO, La legislazione sulla base di intesa."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-criteri-003",
+    "testo": "Alla luce di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il quadro o criterio assunto"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che vi si legge dentro"
+      }
+    ],
+    "funzione": [
+      "dichiarare-criteri"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il quadro illuminante va nominato con precisione: «alla luce di quanto sopra» è la versione pigra.",
+    "esemplari": [
+      {
+        "articolo": "rpd/8964-9357",
+        "frase": "Educazione e pedagogia alla luce della differenza sessuale."
+      },
+      {
+        "articolo": "statoechiese/4927-4985",
+        "frase": "Brevi considerazioni alla luce di un'imminente riforma della cost. ap."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-procedura-001",
+    "testo": "Attraverso l'analisi di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il materiale analizzato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'esito perseguito"
+      }
+    ],
+    "funzione": [
+      "descrivere-procedura"
+    ],
+    "sezione": [
+      "metodo",
+      "abstract"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Lega mezzo e fine in una sola frase: adatta all'abstract, dove lo spazio è poco.",
+    "esemplari": [
+      {
+        "articolo": "smp/10241-10238",
+        "frase": "L'Unione europea costituisce certamente il laboratorio privilegiato per osservare gli esiti di questo processo attraverso l'analisi delle nuove strategie per convogliare tale flusso."
+      },
+      {
+        "articolo": "enthymema/775-982",
+        "frase": "Da tutto questo deriva una conclusione: attraverso lo studio dell'organismo poetico [stichotvornyj organizm], inteso come insieme di fenomeni disparati, veniamo a sapere che cos'è una poesia."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-procedura-002",
+    "testo": "In via preliminare, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'operazione che precede l'analisi"
+      }
+    ],
+    "funzione": [
+      "descrivere-procedura",
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "metodo",
+      "introduzione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Marca l'ordine delle operazioni. «In via preliminare» è la forma giuridica; «preliminarmente» quella neutra.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4829-4901",
+        "frase": "E, preliminarmente, si distingue l'actus humanus dall'actus hominis."
+      },
+      {
+        "articolo": "statoechiese/4669-4779",
+        "frase": "In via preliminare, si può distinguere l'ordinamento giuridico sportivo internazionale da quelli nazionali."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-scelta-001",
+    "testo": "Si è scelto di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la scelta metodologica compiuta"
+      }
+    ],
+    "funzione": [
+      "giustificare-scelta-metodologica"
+    ],
+    "sezione": [
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara la scelta come scelta: primo passo della giustificazione, che deve seguire con le ragioni.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/1748-1998",
+        "frase": "E che, c'è da augurarselo, può forse alimentarne di nuovi.IV Per agevolare la lettura, si è scelto di riportare in nota i passi completi citati da Stanley Fish."
+      },
+      {
+        "articolo": "rpd/5355-5089",
+        "frase": "Preme allora precisare che si è scelto di circoscrivere il discorso sugli strumenti di rilevazione in quanto oggetto di domande rivolte agli studenti, le cui risposte sono state analizzate."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "met-strumenti-001",
+    "testo": "{X} si avvale di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il lavoro o l'analisi"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "gli strumenti o le categorie impiegati"
+      }
+    ],
+    "funzione": [
+      "riferire-strumenti"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Avvalersi» nobilita lo strumento: adatto a categorie e quadri teorici più che a software.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/592-782",
+        "frase": "È nel classificare questi atti che Ferraris si avvale della nozione di funzione."
+      },
+      {
+        "articolo": "statoechiese/6530-6482",
+        "frase": "Il giudizio personale del Vescovo si avvale della collaborazione di tre funzioni: l'istruttore, l'assessore e il notaio."
+      }
+    ],
+    "stato": "verificata"
+  }
+]

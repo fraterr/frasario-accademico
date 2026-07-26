@@ -1,5 +1,700 @@
 [
   {
+    "id": "imp-ambito-001",
+    "testo": "{X} esula da {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la questione lasciata fuori"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il perimetro del lavoro (l'oggetto, i confini, gli scopi)"
+      }
+    ],
+    "funzione": [
+      "delimitare-ambito",
+      "dichiarare-limiti"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il verbo tecnico della delimitazione. Se possibile, indicare dove la questione esclusa trovi trattazione.",
+    "esemplari": [
+      {
+        "articolo": "rpd/7071-6798",
+        "frase": "Si spazia, così, dall'idea di assenza di stati morbosi a quella di un più ampio stato di benessere fisico e psichico che esula dalla presenza di una diagnosi."
+      },
+      {
+        "articolo": "rpd/8546-11226",
+        "frase": "Esula dagli scopi di questo studio verificare se e quanto ciò che è stato dichiarato nelle schede di rilevazione venga Giuseppe Carmelo Pillera – La cultura degli orti scolastici in Sicilia."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-ambito-002",
+    "testo": "In questa sede ci si limiterà a {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il lavoro farà davvero"
+      }
+    ],
+    "funzione": [
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "introduzione"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiarazione di perimetro in apertura: previene l'obiezione «manca X» trasformandola in scelta dichiarata.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/943-1169",
+        "frase": "Qui ci si limiterà a poche notazioni, non senza aver anzitutto preso atto della acribia del giudicante in argomento27."
+      },
+      {
+        "articolo": "rpd/7322-8006",
+        "frase": "In tal senso, qui ci si limiterà a fare un cenno alle prospettive disegnate da Masschelein e da Baldacci, le quali costituiscono esempi di potenziali alternative alla veridizione neoliberale, di potenziali punti di abbrivio per ri-attivare un discorso pedagogico critico."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-ambito-003",
+    "testo": "Ai fini del presente lavoro, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'assunzione o la semplificazione adottata"
+      }
+    ],
+    "funzione": [
+      "delimitare-ambito",
+      "dichiarare-criteri"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Àncora una scelta al perimetro del lavoro: vale qui, non in assoluto. Tipica delle assunzioni operative.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/8324-8214",
+        "frase": "Al di là delle approfondite e proficue analisi di Iser sui tipi di lettore, ciò che più ci interessa ai fini di questo specifico risposto, è il ruolo di cui è investito il lettore."
+      },
+      {
+        "articolo": "rpd/6708-6523",
+        "frase": "Un aspetto, significativo ai fini di questo saggio, è proprio la raffigurazione di fasce d'età che non sono altrettanto numericamente rappresentate in altre coeve fonti iconografiche."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-ambito-004",
+    "testo": "In questa sede {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si fa, o non si fa, qui"
+      }
+    ],
+    "funzione": [
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Questa sede» è il testo stesso: la formula distingue ciò che compete al lavoro da ciò che resta fuori.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4902-4970",
+        "frase": "In questa sede ci si può limitare semplificativamente a due."
+      },
+      {
+        "articolo": "enthymema/1756-2006",
+        "frase": "Le tesi epistemologiche proposte in questa sede non richiedono di precisare la differenza tra questi generi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-ambito-006",
+    "testo": "Occorre preliminarmente precisare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la precisazione che condiziona il seguito"
+      }
+    ],
+    "funzione": [
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La precisazione preliminare sgombra il campo dagli equivoci prima che nascano. Una sola per sezione: accumulate, rinviano il merito.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4614-4733",
+        "frase": "Occorre precisare che il legislatore ha esteso l'istituto della c.d. pubblicità sanante, originariamente previsto per le operazioni di fusioni, anche alle trasformazioni."
+      },
+      {
+        "articolo": "statoechiese/6530-6482",
+        "frase": "Poiché la scelta legislativa ha espressamente differenziato la disciplina latina da quella orientale6, in via preliminare occorre precisare che in questa sede affrontiamo esclusivamente il sistema latino."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "imp-ambito-008",
+    "testo": "Sia detto per inciso: {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la digressione breve"
+      }
+    ],
+    "funzione": [
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Digressione dichiarata e quindi perdonata: il patto è che sia davvero breve.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6736-7162",
+        "frase": "La metrica di Pagine di gloria, sia detto per inciso, oscilla, infatti, nella sua preminente visività (cfr."
+      },
+      {
+        "articolo": "smp/10244-10241",
+        "frase": "Questa resistenza, per inciso, ha anche depotenziato la portata innovativa della leadership altamente personalizzata di Berlusconi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-001",
+    "testo": "Negli ultimi anni, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "sviluppo recente che introduce il tema"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "introduzione",
+      "stato-arte"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Apertura di contesto la più comune in assoluto: proprio per questo, farla seguire subito da qualcosa di specifico.",
+    "esemplari": [
+      {
+        "articolo": "rpd/6715-6530",
+        "frase": "Negli ultimi anni, l'interesse per la cameretta del bambino è cresciuto."
+      },
+      {
+        "articolo": "rpd/1534-907",
+        "frase": "Negli ultimi anni, invece, sono state introdotte alcune precisazioni a questa definizione4."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-002",
+    "testo": "Oggetto del presente lavoro è {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema, in forma nominale"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento",
+      "dichiarare-obiettivo"
+    ],
+    "sezione": [
+      "introduzione",
+      "abstract"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiarazione d'oggetto secca, da prima riga. Regge il costrutto invertito: il predicato prima del soggetto.",
+    "esemplari": [
+      {
+        "articolo": "smp/10423-10420",
+        "frase": "Il rimando alla «crescita» e al «ritorno» di Masaniello ci sono parse del tutto in linea con le «persistenze» e le «transizioni» oggetto del presente contributo."
+      },
+      {
+        "articolo": "smp/10449-10446",
+        "frase": "Per ciò che tuttavia attiene all'oggetto del presente lavoro, cercheremo di dare ragione delle cause che vanno associate più chiaramente e direttamente a quello che è stato il ruolo del Pci sotto questo profilo."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-003",
+    "testo": "Il punto di partenza è {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'osservazione o il problema da cui il lavoro muove"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "introduzione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara l'innesco del ragionamento. Un solo punto di partenza per testo.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/415-564",
+        "frase": "Non sappiamo dove situare il punto di partenza: fuori o dentro?"
+      },
+      {
+        "articolo": "statoechiese/898-1135",
+        "frase": "Punto di partenza è l'identità giuridica attuale del principio di laicità."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-004",
+    "testo": "Muovendo da {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto di avvio"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la direzione del lavoro"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "introduzione",
+      "abstract"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Prendendo le mosse da» è la variante alta, «muovendo da» quella sobria.",
+    "varianti": [
+      "Prendendo le mosse da {X}, {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "smp/10259-10256",
+        "frase": "È per questo che, muovendo da un punto ad un altro del nostro percorso, abbiamo bisogno di nuove parole per definire nuovi paradigmi."
+      },
+      {
+        "articolo": "smp/10281-10278",
+        "frase": "Boltanski parla di agape muovendo da un obiettivo più generale che riguarda la rifondazione di una sociologia morale, cioè di un agire a partire dalle proprie motivazioni ideali."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-005",
+    "testo": "La domanda di fondo è {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la questione, come interrogativa"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Mette la questione in vetrina. «Di fondo» la gerarchizza: le altre domande del testo le sono subordinate.",
+    "esemplari": [
+      {
+        "articolo": "rpd/9458-11227",
+        "frase": "La domanda è: che cosa è possibile fare utilizzando le risorse di ciascun alunno e della situazione complessiva?"
+      },
+      {
+        "articolo": "smp/10260-10257",
+        "frase": "La domanda da porsi è semplice, la risposta un po' meno: la tipizzazione “familismo amorale” (il più generale “particolarismo”) è una stereo-tipizzazione?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-006",
+    "testo": "Ci si può chiedere se {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la questione aperta"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Apre la questione senza obbligarsi a chiuderla: il modale lascia margine. Se la risposta arriva, tanto meglio.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Ci si può chiedere che titolo conserverà Benedetto XVI."
+      },
+      {
+        "articolo": "enthymema/6097-6674",
+        "frase": "Alla fine, viene da chiedersi se i due linguaggi abbiano realmente bisogno di incontrarsi?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-007",
+    "testo": "Al centro di {X} vi è {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il lavoro o il dibattito"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che ne occupa il centro"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Metafora spaziale della gerarchia tematica: dichiara cosa conta di più senza dover dire cosa conta di meno.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4723-4828",
+        "frase": "EDWARDS dall'emblematico titolo, L'ecologia al centro della fede."
+      },
+      {
+        "articolo": "rpd/8463-8735",
+        "frase": "Alessandrini (ed.), La formazione al centro dello sviluppo umano."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-argomento-009",
+    "testo": "{X} pone il problema di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che lo pone"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il problema"
+      }
+    ],
+    "funzione": [
+      "introdurre-argomento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Come «solleva la questione», con «problema» al posto di «questione»: un grado più grave.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4687-5029",
+        "frase": "A livello del racconto, si pone un problema diverso."
+      },
+      {
+        "articolo": "smp/10236-10233",
+        "frase": "Questo dato pone un problema di politica della corruzione formidabile."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-definire-001",
+    "testo": "Per {X} si intende {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine da definire"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la definizione"
+      }
+    ],
+    "funzione": [
+      "definire"
+    ],
+    "sezione": [
+      "introduzione",
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La formula definitoria standard dell'italiano accademico. La definizione va data alla prima occorrenza del termine, non dopo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6414-6356",
+        "frase": "Per essa non si intende un certo vago \"sentimento\", ma una \"realtà organica\", che richiede una forma giuridica e che è allo stesso tempo animata dalla carità."
+      },
+      {
+        "articolo": "rpd/1506-882",
+        "frase": "Al proposito, occorre ricordare che per metodo osservativo si intende “la registrazione sistematica dei comportamenti in corso senza intervenire su di essi per influenzarli”."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-definire-002",
+    "testo": "Con il termine {X} si designa {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che denota"
+      }
+    ],
+    "funzione": [
+      "definire"
+    ],
+    "sezione": [
+      "introduzione",
+      "metodo"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Più tecnica di «per X si intende»: mette a tema il termine in quanto termine. Il termine va tra virgolette basse alla prima menzione.",
+    "varianti": [
+      "Con l'espressione {X} si fa riferimento a {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "Sembra proprio di sì: è ciò che gli antichi indicavano con il termine kairòs."
+      },
+      {
+        "articolo": "enthymema/419-581",
+        "frase": "Cosa intende tuttavia l'autore di Telling in Time con il termine «cronologia»?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-definire-003",
+    "testo": "{X}, inteso in senso stretto, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il seguito della frase"
+      }
+    ],
+    "funzione": [
+      "definire",
+      "delimitare-ambito"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "L'inciso fissa l'accezione senza aprire una definizione formale. «In senso lato» e «in senso proprio» sono le alternative simmetriche.",
+    "varianti": [
+      "{X}, inteso in senso lato, {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "statoechiese/950-1176",
+        "frase": "Forse un solo settore giuridico, quello del diritto canonico, è disadatto alla comparazione in senso proprio."
+      },
+      {
+        "articolo": "enthymema/760-969",
+        "frase": "Con «limite» possiamo intendere in senso ampio lo scopo che orienta, indirizza, finalizza l'azione di ciascun uomo."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-definire-004",
+    "testo": "D'ora in avanti, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la convenzione adottata (sigla, abbreviazione, uso di un termine)"
+      }
+    ],
+    "funzione": [
+      "definire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Fissa una convenzione per il resto del testo: tipica per sigle e abbreviazioni. Va rispettata senza eccezioni, o confonde.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Traduzione mia, come sempre, d'ora in avanti, salvo diversamente indicato."
+      },
+      {
+        "articolo": "enthymema/778-984",
+        "frase": "Salvo ove diversamente indicato, la traduzione d'ora in avanti è mia. 6 Cfr."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "imp-obiettivo-001",
     "testo": "Il presente contributo si propone di {X}.",
     "variabili": [
@@ -74,6 +769,408 @@
       {
         "articolo": "rpd/7098-6824",
         "frase": "L'obiettivo è quello di attivare strategie di prevenzione a partire dal mondo giovanile, dalla famiglia alla scuola, all'università, alle istituzioni culturali extrascolastiche, agli spazi pubblici."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-obiettivo-004",
+    "testo": "Scopo del presente lavoro è {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'obiettivo, con un verbo all'infinito"
+      }
+    ],
+    "funzione": [
+      "dichiarare-obiettivo"
+    ],
+    "sezione": [
+      "introduzione",
+      "abstract"
+    ],
+    "ambito": [
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Variante asciutta di «si propone di», senza verbo riflessivo. L'inversione (predicato prima) è la forma canonica.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1529-903",
+        "frase": "Sì, il fatto è che lo scopo di queste conversazioni è quello di scoprire le regole."
+      },
+      {
+        "articolo": "enthymema/417-573",
+        "frase": "Uno studio esauriente del romanzo dovrebbe esaminare questa trasformazione più dettagliatamente, ma per lo scopo del presente lavoro desidero solo trarre una breve conclusione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-obiettivo-006",
+    "testo": "L'intento è quello di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'obiettivo, all'infinito"
+      }
+    ],
+    "funzione": [
+      "dichiarare-obiettivo"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Gemella di «l'obiettivo è quello di», con sfumatura più programmatica che operativa.",
+    "esemplari": [
+      {
+        "articolo": "smp/10293-10290",
+        "frase": "L'intento è quello di ridisegnare, invece, grazie alle sue narrazioni ed alle sue parole, nelle sue motivazioni, nelle sue valutazioni la dinamica amorosa nella sua ambigua complessità."
+      },
+      {
+        "articolo": "enthymema/579-769",
+        "frase": "L'intento è quello di ricorrere a criteri di selezione esclusivamente lessicali e sintattici, così da permettere una ricerca automatizzata su ampi corpora testuali per verificare le ipotesi teoriche avanzate."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-004",
+    "testo": "Merita particolare attenzione {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'elemento da mettere a fuoco"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Guida l'attenzione del lettore dentro un elenco o una rassegna. Non più di una o due volte per sezione.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/1749-1999",
+        "frase": "Il posizionamento di questi tre romanzi, tre possibili Grandi Romanzi Americani oppure un solo Grande Romanzo Americano, all'interno del corpus stesso della produzione di Roth merita una considerazione finale."
+      },
+      {
+        "articolo": "statoechiese/870-1116",
+        "frase": "Per lo Stato italiano la coscienza dei credenti merita attenzione, rispetto e tutela adeguati, ma pari all'attenzione, al rispetto e alla tutela che merita la coscienza dei non credenti. 4 L'espressione è di L."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-005",
+    "testo": "Va sottolineato che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto da mettere in evidenza"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza",
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "L'impersonale deontico («va») presenta l'enfasi come dovere argomentativo, non come scelta dell'autore.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/585-775",
+        "frase": "Va sottolineato che questo non nega la realtà dell'oggetto."
+      },
+      {
+        "articolo": "statoechiese/4669-4779",
+        "frase": "Va rimarcato che qui per la prima volta nelle Disciplinary Regulations UEFA si connette in ambito calcistico la non discriminazione alla propaganda."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-007",
+    "testo": "Vale la pena osservare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'osservazione che ripaga"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Promette che la deviazione ripaga il lettore: mantenere la promessa con un'osservazione effettivamente non ovvia.",
+    "esemplari": [
+      {
+        "articolo": "smp/10217-10214",
+        "frase": "Vale la pena di soffermarsi brevemente su quest'ultimo aspetto."
+      },
+      {
+        "articolo": "enthymema/7040-7156",
+        "frase": "Vale la pena di notare sin d'ora che Dioniso presenta due polarità, quella dell'informe e quella della metamorfosi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-009",
+    "testo": "È appena il caso di ricordare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il richiamo dovuto"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Formula giuridica di understatement: minimizza il richiamo mentre lo fa. L'«appena» è cerimonia, non misura.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/953-1179",
+        "frase": "È appena il caso di osservare che la Chiesa attuale ha scelto di investire sul diritto naturale, di presidiare il diritto naturale si potrebbe dire, dal momento che è teoria parecchio in crisi fuori di questo ambito come ci ha insegnato Bobbio."
+      },
+      {
+        "articolo": "statoechiese/910-1145",
+        "frase": "Ed è appena il caso di rilevare che proprio le autorità ecclesiastiche paiono avvertire oggi le maggiori difficoltà ad accettare, di fatto, le occasioni offerte dal riconoscimento giuridico delle libertà di religione e di coscienza ad ogni ricerca della verità che voglia dirsi autenticamente libera."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-010",
+    "testo": "Preme qui sottolineare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto urgente"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Preme» dà urgenza soggettiva senza dire «io»: l'autore traspare nel verbo.",
+    "esemplari": [
+      {
+        "articolo": "rpd/9442-10014",
+        "frase": "E, ancora, preme rilevare come i temi dell'accelerazione e del disciplinamento siano tipicamente fordisti."
+      },
+      {
+        "articolo": "rpd/7086-6813",
+        "frase": "Ci preme sottolineare che gli Odds Ratios concernenti il Sud e le Isole sono sempre più bassi degli Odds ratios per il Centro ed in molti casi anche di quelli del Nord-Est."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-011",
+    "testo": "Si noti che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dettaglio da non perdere"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il richiamo d'attenzione più asciutto: un dito puntato sul dettaglio. Seriale per natura, regge bene le catene.",
+    "varianti": [
+      "Si osservi che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/582-772",
+        "frase": "Si osservi come questo conflitto appaia in una recensione di George Steiner."
+      },
+      {
+        "articolo": "enthymema/754-963",
+        "frase": "Si noti che entrambi erano sottoinsiemi dell'insieme più ampio di coloro che hanno qualcosa in altro grado."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-012",
+    "testo": "Si consideri {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'elemento da mettere sul tavolo"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Invito a ponderare, non solo a notare: chiede al lettore un momento di lavoro attivo.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/583-773",
+        "frase": "Si consideri un esempio di come Porfirio ricami e forse esageri alcuni aspetti del testo di Omero."
+      },
+      {
+        "articolo": "enthymema/577-768",
+        "frase": "La realizzazione del metro giambico, quando si consideri il ritmo accentuale proprio della lingua, produce un modello nient'affatto uniforme."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-014",
+    "testo": "Si badi: {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'avvertenza contro il fraintendimento"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Monito secco, quasi da maestro: previene il fraintendimento imminente. Da usare una volta, quando conta davvero.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7702-7647",
+        "frase": "Si badi, però, che si è sul piano del discorso generale, si dovrà poi considerare, di volta in volta, la funzione che i lacerti di lingue e autori stranieri svolgano all'interno dell'economia testuale di ogni singolo componimento."
+      },
+      {
+        "articolo": "statoechiese/6417-6359",
+        "frase": "Si badi bene che le “attività diverse”, “pur legittime, non possono integrare uno scopo dell'ente ma devono restare al livello di attività”6; infatti, è proprio nella dialettica tra finalità e attività che si gioca la partita relativa alla identità dell'ente, cioè alla sua “ecclesiasticità”7."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-rilevanza-015",
+    "testo": "Ciò che più conta è {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto decisivo"
+      }
+    ],
+    "funzione": [
+      "stabilire-rilevanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Gerarchizza esplicitamente: tutto il resto, dichiara, conta meno. Va riservata al punto davvero decisivo.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/1761-2011",
+        "frase": "Ciò che conta, si dice (giustamente), è il contenuto."
+      },
+      {
+        "articolo": "statoechiese/953-1179",
+        "frase": "Emerge chiaramente che ciò che più conta è il Regno di Dio."
       }
     ],
     "stato": "verificata"
@@ -186,6 +1283,715 @@
       {
         "articolo": "rpd/5367-5101",
         "frase": "Il libro si articola in due parti."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-005",
+    "testo": "Come si vedrà, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "anticipazione di quanto verrà mostrato"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il rinvio in avanti più economico. Da usare solo se il punto promesso arriva in modo riconoscibile.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/764-973",
+        "frase": "Come si vedrà, il processo attraverso cui una tesi viene sostenuta da altre tesi può avere una varietà di forme."
+      },
+      {
+        "articolo": "enthymema/414-556",
+        "frase": "L'uso che faccio di «struttura categoriale» è in qualche misura personale, come si vedrà, e lo stesso avviso vale per «classe», «congerie» e «campo»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-008",
+    "testo": "Prima di entrare nel merito, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la premessa necessaria"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "introduzione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Segnala una deviazione dichiarata: il lettore sa che il merito arriva e accetta la premessa.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/864-1110",
+        "frase": "Prima di entrare in medias res è doveroso anche un ringraziamento al Prof."
+      },
+      {
+        "articolo": "statoechiese/6737-6684",
+        "frase": "Prima di procedere alla celebrazione il parroco è tenuto a consultare l'ordinario diocesano."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-009",
+    "testo": "Nel paragrafo che segue {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il paragrafo farà"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncio locale, a corto raggio: più preciso di «nelle pagine che seguono» quando il rinvio è immediato.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/2217-2444",
+        "frase": "Nel capitolo successivo avviene la conversazione mondana con Kitty e viene sfiorato il tema Vronskij."
+      },
+      {
+        "articolo": "statoechiese/865-1111",
+        "frase": "A quanto mi è stato riferito11, le posizioni espresse nel documento riportato nel prossimo paragrafo sono largamente condivise."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-010",
+    "testo": "Per quanto riguarda {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema su cui ci si sposta"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che se ne dice"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il cambio di tema più comune dell'italiano accademico: proprio per questo va razionato. In un elenco di punti, meglio i numerali.",
+    "varianti": [
+      "Per quanto concerne {X}, {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "statoechiese/922-1150",
+        "frase": "Per quanto concerne la situazione delle minoranze cristianesimo."
+      },
+      {
+        "articolo": "statoechiese/4679-4791",
+        "frase": "Il discorso è diverso per quanto riguarda il volume di Castagnola."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-011",
+    "testo": "Quanto a {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che se ne dice"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Versione asciutta di «per quanto riguarda»: stesso mestiere, metà sillabe.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6414-6356",
+        "frase": "Quanto ai canoni succitati: il primo, can."
+      },
+      {
+        "articolo": "statoechiese/856-1099",
+        "frase": "Quanto al processo matrimoniale canonico, R."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-012",
+    "testo": "Sotto questo profilo, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si vede da quel lato"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Smista l'analisi per profili: presuppone che il profilo sia stato appena nominato o sia ovvio dal contesto.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4940-4989",
+        "frase": "Sotto il profilo giurisdizionale, vedi, per tutti: C."
+      },
+      {
+        "articolo": "rpd/1529-903",
+        "frase": "Forse la vita non sempre ricerca ciò che è corretto sotto il profilo logico."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-013",
+    "testo": "Dal punto di vista {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'angolatura (giuridico, storico, formale...)"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che si vede da lì"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiarare l'angolatura protegge dall'obiezione trasversale: ciò che segue vale da quel punto di vista, non da tutti.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Il convitato di pietra: la causa dal punto di vista giuridico - 4."
+      },
+      {
+        "articolo": "rpd/1501-877",
+        "frase": "Dal punto di vista metodologico, tutto ciò ha una rilevanza enorme."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-014",
+    "testo": "In primo luogo, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il primo punto"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Apre una serie e la promette: chi scrive «in primo luogo» deve arrivare almeno al secondo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4927-4985",
+        "frase": "In primo luogo deve menzionarsi la Congregatio Concilii."
+      },
+      {
+        "articolo": "enthymema/756-965",
+        "frase": "In primo luogo, va chiarita la concezione della temporalità in gioco."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-015",
+    "testo": "In secondo luogo, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il secondo punto"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Prosegue la serie aperta. Oltre il terzo luogo l'elenco in prosa stanca: meglio un elenco vero.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4636-4749",
+        "frase": "In secondo luogo, ci prestiamo per un supporto spirituale ai soldati”. 14 "
+      },
+      {
+        "articolo": "rpd/7084-6811",
+        "frase": "In secondo luogo, una trasformazione delle norme, ovvero la privatizzazione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-016",
+    "testo": "Da ultimo, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ultimo punto"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiude la serie segnalando che è l'ultimo giro: più eleganti di «in terzo/quarto luogo».",
+    "esemplari": [
+      {
+        "articolo": "rpd/7096-6822",
+        "frase": "Da ultimo viene dato spazio alla valutazione."
+      },
+      {
+        "articolo": "enthymema/592-782",
+        "frase": "Da ultimo si arriva ai token, ridefiniti come «ectipi»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-017",
+    "testo": "Anzitutto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto che precede tutti"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Come «in primo luogo» ma senza promettere una serie numerata: utile quando i punti successivi non sono simmetrici.",
+    "esemplari": [
+      {
+        "articolo": "smp/10475-10472",
+        "frase": "Innanzitutto l'inquadramento su dinamiche macro e di lungo periodo."
+      },
+      {
+        "articolo": "rpd/7084-6811",
+        "frase": "Innanzitutto, una trasformazione dei valori, ovvero l'individualizzazione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-018",
+    "testo": "A questo proposito, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si aggancia al punto appena toccato"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Aggancio locale: sfrutta il punto appena fatto per introdurre il successivo senza cambio di tema.",
+    "varianti": [
+      "Al riguardo, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4817-4887",
+        "frase": "Si segnala in proposito il volume di AA."
+      },
+      {
+        "articolo": "statoechiese/949-1175",
+        "frase": "Fondamentale è al riguardo lo studio di G."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-019",
+    "testo": "In merito a {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che se ne dice"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Gemella burocratica di «quanto a»: frequente nella prosa giuridico-amministrativa.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6530-6482",
+        "frase": "In merito alla prassi della Segnatura cfr."
+      },
+      {
+        "articolo": "statoechiese/4614-4733",
+        "frase": "Per le diverse opinioni dottrinali in merito alla tesi contrattualistica, cfr."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-020",
+    "testo": "In ordine a {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che se ne dice"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "«In ordine a» per «riguardo a» è tecnicismo giuridico puro: fuori da quel contesto suona d'ufficio.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4669-4779",
+        "frase": "In ordine alle spesso non facili relazioni tra CIO e federazioni internazionali vedi G."
+      },
+      {
+        "articolo": "statoechiese/880-1123",
+        "frase": "Ugualmente sui poteri dell'autorità ecclesiastica competente in ordine agli organi statutari."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-021",
+    "testo": "Sul punto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si dice sul punto in discussione"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Ellittica forense: «il punto» è quello appena sollevato. Rapida ed efficace nella prosa giuridica.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4883-4948",
+        "frase": "Sul punto Gaus cita le conclusioni di G."
+      },
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Sul punto non ci sembra ci sia da disputare."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-022",
+    "testo": "In particolare, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dettaglio su cui si stringe"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Lo zoom più usato dell'italiano accademico: dal quadro al dettaglio. L'abuso lo trasforma in riempitivo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/954-1180",
+        "frase": "In particolare, nel diritto penale italiano - 4."
+      },
+      {
+        "articolo": "statoechiese/6746-6690",
+        "frase": "In particolare si segnala Si veda in tal senso N."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-023",
+    "testo": "Nello specifico, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dettaglio"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Variante contemporanea di «in particolare», di sapore tecnico-professionale.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/580-770",
+        "frase": "Nello specifico, il suo uso sembra essere legato alla nascita del romanzo."
+      },
+      {
+        "articolo": "enthymema/6693-6639",
+        "frase": "Nello specifico, dunque, che cosa motiva l'autorevolezza dietro l'onniscienza contemporanea?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-024",
+    "testo": "{X}, segnatamente {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la categoria generale"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la specificazione"
+      }
+    ],
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "«Segnatamente» per «in particolare» è marca giuridica alta: specifica dentro la frase, senza spezzarla.",
+    "esemplari": [
+      {
+        "articolo": "rpd/7093-6819",
+        "frase": "Occorre, cioè, espandere il nucleo segnatamente umano attorno a cui ruota il lavorare."
+      },
+      {
+        "articolo": "statoechiese/5073-5129",
+        "frase": "Ciò vale segnatamente per la grande tematica della violazione dei diritti umani, con particolare riguardo al diritto alla vita."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "imp-struttura-025",
+    "testo": "Al riguardo, due osservazioni.",
+    "funzione": [
+      "annunciare-struttura"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncio contato: promette esattamente due mosse e obbliga a mantenerle. Il lettore le conterà.",
+    "esemplari": [
+      {
+        "articolo": "smp/10279-10276",
+        "frase": "In proposito si possono fare due considerazioni."
+      },
+      {
+        "articolo": "statoechiese/6435-6371",
+        "frase": "Al proposito, due osservazioni s'impongono: la prima, interpretativa, de iure condito, e la seconda, programmatica, de iure condendo."
       }
     ],
     "stato": "verificata"

@@ -1,1 +1,309 @@
-[]
+[
+  {
+    "id": "app-citare-001",
+    "testo": "Per dirla con {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore della formula"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la formula presa in prestito"
+      }
+    ],
+    "funzione": [
+      "citare-riferire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Prestito dichiarato di una formula altrui: l'attribuzione è il punto, la citazione può essere libera.",
+    "esemplari": [
+      {
+        "articolo": "smp/10422-10419",
+        "frase": "Per dirla con altre parole, l'indicatore creato è valido?"
+      },
+      {
+        "articolo": "rpd/1491-867",
+        "frase": "Per dirla con Simon Weil “l'umiltà è anzitutto una qualità dell'attenzione”."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-citare-002",
+    "testo": "Per usare le parole di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "le sue parole"
+      }
+    ],
+    "funzione": [
+      "citare-riferire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Segnala che si cede la voce: le parole che seguono sono altrui e vanno riportate fedelmente.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6424-6365",
+        "frase": "Il pensiero ebraico nelle parole di un grande Maestro: il Rebbe M.M."
+      },
+      {
+        "articolo": "rpd/7641-7366",
+        "frase": "Ciò che, d'altra parte, diventerà nelle parole di Sartre stesso, il proprio irriducibile ego nevrosé."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-citare-004",
+    "testo": "Per riprendere l'espressione di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'espressione ripresa"
+      }
+    ],
+    "funzione": [
+      "citare-riferire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Riuso dichiarato di una formula già circolante: il prestito è il punto, non la novità.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/788-999",
+        "frase": "Il suo dialogizujuščij fon, per riprendere uno degli adagio bachtiniani da lui più abitati: il suo «sfondo dialogizzante»."
+      },
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "In un'altra formulazione, essa è la pretesa di pensare da nessun modo – da nessun luogo (logico), per riprendere una fortunata espressione di Thomas Nagel."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-citare-005",
+    "testo": "Come si legge in {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la fonte"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che vi si legge"
+      }
+    ],
+    "funzione": [
+      "citare-riferire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Per fonti normative e documentali: «recita», «dispone» e «prevede» sono i verbi tecnici dei testi di legge.",
+    "esemplari": [
+      {
+        "articolo": "rpd/6450-6236",
+        "frase": "È un mondo che ci mostra la vita come finzione, l'esistenza come recita."
+      },
+      {
+        "articolo": "enthymema/4956-5032",
+        "frase": "Ovvero, come recita il titolo del suo intervento, sulle «violations of mimetic epistemology»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-citare-006",
+    "testo": "Si vedano, tra gli altri, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "i riferimenti principali"
+      }
+    ],
+    "funzione": [
+      "citare-riferire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il rinvio con clausola di incompletezza: la bibliografia è più ampia di quella citata, e lo si ammette.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/889-1127",
+        "frase": "Sul parere della Corte, tra i tanti, cfr."
+      },
+      {
+        "articolo": "statoechiese/6413-6355",
+        "frase": "Sull'affaire BabyLoup, fra gli altri, cfr."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-citare-007",
+    "testo": "Per {X} si rinvia a {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'approfondimento non svolto"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la sede dove trovarlo"
+      }
+    ],
+    "funzione": [
+      "citare-riferire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Delega dichiarata: il tema esiste, la trattazione è altrove. Compagna naturale di «non è questa la sede».",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4940-4989",
+        "frase": "Per uno studio specifico si rinvia a: P."
+      },
+      {
+        "articolo": "statoechiese/4723-4828",
+        "frase": "Per i profili di criticità si rinvia a N."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-ringraziare-001",
+    "testo": "Desidero ringraziare {X} per {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "le persone"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il contributo specifico"
+      }
+    ],
+    "funzione": [
+      "ringraziare"
+    ],
+    "sezione": [
+      "apparato"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il ringraziamento specifico («per le osservazioni su...») vale più di quello cerimonioso. La formula d'esonero («ogni errore resta mio») è gradita ma non obbligatoria.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Ringrazio Costanzo Di Girolamo per la segnalazione."
+      },
+      {
+        "articolo": "enthymema/4948-4997",
+        "frase": "Si ringrazia Larisa Kondratova per la gentile concessione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "app-traduzione-001",
+    "testo": "Ove non diversamente indicato, le traduzioni sono mie.",
+    "funzione": [
+      "segnalare-traduzione-propria"
+    ],
+    "sezione": [
+      "apparato"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Va in nota alla prima citazione tradotta, una volta per tutte. «Nostre» nei lavori a più mani.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/787-998",
+        "frase": "Traduzione mia in questa e in tutte le altre citazioni da Clarke]."
+      },
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Traduzione mia, come sempre, d'ora in avanti, salvo diversamente indicato."
+      }
+    ],
+    "stato": "verificata"
+  }
+]

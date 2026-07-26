@@ -1,5 +1,278 @@
 [
   {
+    "id": "let-allinearsi-001",
+    "testo": "In linea con {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la posizione cui ci si allinea"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la propria mossa"
+      }
+    ],
+    "funzione": [
+      "allinearsi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara la continuità con un filone: utile per collocarsi senza dover ricostruire tutto il dibattito.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1455-837",
+        "frase": "Tuttavia, in linea con il pensiero nietzscheano, vogliamo approfondire."
+      },
+      {
+        "articolo": "smp/10471-10468",
+        "frase": "L'accezione che qui utilizzeremo è, invece, in linea con il criterio del paese di nascita."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-allinearsi-002",
+    "testo": "Sulla scia di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore o il filone seguito"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la propria mossa"
+      }
+    ],
+    "funzione": [
+      "allinearsi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Metafora di movimento: riconosce un debito e insieme rivendica un passo proprio. Più calda di «in linea con».",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7975-7659",
+        "frase": "Ed è sulla scia di queste riuscitissime 1 Vidal Claramonte, Maria del Carmen África."
+      },
+      {
+        "articolo": "smp/10430-10427",
+        "frase": "Sulla scia di questa domanda lo stesso concetto di partecipazione s'impone come oggetto d'indagine."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-allinearsi-004",
+    "testo": "Riprendendo {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la nozione o proposta altrui"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'uso che se ne fa"
+      }
+    ],
+    "funzione": [
+      "allinearsi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il gerundio dichiara il prestito in corso d'opera: si prende e si prosegue nella stessa frase.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/584-774",
+        "frase": "Riprendendo il titolo di Benn, il mio titolo non si limita a riprodurlo, ma lo deforma."
+      },
+      {
+        "articolo": "rpd/6211-5978",
+        "frase": "Convinto dell'inseparabilità di educazione e politica, Semeraro, riprendendo le parole di P."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-consenso-001",
+    "testo": "Come è noto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si assume condiviso dalla comunità"
+      }
+    ],
+    "funzione": [
+      "segnalare-consenso"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Presuppone il consenso invece di argomentarlo: legittima per il sapere di manuale, scorretta per ciò che è in discussione.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/2218-2445",
+        "frase": "Tra le fonti erano com'è noto gli Etudes sur l'Enfance di James Sully."
+      },
+      {
+        "articolo": "enthymema/7109-8256",
+        "frase": "Come è noto, neanche quest'ultimo progetto editoriale ha poi visto la luce."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-consenso-002",
+    "testo": "È noto che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dato di conoscenza condivisa"
+      }
+    ],
+    "funzione": [
+      "segnalare-consenso"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Più assertiva di «come è noto»: afferma il consenso invece di appoggiarvisi. Da riservare a ciò che è davvero pacifico.",
+    "esemplari": [
+      {
+        "articolo": "smp/10283-10280",
+        "frase": "È noto che ai Re di Francia veniva attribuito un potere taumaturgico di guarigione16."
+      },
+      {
+        "articolo": "statoechiese/4800-4869",
+        "frase": "È noto che la legge Rattazzi, durante l'iter parlamentare, crea una delicata crisi di Governo, che è ricordata col nome di 'crisi di Calabiana'."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-distanza-001",
+    "testo": "A differenza di quanto sostenuto da {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore o la posizione da cui ci si distanzia"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la propria posizione"
+      }
+    ],
+    "funzione": [
+      "prendere-distanza",
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Distanza esplicita ma composta: nomina l'avversario e la differenza, senza aggettivi di giudizio.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1506-882",
+        "frase": "La loro azione, a differenza di quanto mostrato dalle bambine, era sempre improntata alla capacità di prestazione, cioè al desiderio di realizzare, in modo divergente e difficile, il compito motorio."
+      },
+      {
+        "articolo": "smp/10472-10469",
+        "frase": "A differenza di quanto accade nei paesi di più antica immigrazione, in Italia la dimensione attiva della cittadinanza delle donne migranti è in gran parte invisibile, sia nella società, sia nella letteratura accademica."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-distanza-002",
+    "testo": "Contrariamente a quanto {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la posizione contraddetta"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che si sostiene invece"
+      }
+    ],
+    "funzione": [
+      "prendere-distanza"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Più netta di «a differenza di»: annuncia contraddizione frontale. Da usare quando i dati la reggono davvero.",
+    "esemplari": [
+      {
+        "articolo": "smp/10282-10279",
+        "frase": "Ne sono metafora le connessioni virtuali dove le interazioni sono più frequenti ma più superficiali e non si condensano in legami, contrariamente a quanto fanno le relazioni umane, non hanno strascichi17."
+      },
+      {
+        "articolo": "rpd/1537-910",
+        "frase": "Contrariamente a quanto appena detto, l'ipotesi del goal striving stress, invece evidenzia l'insorgere di difficoltà psicologiche sfociabili anche in veri e propri disturbi psicopatologici, nel momento in cui la vicinanza tra i due contesti verrebbe gradualmente ad azzerarsi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "let-lacuna-002",
     "testo": "Resta da capire {X}.",
     "variabili": [
@@ -79,6 +352,394 @@
       {
         "articolo": "statoechiese/6509-6435",
         "frase": "Non è questa la sede per approfondire un aspetto ancora poco esplorato del tema, tuttavia possiamo concludere con due osservazioni che mostrano una interrelazione tra la responsabilità retrospettiva e quella prospettica."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-lacuna-005",
+    "testo": "Solo di recente {X} ha ricevuto attenzione.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'oggetto a lungo trascurato"
+      }
+    ],
+    "funzione": [
+      "segnalare-lacuna",
+      "riassumere-stato-arte"
+    ],
+    "sezione": [
+      "introduzione",
+      "stato-arte"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Solo» fa il lavoro: implica il ritardo della disciplina e apre lo spazio del contributo.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4956-5032",
+        "frase": "Si tratta infatti di un modo di raccontare piuttosto diffuso, e non solo recentemente."
+      },
+      {
+        "articolo": "rpd/1468-846",
+        "frase": "Solo negli ultimi tempi l'attenzione si è spostata verso le donne, dal momento che esse entrano come soggetti attivi nella pianificazione familiare, nei rapporti sociali, nella produzione del reddito."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-statoarte-001",
+    "testo": "Gli studi su {X} hanno privilegiato {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'angolatura dominante"
+      }
+    ],
+    "funzione": [
+      "riassumere-stato-arte"
+    ],
+    "sezione": [
+      "introduzione",
+      "stato-arte"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Sintesi orientata: dire cosa la letteratura ha guardato prepara a dire cosa non ha guardato.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7328-7151",
+        "frase": "Ma i libri e gli studi su di lei continuano a uscire."
+      },
+      {
+        "articolo": "smp/10269-10266",
+        "frase": "La cultura civica è la seconda eredità degli studi sulla cultura politica."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-statoarte-002",
+    "testo": "Una lunga tradizione di studi {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che la tradizione ha fatto"
+      }
+    ],
+    "funzione": [
+      "riassumere-stato-arte"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Evoca il peso della tradizione: buona premessa sia per allinearsi sia per smarcarsi.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "L'ovvietà di queste definizioni, dogmaticamente riproposte da una lunga tradizione, svanisce quando si assume il punto di vista della flessibilità, e del pluralismo logico."
+      },
+      {
+        "articolo": "rpd/1510-885",
+        "frase": "Così pure il collegamento con la storia dei modelli educativi nella Regione Emilia-Romagna che hanno una lunga tradizione di riflessione sulla responsabilità sociale dell'educazione – non viene chiamato in causa."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-statoarte-004",
+    "testo": "Nel dibattito su {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il tema del dibattito"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la posizione o il fatto che vi si colloca"
+      }
+    ],
+    "funzione": [
+      "riassumere-stato-arte"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Colloca il lavoro dentro una conversazione in corso: presuppone che il dibattito esista e sia riconoscibile.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/789-1000",
+        "frase": "Con quale specificità si inserisce nel dibattito attuale degli studi narrativi?"
+      },
+      {
+        "articolo": "smp/10477-10474",
+        "frase": "Bene fa Bruhns a ripescare nel dibattito sulla relazione di Aron l'intervento di Karl W."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-tesi-001",
+    "testo": "Secondo alcuni, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la tesi riferita"
+      }
+    ],
+    "funzione": [
+      "attribuire-tesi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Attribuzione generica: lecita solo se i nomi arrivano in nota. «Secondo alcuni» senza riferimenti è un uomo di paglia.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4637-4750",
+        "frase": "In forza di tale assonanza lessicale la nozione doveva, secondo alcuni Colleghi, essere cestinata."
+      },
+      {
+        "articolo": "statoechiese/4800-4869",
+        "frase": "Secondo altri è però improprio ricollegarla a tali leggi, perché essa costituisce un unicum nel panorama dell'epoca."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-tesi-002",
+    "testo": "A giudizio di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la sua tesi"
+      }
+    ],
+    "funzione": [
+      "attribuire-tesi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Attribuzione puntuale e neutra: riferisce senza aderire. La versione riflessiva («a mio avviso») cambia funzione e diventa presa di posizione.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/890-1128",
+        "frase": "Non sarebbe questo, a parere di tanti, oltre e prima che mio, un risultato di cui vantarsi."
+      },
+      {
+        "articolo": "statoechiese/6746-6690",
+        "frase": "A parere di chi scrive, la norma contiene due distinti profili di illegittimità costituzionale."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-tesi-003",
+    "testo": "Come osserva {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'autore"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la sua osservazione"
+      }
+    ],
+    "funzione": [
+      "attribuire-tesi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il verbo sceglie la sfumatura: «osserva» è neutro, «sostiene» segnala tesi controversa, «ricorda» presuppone verità. Sceglierlo è già prendere posizione.",
+    "varianti": [
+      "Come sostiene {X}, {Y}.",
+      "Come ricorda {X}, {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/753-962",
+        "frase": "Un ricordo è invece, come afferma lo psicologo Daniel L."
+      },
+      {
+        "articolo": "statoechiese/891-1129",
+        "frase": "Senza dimenticare che, se è vero che, come osserva l'on."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-tesi-004",
+    "testo": "In questa prospettiva, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che discende dalla prospettiva adottata"
+      }
+    ],
+    "funzione": [
+      "attribuire-tesi",
+      "allinearsi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Colloca l'affermazione dentro un quadro teorico dichiarato: ciò che segue vale in quella cornice, non in assoluto.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6417-6359",
+        "frase": "In questa prospettiva si veda anche A.M."
+      },
+      {
+        "articolo": "rpd/1478-854",
+        "frase": "E questo, oggi, deve avvenire nella prospettiva di un sistema formativo integrato."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-tesi-005",
+    "testo": "È stato osservato che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'osservazione riferita"
+      }
+    ],
+    "funzione": [
+      "attribuire-tesi",
+      "riassumere-stato-arte"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Passivo senza agente: riferisce la letteratura in blocco. Il nome va in nota, o l'attribuzione resta vuota.",
+    "esemplari": [
+      {
+        "articolo": "rpd/6710-6525",
+        "frase": "Del resto, è stato notato che “David è separato sempre da qualcosa o da qualcuno."
+      },
+      {
+        "articolo": "statoechiese/4670-4780",
+        "frase": "È, pertanto, da escludere che l'esercizio di dette attività possa, di per sé, comportare la perdita della qualificazione di ente ecclesiastico61, anche se è stato sostenuto che ciò possa verificarsi allorché l'impresa risulti esercitata in via prevalente od esclusiva62."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "let-tesi-006",
+    "testo": "È stato giustamente osservato che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'osservazione approvata"
+      }
+    ],
+    "funzione": [
+      "attribuire-tesi",
+      "allinearsi"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "L'avverbio fa il doppio lavoro: riferisce e approva insieme. È già una presa di posizione, non solo un'attribuzione.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4927-4985",
+        "frase": "È stato acutamente osservato come la cost. ap."
+      },
+      {
+        "articolo": "statoechiese/4612-4731",
+        "frase": "È semmai essa medesima la bilancia, com'è stato giustamente osservato."
       }
     ],
     "stato": "verificata"

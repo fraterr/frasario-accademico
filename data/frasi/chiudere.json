@@ -1,5 +1,266 @@
 [
   {
+    "id": "chi-futuro-002",
+    "testo": "Ulteriori indagini potranno {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che resta da fare"
+      }
+    ],
+    "funzione": [
+      "indicare-ricerche-future"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Formula di servizio: rischia il vuoto se non nomina una direzione precisa.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1539-912",
+        "frase": "Per ulteriori approfondimenti si veda C."
+      },
+      {
+        "articolo": "statoechiese/892-1130",
+        "frase": "Si citano solo alcune delle opere più recenti, alle quali si rinvia per ulteriori approfondimenti: R."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-futuro-003",
+    "testo": "Resta aperto il problema di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la questione non risolta"
+      }
+    ],
+    "funzione": [
+      "indicare-ricerche-future",
+      "dichiarare-limiti"
+    ],
+    "sezione": [
+      "conclusioni",
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Ammissione e rilancio insieme: il problema è dichiarato irrisolto e consegnato alla comunità.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/577-768",
+        "frase": "Se queste domande siano poste correttamente resta aperto, ed esse saranno tanto più incerte quanto più in là uno si spinga nel loro ambito dato."
+      },
+      {
+        "articolo": "rpd/6445-6238",
+        "frase": "Resta aperto, in ogni caso, il problema del modello di processo decisionale assunto all'interno dei contesti culturali degli USR in cui dovranno essere utilizzati i dati."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-futuro-005",
+    "testo": "Si apre qui lo spazio per {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la pista di ricerca"
+      }
+    ],
+    "funzione": [
+      "indicare-ricerche-future",
+      "trarre-implicazioni"
+    ],
+    "sezione": [
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiusura in apertura: il lavoro finito come inizio di altro. Ottima ultima frase.",
+    "esemplari": [
+      {
+        "articolo": "smp/10462-10459",
+        "frase": "Qui si apre lo spazio per la riconciliazione di meritocrazia e democrazia."
+      },
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "Si apre un nuovo spazio logico, cioè si apre lo spazio del pluralismo logico."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-implicazioni-001",
+    "testo": "Ciò comporta che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'implicazione"
+      }
+    ],
+    "funzione": [
+      "trarre-implicazioni",
+      "dedurre"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Comportare» tira le conseguenze pratiche più che logiche: cosa cambia, se la tesi regge.",
+    "esemplari": [
+      {
+        "articolo": "smp/10240-10237",
+        "frase": "A livello almeno parziale, ciò comporta una dislocazione di tale potestà verso organismi di carattere sovranazionale e subnazionale."
+      },
+      {
+        "articolo": "statoechiese/6729-6683",
+        "frase": "Ciò comporta una certa disaggregazione dell'unità comunitaria e la creazione artificiale di un sentimento di autonomia individuale, tipico della cultura occidentale."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-implicazioni-002",
+    "testo": "Questo implica che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'implicazione"
+      }
+    ],
+    "funzione": [
+      "trarre-implicazioni",
+      "dedurre"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Più logica di «comporta»: l'implicazione come necessità. Nel dubbio tra le due, «comporta» promette meno.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/2212-2439",
+        "frase": "Ciò implica che siamo in ogni determinata circostanza in balia di opposte passioni."
+      },
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "Ma questo implica una riscrittura del Seminario XX, e in particolare delle pagine dedicate ai concetti modali."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-implicazioni-003",
+    "testo": "Sul piano teorico, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'implicazione su quel piano"
+      }
+    ],
+    "funzione": [
+      "trarre-implicazioni"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Smista le implicazioni per piani: teorico, pratico, metodologico. Permette di trarne più d'una senza confonderle.",
+    "varianti": [
+      "Sul piano operativo, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "smp/10268-10265",
+        "frase": "Probabilmente si può, sul piano teorico."
+      },
+      {
+        "articolo": "rpd/1501-877",
+        "frase": "Ovviamente, a questi compiti di pianificazione strategica corrispondono equivalenti compiti sul piano operativo che fanno capo al livello cosiddetto “S5”."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-implicazioni-004",
+    "testo": "Di qui la necessità di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che le conclusioni impongono"
+      }
+    ],
+    "funzione": [
+      "trarre-implicazioni"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Ellittica ed efficace: la necessità sgorga («di qui») dalle premesse appena poste. Chiude bene un paragrafo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/866-1113",
+        "frase": "Di qui la necessità che precisazioni additive al simbolo di Nicea non potessero essere mediate altrimenti che ad Efeso, Calcedonia e così via, per poter aspirare a una ricezione universale."
+      },
+      {
+        "articolo": "rpd/6144-5899",
+        "frase": "Di qui l'importanza dell'approccio narrativo e autonarrativo, anche come antidoto alla mobilità e alla pluralità di ruoli vissuta dall'adulto di oggi, che spesso lo portano a un senso di frammentazione della propria identità."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "chi-limiti-001",
     "testo": "Non è questa la sede per {X}.",
     "variabili": [
@@ -32,6 +293,47 @@
       {
         "articolo": "smp/10269-10266",
         "frase": "Non è questa la sede per ripercorrere un dibattito così complesso, ma appare importante sottolineare che alcuni nodi irrisolti nella storia italiana si ritrovano ancora nel dibattito contemporaneo."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-limiti-004",
+    "testo": "{X} non consente di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il vincolo (i dati, il campione, le fonti)"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che resta precluso"
+      }
+    ],
+    "funzione": [
+      "dichiarare-limiti"
+    ],
+    "sezione": [
+      "discussione",
+      "conclusioni"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Limite operazionale: dice esattamente quale conclusione i materiali non reggono. La più informativa della famiglia.",
+    "esemplari": [
+      {
+        "articolo": "rpd/6445-6238",
+        "frase": "Il software T-LAB non consente di elaborare grafici a rete."
+      },
+      {
+        "articolo": "statoechiese/4760-4849",
+        "frase": "Si tratta però di un'ipotesi circoscritta, che non consente di trarre conclusioni generali."
       }
     ],
     "stato": "verificata"
@@ -221,6 +523,515 @@
       {
         "articolo": "statoechiese/954-1180",
         "frase": "Nei Paesi europei, recettori di flussi migratori, la diversità culturale 'importata' dagli immigrati mette in crisi non solo gli equilibri socioeconomici, ma – come si è cercato di evidenziare nelle pagine precedenti – anche il diritto penale."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-006",
+    "testo": "Come si è visto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto già mostrato che si richiama"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Rinvio all'indietro che ricompatta: presuppone che il punto sia stato visto davvero, non solo nominato.",
+    "esemplari": [
+      {
+        "articolo": "rpd/6708-6523",
+        "frase": "Pur meno numerose dei bambini, come si è visto, anche le bambine sono rappresentate nei Tacuina."
+      },
+      {
+        "articolo": "enthymema/8329-8218",
+        "frase": "Platone propone perciò una nuova norma di discorsi che, come si è visto, costituiranno un «gioco serio»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-007",
+    "testo": "Come si è detto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto richiamato"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Richiamo economico. Se il lettore potrebbe non ricordare, meglio ripetere il punto in breve che rinviare al vuoto.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4956-5032",
+        "frase": "Generalizzare, come si è detto, è rischioso."
+      },
+      {
+        "articolo": "enthymema/7040-7156",
+        "frase": "Come si è detto, dionisiaco è l'irrompere del caos nell'ordine, della dismisura nella misura, ecc."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-008",
+    "testo": "In sintesi, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la sintesi"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncia la compressione: ciò che segue deve essere davvero più breve di ciò che riassume.",
+    "esemplari": [
+      {
+        "articolo": "smp/10280-10277",
+        "frase": "In sintesi è la sua stessa realtà a entrare in crisi."
+      },
+      {
+        "articolo": "smp/10418-10415",
+        "frase": "In sintesi, non è detto che le conseguenze della crisi siano del tutto nefaste."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-009",
+    "testo": "Insomma, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto, senza giri"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "piano",
+    "note": "Colloquiale ma legittima nella saggistica: chiude un giro argomentativo con un gesto di impazienza controllata.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/421-598",
+        "frase": "Insomma, da dove può venire, dalla luna?"
+      },
+      {
+        "articolo": "enthymema/7328-7151",
+        "frase": "Insomma tutte queste cose insospettivano."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-010",
+    "testo": "In ultima analisi, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fondo della questione"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Promette di aver spinto l'analisi fino in fondo: ciò che segue è l'ultimo strato, non un riassunto qualsiasi.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1529-903",
+        "frase": "I suoi scritti sono, in ultima analisi, un invito a coglierne l'essenza."
+      },
+      {
+        "articolo": "enthymema/759-968",
+        "frase": "Eppure, sappiamo che il reale è, in ultima analisi, precluso ai personaggi, che sono non reali."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-011",
+    "testo": "Nel complesso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il bilancio"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Bilancio che ammette eccezioni: «nel complesso» tollera i controesempi già discussi.",
+    "varianti": [
+      "Complessivamente, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "rpd/1506-882",
+        "frase": "Nel complesso l'attività si è mostrata molto statica e variata."
+      },
+      {
+        "articolo": "rpd/9192-9373",
+        "frase": "L'incremento in queste scale indica complessivamente un aumento dell'autostima."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-012",
+    "testo": "Quanto detto fin qui mostra che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la conclusione che il percorso sostiene"
+      }
+    ],
+    "funzione": [
+      "sintetizzare",
+      "dedurre"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Trasforma l'esposizione in argomento: il percorso stesso diventa la prova.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6944-7161",
+        "frase": "L'ideale prosecuzione di Meteo è la successiva (ma, alla luce di quanto detto finora, è ancora possibile affermarlo con certezza?) Sovrimpressioni, come dichiara l'autore nella nota all'opera: Continua, in questa raccolta, la linea avviata con Meteo."
+      },
+      {
+        "articolo": "smp/10242-10239",
+        "frase": "Da quanto detto finora emerge l'estrema complessità delle dinamiche urbane nell'epoca della globalizzazione, le fluttuazioni dell'economia globale si ripercuotono in contesti spaziali caratterizzati da principi di crisi che tuttavia non si esauriscono nella sola crescita della precarietà e delle disuguaglianze."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-013",
+    "testo": "Se ne può concludere che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la conclusione"
+      }
+    ],
+    "funzione": [
+      "sintetizzare",
+      "dedurre"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Conclusione con modale di possibilità: un filo più cauta di «si conclude che».",
+    "esemplari": [
+      {
+        "articolo": "smp/10219-10216",
+        "frase": "Se ne conclude che le nazioni sono il prodotto delle credenze di solidarietà e di lealtà tra la gente."
+      },
+      {
+        "articolo": "enthymema/7702-7647",
+        "frase": "Se ne può concludere che il lavoro di disgregazione non è fine a se stesso, ed è molto più della semplice volontà di comunicare il caos e l'incomunicabilità, per via caotica e incomunicabile (alcuni hanno detto mimetica)."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-014",
+    "testo": "Ciò premesso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che ora si può fare o dire"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Archivia le premesse e volta pagina: tipica cerniera della prosa giuridica tra ricostruzione e valutazione.",
+    "esemplari": [
+      {
+        "articolo": "smp/10426-10423",
+        "frase": "Ciò detto, non si può negare che anche in Spagna il fenomeno del razzismo sostenuto da frange con posizioni estreme sia in aumento."
+      },
+      {
+        "articolo": "statoechiese/4799-4868",
+        "frase": "Quello dunque che Dio ha congiunto, l'uomo non lo separi”. 15 Pur ciò considerato, paiono suggestivi i rilievi critici presentati in M."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-015",
+    "testo": "A questo punto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la mossa che la situazione ormai consente"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Segna un punto di non ritorno argomentativo: quanto costruito permette ora un passo prima impossibile.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4422-5020",
+        "frase": "A questo punto, occorre compiere un nuovo passo avanti."
+      },
+      {
+        "articolo": "enthymema/6944-7161",
+        "frase": "A questo punto, la caccia alla pantera profumata è aperta."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-016",
+    "testo": "Per concludere, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ultimo punto"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncio di atterraggio: dopo, il lettore si aspetta poche righe. Tradire l'attesa con altre tre pagine è un torto.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/778-984",
+        "frase": "A dispetto della brevità del testo impiega quasi un anno per concludere il lavoro."
+      },
+      {
+        "articolo": "smp/10219-10216",
+        "frase": "Per concludere: integrazione o conflitto tra l'identificazione nazionale ed europea?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-018",
+    "testo": "Non resta che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'unica mossa rimasta"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiusura per esaurimento delle alternative: tutte le altre strade sono state percorse o escluse. Se non è così, suona affrettata.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/414-556",
+        "frase": "Non resta che ammettere l'idiosincrasia inevitabile e cercare di compensarla con l'esplicitezza dell'uso. 4."
+      },
+      {
+        "articolo": "enthymema/6692-6638",
+        "frase": "Non resta che indagare su quanto resta di questa tradizione spirituale nel contemporaneo racconto della malattia."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-019",
+    "testo": "In ultima istanza, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fondo della questione"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Gemella giudiziaria di «in ultima analisi»: l'istanza finale oltre la quale non c'è appello.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/1197-1424",
+        "frase": "Slaughter una catena di sostituzioni che in ultima istanza unisce il lettore a Dunant."
+      },
+      {
+        "articolo": "smp/10299-10296",
+        "frase": "In ultima istanza ciò definisce i contorni del rapporto tra i giovani e la democrazia."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "chi-sintesi-020",
+    "testo": "Come accennato, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto già toccato che ora si svolge"
+      }
+    ],
+    "funzione": [
+      "sintetizzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Salda l'annuncio fatto e la trattazione presente: il testo mantiene le sue promesse e lo fa notare.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Ragioni, come anticipato, del tutto comprensibili."
+      },
+      {
+        "articolo": "rpd/7093-6819",
+        "frase": "Essa riveste un ruolo fondamentale, come anticipato, come lo riveste lo sforzo di pedagogizzare le organizzazioni."
       }
     ],
     "stato": "verificata"

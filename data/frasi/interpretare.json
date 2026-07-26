@@ -824,6 +824,873 @@
     "stato": "verificata"
   },
   {
+    "id": "int-attenuare-024",
+    "testo": "In un certo senso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione valida sotto un rispetto"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il «certo senso» andrebbe poi precisato: usata da sola rinvia a un chiarimento che deve arrivare.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4752-5025",
+        "frase": "Il che in un certo senso giustificava tutto."
+      },
+      {
+        "articolo": "statoechiese/6746-6690",
+        "frase": "In un certo senso, la specie è divenuta identificativa del genere."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-025",
+    "testo": "{X}, per così dire, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "inizio dell'affermazione"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il seguito con il termine improprio"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiede scusa per una parola usata fuori registro o fuori campo: attenua il termine, non la tesi.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Alla sua vita viene, per così dire, totalmente tolta la dimensione privata."
+      },
+      {
+        "articolo": "smp/10239-10236",
+        "frase": "Nell'assetto moderno ogni «spazio pubblico» veniva per così dire ricompreso nello Stato."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-026",
+    "testo": "A mio avviso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la valutazione dichiarata come propria"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Soggettivizza apertamente: più onesta di un impersonale finto-neutro quando si tratta di una valutazione. «A nostro avviso» nei lavori a più mani.",
+    "varianti": [
+      "A nostro avviso, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "A mio avviso, soltanto qualche suggestione."
+      },
+      {
+        "articolo": "enthymema/6867-7157",
+        "frase": "A mio avviso, non si tratta però solo di questo."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-027",
+    "testo": "A rigore, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la formulazione tecnicamente esatta"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Segnala lo scarto tra l'uso corrente e la precisione tecnica: ciò che segue è la versione esigente.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/754-963",
+        "frase": "Non c'è più, a rigore, un mondo interno poiché i confini tra interno ed esterno passano sempre 'dentro'."
+      },
+      {
+        "articolo": "enthymema/414-556",
+        "frase": "La presenza del pubblico per un gioco è a rigore accessoria; la letteratura invece non può farne a meno. 55."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-028",
+    "testo": "In qualche modo, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione dai contorni sfumati"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il più vago degli attenuatori: confessa che il come resta impreciso. In un passaggio analitico è una resa; in uno intuitivo, onestà.",
+    "esemplari": [
+      {
+        "articolo": "smp/10449-10446",
+        "frase": "Spazi che in qualche modo dovevano essere riempiti."
+      },
+      {
+        "articolo": "rpd/1493-869",
+        "frase": "Attualmente continua in qualche modo a mantenere contatti con l'Università?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-029",
+    "testo": "In linea di principio, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che vale in astratto"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "porre-condizione"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Separa il piano dei principi da quello dei fatti: prepara quasi sempre un «ma in pratica».",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/933-1159",
+        "frase": "In linea di principio, nessuna religione ammette al suo interno l'espressione di vere e proprie forme di dissenso."
+      },
+      {
+        "articolo": "smp/10210-10207",
+        "frase": "Anche se le anime perse sarebbero andate all'inferno, in linea di principio, ognuna poteva ottenere la salvazione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-030",
+    "testo": "Per certi versi, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione valida sotto alcuni rispetti"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Ammette la parzialità della prospettiva: vero da alcune angolature, non da tutte. I «versi» andrebbero poi indicati.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/775-982",
+        "frase": "Ivanov-Razumnik e, per certi versi, anche A."
+      },
+      {
+        "articolo": "enthymema/4878-5031",
+        "frase": "Il lavoro è redatto in una lingua fluida e, per certi versi, affettiva."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-031",
+    "testo": "Nulla vieta di {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ipotesi lasciata aperta"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Apre la possibilità per assenza di ostacoli, non per presenza di prove: il grado zero dell'impegno assertivo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6422-6363",
+        "frase": "Questi, infatti, “ponderata ogni cosa, deciderà”21, e nulla vieta che tale decisione finale consista in un rigetto delle dimissioni medesime."
+      },
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "In prima istanza sì; però nulla impedisce di trasformare i contrari in correlativi, come avviene, in maniera estremamente suggestiva, in alcuni film, ad esempio in Persona di Bergman."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-032",
+    "testo": "Beninteso: {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la precisazione che previene il fraintendimento"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Precisazione preventiva con tono di patto: «che sia chiaro». Da piazzare prima che il fraintendimento si formi.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7213-7154",
+        "frase": "E vedere tutto, beninteso, significa dominare tutto."
+      },
+      {
+        "articolo": "smp/10246-10243",
+        "frase": "Beninteso: laddove questi ultimi vengono realizzati."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attenuare-033",
+    "testo": "In prima battuta, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la risposta provvisoria"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Promette un affinamento successivo: la prima risposta è dichiaratamente approssimativa. La seconda battuta deve arrivare.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/898-1135",
+        "frase": "Costoro chiedono in prima battuta un allargamento delle politiche sociali di inclusione e di riconoscimento del paese ospitante."
+      },
+      {
+        "articolo": "statoechiese/4669-4779",
+        "frase": "La fattispecie concerne, in prima battuta, l'uso del velo nelle competizioni da parte di singole giocatrici di fede musulmana o di intere squadre."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attese-001",
+    "testo": "Paradossalmente, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'esito che rovescia le attese"
+      }
+    ],
+    "funzione": [
+      "contrastare-con-attese"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Da riservare ai paradossi veri: l'uso inflattivo per semplici stranezze consuma la parola.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/963-1187",
+        "frase": "Del che – paradossalmente – a risentirsi per la prima doveva essere proprio la Corona asburgica."
+      },
+      {
+        "articolo": "statoechiese/4615-4734",
+        "frase": "Paradossalmente ad evitare il collasso totale della Chiesa è intervenuto il secondo conflitto mondiale e l'avanzata tedesca."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attese-002",
+    "testo": "A dispetto di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che avrebbe fatto prevedere altro"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'esito effettivo"
+      }
+    ],
+    "funzione": [
+      "contrastare-con-attese"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Concessiva forte: l'ostacolo non ha impedito l'esito. Più drammatica di «nonostante».",
+    "esemplari": [
+      {
+        "articolo": "enthymema/778-984",
+        "frase": "A dispetto della brevità del testo impiega quasi un anno per concludere il lavoro."
+      },
+      {
+        "articolo": "enthymema/416-568",
+        "frase": "Cioè che il tiranno stesso è incatenato ai suoi desideri e che, a dispetto del suo lutto, Giunia è più sicura di sé e, a conti fatti, più libera di Nerone."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attese-003",
+    "testo": "Ci si aspetterebbe che {X}; e invece {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'attesa"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il dato che la smentisce"
+      }
+    ],
+    "funzione": [
+      "contrastare-con-attese"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Esplicita l'attesa prima di violarla: la sorpresa diventa argomento, non effetto retorico.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/1745-1995",
+        "frase": "L'eufuismo, ovviamente, non è che una forma di prosa altamente retorica: ci si aspetterebbe di trovarla nei sermoni, nei quali è registrata sin dal periodo anglosassone."
+      },
+      {
+        "articolo": "enthymema/421-598",
+        "frase": "Non c'è il minimo dubbio, perché è l'alterazione di un ordine presunto, l'ordine che uno si aspetterebbe: la figura per me è qualcosa di diverso da ciò che ci si aspetterebbe."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-attese-004",
+    "testo": "Sorprende che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dato inatteso"
+      }
+    ],
+    "funzione": [
+      "contrastare-con-attese",
+      "segnalare-anomalia"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Registra la sorpresa come dato: legittima solo se le attese violate sono dichiarate o ovvie.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4880-4945",
+        "frase": "Non sorprende che esso abbia successo soprattutto presso giovani individui privati della tradizionale rete di sicurezza famigliare."
+      },
+      {
+        "articolo": "smp/10297-10294",
+        "frase": "E così non ci sorprende che i temi – come l'importanza dell'individuo e la libertà dalle strutture attuali – suonino simili nel mondo arabo come nelle proteste dell'occidente."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-causa-003",
+    "testo": "Alla base di {X} vi è {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il suo fondamento"
+      }
+    ],
+    "funzione": [
+      "ipotizzare-causa"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Metafora architettonica della causa: presenta il fondamento come struttura, non come evento.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/417-573",
+        "frase": "L'idea alla base della configurazione narrativa è che le storie at- 4."
+      },
+      {
+        "articolo": "enthymema/415-564",
+        "frase": "La domanda sorta indica numerose implicazioni alla base di questa attività."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-causa-004",
+    "testo": "Ciò si spiega con {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fattore esplicativo"
+      }
+    ],
+    "funzione": [
+      "ipotizzare-causa"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Aggancia la spiegazione al dato appena esposto. «Si spiega con» è più cauto di «è causato da».",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4752-5025",
+        "frase": "Ancora una volta, in parte ciò dipende dalla trasposizione narrativa che Bolaño opera della propria biografia."
+      },
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "Ciò dipende dall'elaborazione a cui vengono sottoposti, nella vita 'reale' così come negli universi di finzione. 4."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-causa-005",
+    "testo": "{X} trova la sua origine in {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'origine proposta"
+      }
+    ],
+    "funzione": [
+      "ipotizzare-causa"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Variante nominale e piana della spiegazione causale; regge bene le ricostruzioni storiche.",
+    "esemplari": [
+      {
+        "articolo": "smp/10300-10297",
+        "frase": "Questo apparente paradosso trova una spiegazione se si considera che la disaffezione alla politica in Marocco scaturisce dall'inconsistenza e depoliticizzazione dei 33 Ibidem."
+      },
+      {
+        "articolo": "enthymema/4854-5017",
+        "frase": "Il criterio, l'abbiamo visto, è quello della Peithó/Persuasione, che trova la sua origine nella riflessione dei cosiddetti presocratici e la sua espressione moderna nella teoresi michelstaedteriana."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-causa-006",
+    "testo": "A monte di {X} vi è {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno osservato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che lo precede e lo spiega"
+      }
+    ],
+    "funzione": [
+      "ipotizzare-causa"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Metafora idraulica della causa: risale la corrente. «A valle» fa il percorso opposto, verso gli effetti.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6959-7164",
+        "frase": "È l'aver visto Lucia a determinare la conversione, a monte di qualsiasi parola o pensiero."
+      },
+      {
+        "articolo": "statoechiese/6746-6690",
+        "frase": "L'individuazione degli scopi che di volta in volta orientano le comunità islamiche permette a monte di rilevare la ratio dell'assunzione di determinate forme giuridiche."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-generalizzare-001",
+    "testo": "Più in generale, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'estensione del punto appena fatto"
+      }
+    ],
+    "funzione": [
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Allarga il campo con una mossa dichiarata: il lettore sa che si sta cambiando scala.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/890-1128",
+        "frase": "Allo stesso riguardo, più in generale, L."
+      },
+      {
+        "articolo": "statoechiese/4817-4887",
+        "frase": "Più in generale si rinvia al volume di AA."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-generalizzare-002",
+    "testo": "{X} vale, mutatis mutandis, anche per {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la conclusione"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il caso a cui la si estende"
+      }
+    ],
+    "funzione": [
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Il latinismo dichiara che l'estensione richiede aggiustamenti, senza elencarli. Nella prosa piana: «con i dovuti adattamenti».",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4939-4988",
+        "frase": "As the Court has frequently said, due regard must be had to the difficulties in policing modern societies (see, mutatis mutandis, K.U. v."
+      },
+      {
+        "articolo": "statoechiese/6435-6371",
+        "frase": "Sarebbe, infatti, “del tutto evidente, naturalmente mutatis mutandis” che essa possa essere riferita anche all'ipotesi di delibabilità delle sentenze ecclesiastiche di nullità matrimoniale."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-generalizzare-004",
+    "testo": "Con le dovute distinzioni, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la generalizzazione"
+      }
+    ],
+    "funzione": [
+      "generalizzare-con-riserva",
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Le distinzioni «dovute» andrebbero poi fatte, almeno in nota: altrimenti la formula è un lasciapassare vuoto.",
+    "esemplari": [
+      {
+        "articolo": "smp/10296-10293",
+        "frase": "Gli indignados, il Piratenpartei, il Movimento Cinque Stelle sono esempi evidenti di “partiti-issue” che, con le dovute differenze, convergono nell'alveo della “politica liquida” dove destra e sinistra si intrecciano in maniera sinergica e si dissolvono."
+      },
+      {
+        "articolo": "rpd/6453-6240",
+        "frase": "Sebbene con le dovute differenze, Scuola Italiana Moderna e I Diritti della Scuola continuano a promuovere nelle loro rubriche di necrologi un ideale di maestro e maestra in larga misura distinto ed autonomo rispetto a quello celebrato dalla propaganda fascista."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-generalizzare-005",
+    "testo": "In termini generali, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la formulazione generale"
+      }
+    ],
+    "funzione": [
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncia il passaggio dal caso alla regola. Va bilanciata dal ritorno al caso, o il testo resta sospeso.",
+    "esemplari": [
+      {
+        "articolo": "rpd/7322-8006",
+        "frase": "Il che, in termini generali è irrefutabile."
+      },
+      {
+        "articolo": "statoechiese/873-1119",
+        "frase": "Non sembra necessario adesso allungare il ragionamento in termini generali."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-generalizzare-006",
+    "testo": "In via generale, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la regola generale"
+      }
+    ],
+    "funzione": [
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Formula giuridica per la regola che ammette deroghe: le eccezioni sono attese e spesso elencate subito dopo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Correntemente, anzi, si converge che il ministerium non possa assumersi, almeno in via generale, quale \"porzione\" del munus."
+      },
+      {
+        "articolo": "smp/10210-10207",
+        "frase": "In via di principio, nessuno è escluso dal prendere parte a questo processo, in quanto nessuno è escluso dall'usare il 'proprio' spirito."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
     "id": "int-interpretare-001",
     "testo": "Il che sta a significare che {X}.",
     "variabili": [
@@ -938,6 +1805,524 @@
       {
         "articolo": "statoechiese/6427-6368",
         "frase": "I continui cambiamenti della realtà sociale, inducono a ritenere che l'arcipelago d'isole sia ormai prossimo al ricongiungersi alla terra ferma, con conseguente giuridicizzazione dei nuovi rapporti familiari14."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-005",
+    "testo": "Ciò significa che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'interpretazione"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il passaggio interpretativo più diretto. La versione negata («ciò non significa che») fa il mestiere opposto: blocca l'inferenza.",
+    "esemplari": [
+      {
+        "articolo": "smp/10268-10265",
+        "frase": "Ciò significa che il 75% dei comitati non aveva questa caratterizzazione."
+      },
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Ciò significa che il vissuto estetico è un processo, che ha un inizio e una fine»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-006",
+    "testo": "{X} è segno di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dato letto come indizio"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che rivela"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Famiglia semiotica: «segno» è neutro, «spia» suggerisce qualcosa di nascosto, «sintomo» qualcosa di patologico. La scelta orienta la lettura.",
+    "varianti": [
+      "{X} è spia di {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4637-4750",
+        "frase": "Certo è che il fenomeno testé richiamato è sintomo di un'inquietudine che riaffiora spesso."
+      },
+      {
+        "articolo": "rpd/1531-904",
+        "frase": "Il diritto alla sicurezza è sacrosanto, ma “quando la politica è lontana dagli ultimi è segno che la politica è lontana dalla politica”, ha detto don Ciotti, citando non ricordo più chi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-007",
+    "testo": "{X} testimonia {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la fonte o il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò di cui fa fede"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Metafora giudiziaria: il dato depone. Adatta a fonti e documenti più che a numeri.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6442-6377",
+        "frase": "In quest'ultimo caso, la riparazione del “danno mediato” dello scandalo testimonia la rinnovata adesione del reo-peccatore ai valori 21 Cfr."
+      },
+      {
+        "articolo": "enthymema/4943-4992",
+        "frase": "I poeti non ufficiali improvvisano case editrici in proprio, come testimoniano il chelenukt Vladimir Ėrl' con Palata mer i vesov e Boris Tajgin con Bė-Ta."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-008",
+    "testo": "{X} conferma che {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'ipotesi corroborata"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato",
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Presuppone un'ipotesi già formulata: senza, la conferma è orfana. Il dato conferma; l'autore registra.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/585-775",
+        "frase": "Anche il caso presente, d'altra parte, conferma l'insufficienza dell'introspezione."
+      },
+      {
+        "articolo": "smp/10288-10285",
+        "frase": "Lui sa che se sarà lei a chiamare per prima avrà la conferma che lei lo pensa e che lo desidera ancora."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-009",
+    "testo": "In tal senso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si muove nella direzione indicata"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Àncora l'elemento nuovo alla direzione interpretativa appena stabilita. Se il «senso» non è stato stabilito, il rinvio è vuoto.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4614-4733",
+        "frase": "In tal senso, per il diritto canonico si veda S."
+      },
+      {
+        "articolo": "statoechiese/6746-6690",
+        "frase": "In particolare si segnala Si veda in tal senso N."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-010",
+    "testo": "Il che conferma che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il fatto appena detto conferma"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato",
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Il che» riprende l'intera frase precedente e la mette al lavoro come prova.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "Il che significa: non dovranno essere fondate sulla conciliazione tra i contrari, bensì sulla non-conciliabilità dei correlativi."
+      },
+      {
+        "articolo": "enthymema/754-963",
+        "frase": "L'oggetto della pulsione, diceva Freud, è estremamente variabile, il che significa che per scatenare la pulsione non occorre un oggetto individualizzato. 7."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-011",
+    "testo": "{X} mette in luce {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'analisi o il dato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che rende visibile"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Metafora ottica neutra: il dato illumina, l'autore registra. Fra le più versatili del repertorio interpretativo.",
+    "varianti": [
+      "{X} mette in evidenza {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "smp/10475-10472",
+        "frase": "Ancorché sintetica, questa rassegna pone in evidenza come la cittadinanza assolva ad un amplissimo fascio di funzioni."
+      },
+      {
+        "articolo": "rpd/6210-5977",
+        "frase": "Fra gli interventi educativi più significativi, il testo mette in risalto l'impegno nei confronti della delinquenza minorile."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-013",
+    "testo": "{X} va letto alla luce di {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il testo o il dato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la chiave di lettura"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Prescrive la chiave di lettura: deontico interpretativo. La chiave proposta va poi difesa, non solo imposta.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/880-1123",
+        "frase": "Invece l'articolo va letto nel senso perfettamente opposto."
+      },
+      {
+        "articolo": "smp/10232-10229",
+        "frase": "La crisi va letta come un processo che comporta la 14 società mutamentopolitica ri-definizione dei compiti dello Stato."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-014",
+    "testo": "{X} va inteso come {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine o il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'interpretazione prescritta"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato",
+      "definire"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "A metà tra definizione e interpretazione: fissa il senso con cui il termine lavorerà nel testo.",
+    "esemplari": [
+      {
+        "articolo": "smp/10280-10277",
+        "frase": "Weber aggiunge un diverso significato al termine irrazionale: irrazionale va inteso come “non interpretabile”."
+      },
+      {
+        "articolo": "enthymema/1756-2006",
+        "frase": "Questa duplice consapevolezza non va intesa nella forma dell'alternanza (ora finzione, ora realtà), ma della simultaneità, specificamente nella forma di una simultaneità asimmetrica."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-015",
+    "testo": "{X} può essere letto come {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'oggetto"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la lettura proposta"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato",
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La versione possibilista di «va letto»: propone la chiave senza prescriverla. Lascia spazio ad altre letture.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1467-845",
+        "frase": "Può essere inteso come laboratorio di lettura, cioè come spazio per attività di animazione, gioco, lettura ad alta voce, teatro, produzione di materiali."
+      },
+      {
+        "articolo": "smp/10258-10255",
+        "frase": "Il fermento partecipativo che sta avvenendo, sotto questo aspetto – ed è questo il massimo elemento di novità – non può essere letto come sintomo di antipolitica."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-016",
+    "testo": "{X} si configura come {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la figura che assume"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Tecnicismo giuridico di qualificazione: il fatto integra la figura. Fuori dal diritto, un semplice «si presenta come».",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6977-7163",
+        "frase": "L'episodio si configura come una parentesi nell'itinerario narrativo, proprio nella sua diversità, nel suo silenzio."
+      },
+      {
+        "articolo": "enthymema/6702-6647",
+        "frase": "In altri casi l'altrove di Makine si configura come un luogo, alternativo a quello della storia narrata, ma esistente."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-017",
+    "testo": "{X} si presenta come {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "l'aspetto che mostra"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Descrive l'apparenza senza garantirla: come si presenta, non necessariamente com'è. Utile margine di cautela implicita.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/929-1156",
+        "frase": "Il pluralismo religioso e culturale non si presenta come una novità assoluta."
+      },
+      {
+        "articolo": "rpd/6229-6001",
+        "frase": "Il volume si presenta come un interessante contributo di conoscenza e di studio per i giovani educatori di oggi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-interpretare-019",
+    "testo": "{X} chiama in causa {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il problema o il dato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che viene coinvolto"
+      }
+    ],
+    "funzione": [
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Allarga il quadro: il dato costringe a coinvolgere un fattore ulteriore. Metafora processuale ormai neutra.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1455-837",
+        "frase": "L'uomo è un essere per-lamorte: la morte è per lui la possibilità che chiama in causa la sua intera esistenza."
+      },
+      {
+        "articolo": "rpd/1543-916",
+        "frase": "E' qui che si richiama in causa un altro elemento categoriale della didattica: il sapere, ossia gli oggetti di apprendimento."
       }
     ],
     "stato": "verificata"
@@ -1197,6 +2582,856 @@
       {
         "articolo": "enthymema/4948-4997",
         "frase": "Non si può non accennare almeno ad un'altra opera: Tam, za stenoj (Là, oltre la parete), ciclo distopico «in quattro ottave»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-008",
+    "testo": "È evidente che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione data per evidente"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiarare l'evidenza dispensa dall'argomentare: per questo va usata solo quando l'evidenza c'è davvero.",
+    "esemplari": [
+      {
+        "articolo": "smp/10235-10232",
+        "frase": "È evidente che il ruolo condiziona le performances."
+      },
+      {
+        "articolo": "smp/10292-10289",
+        "frase": "È evidente come l'intensità dell'evento sia correlata alla forza o debolezza dei legami instaurati22."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-009",
+    "testo": "È chiaro che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Sorella piana di «è evidente». In apertura di paragrafo fa da perno: ciò che è chiaro non si discute più.",
+    "esemplari": [
+      {
+        "articolo": "smp/10280-10277",
+        "frase": "È chiaro che le credenze entrano a questo punto costitutivamente nel rituale."
+      },
+      {
+        "articolo": "smp/10297-10294",
+        "frase": "È chiaro che questi effetti del mondo web 2.0 si fanno notare soprattutto tra i giovani."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-010",
+    "testo": "È indubbio che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione sottratta al dubbio"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Grado massimo della famiglia assertiva. Un testo che dichiara indubbie troppe cose insospettisce il lettore esperto.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/948-1174",
+        "frase": "Indubbiamente esistono minoranze linguistiche."
+      },
+      {
+        "articolo": "enthymema/4634-5026",
+        "frase": "Indubbiamente, questa cornice semantica non è esclusiva del bestseller."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-011",
+    "testo": "A maggior ragione, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso che eredita l'argomento con più forza"
+      }
+    ],
+    "funzione": [
+      "rafforzare",
+      "dedurre"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Argomento a fortiori in forma piana: se vale là, qui vale di più. Richiede che il primo caso sia stato stabilito.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/952-1178",
+        "frase": "Ciò vale a maggior ragione quando fedeli e guide religiose smettono – sia pur temporaneamente – i panni pastorali per gettarsi nell'agone politico."
+      },
+      {
+        "articolo": "enthymema/6867-7157",
+        "frase": "Non c'è qualcosa di miope in questa classificazione, a maggior ragione se si tiene conto del proposito che guida l'autrice in questo percorso di scrittura?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-012",
+    "testo": "Tanto più che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la circostanza che rincara"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Aggiunge peso a un argomento già dato: non regge da sola, vive dell'affermazione precedente.",
+    "esemplari": [
+      {
+        "articolo": "smp/10244-10241",
+        "frase": "Tanto più che in Italia non esiste un'ENA (École Nationale d'Administration, n.d.r.)."
+      },
+      {
+        "articolo": "rpd/1496-872",
+        "frase": "È inutile raccontare perché mi avessero chiuso in quella stanza, tanto più che non lo ricordo."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-013",
+    "testo": "Del resto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la considerazione che conferma da un altro lato"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Porta un rinforzo laterale, quasi ovvio: il tono è «e non potrebbe essere altrimenti».",
+    "esemplari": [
+      {
+        "articolo": "smp/10246-10243",
+        "frase": "Del resto, siamo tutti un po' spaesati e intimoriti."
+      },
+      {
+        "articolo": "statoechiese/933-1159",
+        "frase": "Del resto non è detto che uno Stato separatista sia anche laico."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-014",
+    "testo": "D'altronde, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la considerazione di rincalzo"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Gemella di «del resto», appena più colloquiale. Una delle due basta, nello stesso testo meglio non alternarle a caso.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6699-6644",
+        "frase": "D'altronde, non è così che va inteso il Grande Stile?"
+      },
+      {
+        "articolo": "statoechiese/892-1130",
+        "frase": "D'altronde, se aderiamo alla lucida e convincente analisi di F."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-015",
+    "testo": "D'altra parte, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la considerazione dall'altro lato"
+      }
+    ],
+    "funzione": [
+      "rafforzare",
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Ambivalente: rincalza come «del resto» o apre il secondo corno come «dall'altro lato». Il contesto deve disambiguare.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/918-1147",
+        "frase": "Sul versante francese, d'altra parte, R."
+      },
+      {
+        "articolo": "enthymema/587-777",
+        "frase": "D'altra parte, lei prima ha nominato Derrida."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-016",
+    "testo": "Non a caso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fatto letto come significativo"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Compressa di «non è un caso che»: stessa promessa (il legame c'è) e stesso debito (poi va mostrato).",
+    "esemplari": [
+      {
+        "articolo": "smp/10428-10425",
+        "frase": "Non a caso lei ha riflettuto e scritto sulla sociologia spagnola."
+      },
+      {
+        "articolo": "enthymema/6977-7163",
+        "frase": "Non a caso, l'altro forte episodio di contrasto è il primo, girato ad Auschwitz."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-017",
+    "testo": "Tanto è vero che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la prova a sostegno"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Introduce la prova dopo l'affermazione: struttura affermazione → riscontro, efficace e verificabile.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/418-577",
+        "frase": "Tanto è vero che non si argomenta mai così bene come quando non si argomenta, in apparenza perlomeno, cioè... quando si racconta."
+      },
+      {
+        "articolo": "statoechiese/4613-4732",
+        "frase": "Non va però ignorato che [se è vero che «vita etica» e «vita giuridica» rispondono a logiche diverse, e esprimono diverse economie] altrettanto è vero che esse son «vite tuttavia vissute dalle medesime persone»."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-018",
+    "testo": "Prova ne è {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fatto probante"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Inversione di registro alto con enclitica: la prova in posizione di soggetto. «Prova ne sia» è la variante al congiuntivo.",
+    "varianti": [
+      "Prova ne sia {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "rpd/1522-897",
+        "frase": "Anche il lato estetico non è trascurabile: il bisogno estetico è presente nell'individuo e riprova ne è la sua esistenza in ogni cultura."
+      },
+      {
+        "articolo": "statoechiese/6729-6683",
+        "frase": "Nell'islam, benché questo passaggio non sia di poco conto, si procede con cautela, prova ne sia che il cambio del nome, prevede anche la sua integrazione con uno arabo, nell'intento di non tagliare le radici del soggetto dalla storia della sua discendenza e dagli affetti della sua famiglia."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-019",
+    "testo": "A riprova di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione da provare"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il riscontro"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Riprova» promette una conferma ulteriore: presuppone che una prima prova ci sia già stata.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/8104-8248",
+        "frase": "A riprova del fatto che il poeta ha qui certamente considerato e scartato la rima Inf."
+      },
+      {
+        "articolo": "enthymema/7228-7167",
+        "frase": "A riprova di ciò, Ungaretti si autocensurerà severamente in occasione dei suoi rari cedimenti a tentazioni patriottarde."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-020",
+    "testo": "A ciò si aggiunga che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'argomento ulteriore"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Accumulazione dichiarata: il congiuntivo esortativo invita il lettore a sommare. Chiude bene una catena di argomenti convergenti.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/952-1178",
+        "frase": "A ciò si aggiunga la destinazione, anche non esclusiva, dell'opera ai circuiti scientifici."
+      },
+      {
+        "articolo": "statoechiese/903-1137",
+        "frase": "A ciò si aggiunga che la libertà della scuola privata non può essere garantita più di quanto già sia in Costituzione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-021",
+    "testo": "Ed è proprio {X} a {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'elemento messo a fuoco"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che fa"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Frase scissa con «proprio»: isola l'elemento decisivo e gli attribuisce l'azione. Enfasi sintattica, non lessicale.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6707-6652",
+        "frase": "Ed è proprio questo il percorso intrapreso da Ornella Discacciati."
+      },
+      {
+        "articolo": "statoechiese/4883-4948",
+        "frase": "Ed è proprio questa l'insidia su cui rovinerebbe il modello della convergenza81."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-022",
+    "testo": "Come è ovvio, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'ovvietà da mettere agli atti"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiarare ovvio ciò che non lo è irrita il lettore; dichiararlo su ciò che lo è davvero lo rassicura. Distinguere i casi.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6097-6674",
+        "frase": "Ovviamente dipende dalle scelte autoriali."
+      },
+      {
+        "articolo": "rpd/6708-6523",
+        "frase": "Ovviamente, i criteri non sono quelli di oggi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-023",
+    "testo": "Non è certo {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che si esclude con understatement"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Certo» ironizza sull'esclusione: la nega come impensabile. Litote di tono, da usare con parsimonia nei testi sorvegliati.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/580-770",
+        "frase": "Non è certo il loro essere «letterari», dal momento che discorso non lo è."
+      },
+      {
+        "articolo": "statoechiese/953-1179",
+        "frase": "Non è certo il caso di dilungarmi troppo sull'uso di questo linguaggio nella Chiesa11."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-024",
+    "testo": "Non va dimenticato che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'elemento da tenere nel quadro"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Richiama nel quadro un elemento che il ragionamento stava perdendo: correttivo di completezza.",
+    "esemplari": [
+      {
+        "articolo": "smp/10232-10229",
+        "frase": "Naturalmente non va trascurato il dato secondo cui la crisi economica incide sulle radici del capitalismo in quanto formazione sociale."
+      },
+      {
+        "articolo": "smp/10406-10403",
+        "frase": "Naturalmente non va dimenticato che ogni periodizzazione ha una sua validità relativa in quanto dipende dai criteri adottati per disegnarla."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-025",
+    "testo": "{X} costituisce una vera e propria {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la categoria piena che gli si riconosce"
+      }
+    ],
+    "funzione": [
+      "rafforzare",
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Promuove il fenomeno a categoria piena: non quasi-X, ma X a pieno titolo. L'iperuso l'ha logorata: usarla quando la promozione è argomentata.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/8287-8259",
+        "frase": "Vera e propria devota dell'harmonia mundi è Karen Blixen."
+      },
+      {
+        "articolo": "enthymema/6097-6674",
+        "frase": "Anche in questo caso, l'omicidio vero e proprio avviene nel margine."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-026",
+    "testo": "Di fatto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "come stanno effettivamente le cose"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Oppone il piano fattuale a quello formale o dichiarato: ciò che avviene, contro ciò che dovrebbe avvenire.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/753-962",
+        "frase": "Di fatto, la rappresentazione corticale diventa autosufficiente."
+      },
+      {
+        "articolo": "enthymema/1760-2010",
+        "frase": "Di fatto in una situazione simile si trova anche la scuola filosofica di Nevel'."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-027",
+    "testo": "In effetti, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la conferma"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Conferma ciò che si era annunciato o sospettato: chiude il cerchio tra attesa e riscontro.",
+    "esemplari": [
+      {
+        "articolo": "smp/10222-10219",
+        "frase": "In effetti, il gioco è sempre al ribasso."
+      },
+      {
+        "articolo": "statoechiese/937-1163",
+        "frase": "In effetti, la critica ai «diritti sbagliati» di Elizabeth H."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-028",
+    "testo": "D'altro canto, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la considerazione di rincalzo"
+      }
+    ],
+    "funzione": [
+      "rafforzare",
+      "concedere"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Terza della famiglia «del resto»/«d'altronde»: stessa ambivalenza tra rincalzo e secondo corno.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/756-965",
+        "frase": "D'altro canto risulta interessante per una certa forma di autoreferenzialità."
+      },
+      {
+        "articolo": "enthymema/416-568",
+        "frase": "Come ha d'altro canto mostrato l'esempio delle due libertà nel Britannico, la cono- 9."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-029",
+    "testo": "Invero, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione corroborata"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Latinismo giuridico per «in verità»: conferma con solennità. Nella prosa comune suona d'altri tempi.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Invero Violi pare riprendere (senza però citarlo sul punto specifico) V."
+      },
+      {
+        "articolo": "statoechiese/6585-6524",
+        "frase": "Invero, non sembra corretto lasciare un'assoluta discrezionalità al legislatore."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "int-rafforzare-030",
+    "testo": "Quel che è certo è che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il punto fermo tra le incertezze"
+      }
+    ],
+    "funzione": [
+      "rafforzare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Isola il certo dentro l'incerto: dopo una rassegna di dubbi, pianta la bandiera sull'unico punto saldo.",
+    "varianti": [
+      "Certo è che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4637-4750",
+        "frase": "Certo è che il fenomeno testé richiamato è sintomo di un'inquietudine che riaffiora spesso."
+      },
+      {
+        "articolo": "enthymema/2212-2439",
+        "frase": "Quale che fosse la personalità dell'autore, dell'uomo Montaigne, certo è che il suo libro disorienta, volutamente."
       }
     ],
     "stato": "verificata"

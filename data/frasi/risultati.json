@@ -1,1 +1,1103 @@
-[]
+[
+  {
+    "id": "ris-andamento-001",
+    "testo": "A partire dagli anni {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il decennio di svolta"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il mutamento"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Data la svolta e apre la traiettoria. La precisione della data misura la credibilità dell'andamento.",
+    "esemplari": [
+      {
+        "articolo": "rpd/8577-11229",
+        "frase": "Una proposta formativa a partire dalle esperienze trentine di WordGames e WortBewerb."
+      },
+      {
+        "articolo": "statoechiese/922-1150",
+        "frase": "L'Egitto fu evangelizzato a partire dal primo secolo, quando era parte dell'impero romano."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-002",
+    "testo": "{X} si è progressivamente {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la direzione del mutamento (affermato, ridotto, trasformato...)"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "«Progressivamente» dichiara gradualità senza quantificarla: onesto nei corpus dove i numeri non ci sono.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4724-4829",
+        "frase": "In tale prospettiva, come abbiamo visto, si è progressivamente sviluppata la necessità di tutelare i diritti collettivi delle minoranze."
+      },
+      {
+        "articolo": "enthymema/7040-7156",
+        "frase": "Oppure la dicotomia tra separato e ibrido, e in termini filosofici tra disgiuntivo e congiuntivo è semplicemente un'ideologia, che negli ultimi decenni si è progressivamente diffusa, anche per ragioni di carattere sociale?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-003",
+    "testo": "In misura crescente, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno in espansione"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Andamento qualitativo: utile quando la direzione è certa e la quantità no.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4829-4901",
+        "frase": "\"Che avete?\" domandò Sònja, sempre più impaurita."
+      },
+      {
+        "articolo": "enthymema/778-984",
+        "frase": "Lavorando di notte il ciabattino si irrita sempre più."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-004",
+    "testo": "{X} tende a {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la direzione"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La tendenza ammette eccezioni per definizione: più onesta di un presente assoluto quando i controesempi esistono.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7702-7647",
+        "frase": "Dall'altro lato lo stesso soggetto tende a farsi imprendibile."
+      },
+      {
+        "articolo": "rpd/5915-5636",
+        "frase": "Ogni episodio tende a confermare i ruoli dei personaggi reificandoli e fossilizzandoli."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-005",
+    "testo": "Si assiste a {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il processo in corso"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Mette l'osservatore in platea: il processo avviene davanti a tutti. Leggero effetto drammatizzante: dosare.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6097-6674",
+        "frase": "In questo caso, in entrambi i medium, si assiste a una mescolanza mediale."
+      },
+      {
+        "articolo": "smp/10426-10423",
+        "frase": "Dai grafici a barra inclusi nelle figure 1 e 2, è ben visibile che si assiste ad una forte presenza di “estremisti”."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-006",
+    "testo": "È in atto {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il processo in corso"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara il processo nel suo svolgersi, senza pronosticarne l'esito.",
+    "esemplari": [
+      {
+        "articolo": "smp/10462-10459",
+        "frase": "Alcuni paesi, infatti, passano dalla condizione di 'solo in parte liberi' a quella di 'non liberi' perché sono in atto guerre civili o sono stati messi in atto colpi di stato."
+      },
+      {
+        "articolo": "statoechiese/907-1143",
+        "frase": "In Olanda sono in atto politiche di integrazione attraverso il riconoscimento al culto islamico delle stesse prerogative accordate alle altre confessioni, soprattutto in campo scolastico."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-andamento-007",
+    "testo": "{X} si va progressivamente affermando.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno in ascesa"
+      }
+    ],
+    "funzione": [
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La perifrasi progressiva («si va affermando») dice gradualità e incompiutezza insieme: il processo non è concluso.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/952-1178",
+        "frase": "Ciò senza tenere in conto che una considerazione del limite in oggetto analoga a quella che va affermandosi in giurisprudenza per tale settore dovrebbe essere estesa anche a quello che qui interessa più da vicino."
+      },
+      {
+        "articolo": "enthymema/8104-8248",
+        "frase": "Recentemente, infine, si va affermando la tendenza a sottolineare – qualche volta, forse, con troppa disinvoltura – le implicazioni intertestuali della rima, seguendo, almeno in Italia, 4 Cfr. in particolare i capp."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-anomalia-001",
+    "testo": "Fa eccezione {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso divergente"
+      }
+    ],
+    "funzione": [
+      "segnalare-anomalia"
+    ],
+    "sezione": [
+      "risultati",
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il segnale d'anomalia più pulito: nomina l'eccezione subito dopo la regola. L'eccezione interessante merita poi una spiegazione.",
+    "esemplari": [
+      {
+        "articolo": "rpd/9489-10036",
+        "frase": "Fa eccezione il piccolo protagonista, l'unico personaggio in questa scena ad essere colorato e ben identificabile."
+      },
+      {
+        "articolo": "enthymema/4826-5023",
+        "frase": "Cibo e bevande non fanno eccezione a questo principio: i riferimenti a essi sono moltissimi e di tipologie assai differenti."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-anomalia-003",
+    "testo": "Colpisce che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il dato inatteso"
+      }
+    ],
+    "funzione": [
+      "segnalare-anomalia",
+      "contrastare-con-attese"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Registra la sorpresa come dato: legittima solo se le attese violate sono state dichiarate o sono ovvie.",
+    "esemplari": [
+      {
+        "articolo": "smp/10222-10219",
+        "frase": "La critica neo-nazionalista colpisce la debolezza e l'impotenza dell'Unione Europea."
+      },
+      {
+        "articolo": "statoechiese/6729-6683",
+        "frase": "Il provvedimento ha una doppia valenza in quanto colpisce il mondo più intimo della persona e incide sul piano sia etnico sia religioso."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-001",
+    "testo": "In entrambi i casi, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'elemento comune"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Chiude un confronto binario sull'elemento comune. Presuppone che i due casi siano stati appena esposti.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/4752-5025",
+        "frase": "In entrambi i casi, un ruolo centrale è svolto dai padri."
+      },
+      {
+        "articolo": "smp/10426-10423",
+        "frase": "In entrambi i casi, è l'ambito internazionale a spiegare le ragioni di ciò."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-002",
+    "testo": "Anche in questo caso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la regolarità che si ripete"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Aggancia il caso nuovo alla serie: costruisce la regolarità un caso alla volta.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/1761-2011",
+        "frase": "Anche in questo caso l'editore si conforma."
+      },
+      {
+        "articolo": "enthymema/2212-2439",
+        "frase": "Anche in questo caso è essenziale la gradualità."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-003",
+    "testo": "Diversamente da {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine di paragone"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la differenza"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Confronto per contrasto, più neutro di «contrariamente a»: registra la differenza senza polemizzare.",
+    "esemplari": [
+      {
+        "articolo": "smp/10261-10258",
+        "frase": "Ma di esso non fornisce nessuna verifica empirica, diversamente da quanto è avvenuto con le ricerche alle quali ho partecipato."
+      },
+      {
+        "articolo": "statoechiese/906-1141",
+        "frase": "Quel diritto sarebbe destinato a cedere di fronte a beni giuridici di alto valore nell'ordinamento statale: ben diversamente da quanto mostra di ritenere il Giudice di pace in relazione al bene “salvezza dell'anima”."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-004",
+    "testo": "Analogamente, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso parallelo"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il connettivo della somiglianza: estende un'osservazione a un caso parallelo. L'analogia va poi onorata nei dettagli.",
+    "varianti": [
+      "Allo stesso modo, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/417-573",
+        "frase": "Analogamente il Devoto-Oli e il Petrocchi."
+      },
+      {
+        "articolo": "enthymema/6697-6642",
+        "frase": "E allo stesso modo protesta contro la loro laboriosità."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-005",
+    "testo": "Nel primo caso, {X}; nel secondo, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il primo esito"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il secondo"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La coppia ordinata del confronto: obbliga a simmetria espositiva, che è la sua forza.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "Nel primo caso gli archetipi e le copie, nel secondo le forze e le forme."
+      },
+      {
+        "articolo": "enthymema/6703-6648",
+        "frase": "Nel primo caso essa è congiunta inscindibilmente con la problematica amorosa."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-006",
+    "testo": "Per contro, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine opposto del confronto"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Avversativa comparativa: introduce il secondo termine in opposizione netta al primo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4736-4835",
+        "frase": "Per contro vi è stata una forte accentuazione dei vizi o difetti del consenso matrimoniale."
+      },
+      {
+        "articolo": "smp/10458-10455",
+        "frase": "Per contro, altri soggetti politici hanno lanciato campagne di segno opposto, non senza successo."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-007",
+    "testo": "Al contrario, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso opposto"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Opposizione piena: i due casi divergono davvero. Se divergono solo in parte, meglio «per contro» o «invece».",
+    "esemplari": [
+      {
+        "articolo": "smp/10236-10233",
+        "frase": "Al contrario, li pone sotto uno schema regolativo."
+      },
+      {
+        "articolo": "enthymema/6097-6674",
+        "frase": "Al contrario, una vignetta piccola è percepita come più rapida."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-008",
+    "testo": "A differenza di {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il termine di paragone"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che qui è diverso"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Confronto per differenza dichiarata: il paragone va scelto pertinente, o la differenza non informa.",
+    "esemplari": [
+      {
+        "articolo": "smp/10222-10219",
+        "frase": "Se si prende la differenza di religione Eurogames."
+      },
+      {
+        "articolo": "smp/10475-10472",
+        "frase": "Forse vi è solo una differenza di sfumature rispetto all'oggi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-009",
+    "testo": "Lo stesso vale per {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso a cui si estende"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Estensione economica: un'analisi già fatta copre un caso nuovo. L'identità dei casi va però reggere davvero.",
+    "varianti": [
+      "Lo stesso dicasi per {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Lo stesso vale per la dimensione sincronica."
+      },
+      {
+        "articolo": "enthymema/4771-5033",
+        "frase": "Lo stesso discorso vale per la relazione tra psicologia e critica [...]."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-confronto-010",
+    "testo": "Per converso, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il caso speculare"
+      }
+    ],
+    "funzione": [
+      "confrontare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-alto",
+    "note": "Opposizione simmetrica di registro alto: i due casi si rispecchiano rovesciati.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/6466-6393",
+        "frase": "Per contro a tale bonum tutte le cause devono tendere: e, per converso, esso le riepiloga e coagula tutte."
+      },
+      {
+        "articolo": "enthymema/2216-2443",
+        "frase": "Pure, per converso, la costante disponibilità di dati e macroprospettive non è scevra di conseguenze negative."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-quantificare-001",
+    "testo": "La maggior parte di {X} {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'insieme"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "il comportamento maggioritario"
+      }
+    ],
+    "funzione": [
+      "quantificare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Quantificazione qualitativa: dove i numeri esatti esistono, meglio i numeri.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7970-7655",
+        "frase": "Così accade nella maggior parte dei casi."
+      },
+      {
+        "articolo": "smp/10223-10220",
+        "frase": "La gran parte delle politiche europee è a livello delle attività economiche."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-quantificare-002",
+    "testo": "Un numero crescente di {X} {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "gli elementi contati"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che fanno"
+      }
+    ],
+    "funzione": [
+      "quantificare",
+      "descrivere-andamento"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "L'aggettivo fa la stima: «crescente», «considerevole», «esiguo». Scegliere quello che i dati reggono.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/920-1149",
+        "frase": "Il consumo di un numero crescente di beni religiosi diventa fine a se stesso."
+      },
+      {
+        "articolo": "rpd/1467-845",
+        "frase": "Lo dimostra la presenza nelle scuole italiane di un numero crescente di bambini nati in Italia da genitori stranieri o immigrati a varie età da altri paesi."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-quantificare-003",
+    "testo": "In larga misura, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'affermazione quantificata all'ingrosso"
+      }
+    ],
+    "funzione": [
+      "quantificare",
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Quantifica e attenua insieme: molto, ma non tutto. Dove esiste il numero, il numero è meglio.",
+    "esemplari": [
+      {
+        "articolo": "rpd/1516-891",
+        "frase": "In tal senso pare che pratiche e aspirazioni in larga parte coincidano."
+      },
+      {
+        "articolo": "enthymema/4956-5032",
+        "frase": "Eppure, la ricostruzione fin qui effettuata è in larga misura tendenziosa."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-risultato-002",
+    "testo": "Emerge con chiarezza che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il risultato netto"
+      }
+    ],
+    "funzione": [
+      "introdurre-risultato",
+      "rafforzare"
+    ],
+    "sezione": [
+      "risultati",
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Da riservare ai risultati davvero netti: «con chiarezza» promette molto, e un dato ambiguo la smentisce da solo.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/953-1179",
+        "frase": "Emerge chiaramente che ciò che più conta è il Regno di Dio."
+      },
+      {
+        "articolo": "smp/10268-10265",
+        "frase": "Prevale ancora una distinzione territoriale o emerge una differenziazione generazionale?"
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-risultato-003",
+    "testo": "Si osserva che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "l'osservazione"
+      }
+    ],
+    "funzione": [
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il verbo impersonale di osservazione: neutro, seriale, adatto a catene di risultati.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4880-4945",
+        "frase": "Anche in Khadīja si osserva una componente disvelativa del progetto divino."
+      },
+      {
+        "articolo": "statoechiese/923-1151",
+        "frase": "In sostanza, si rileva che l'elemento oggettivo è molto descrittivo ed individua di riflesso la vittima nel soggetto femminile."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-risultato-004",
+    "testo": "Siamo di fronte a {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il fenomeno che i dati delineano"
+      }
+    ],
+    "funzione": [
+      "introdurre-risultato",
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Prima persona plurale inclusiva: mette il lettore davanti al fenomeno insieme all'autore. Leggermente enfatica: una volta sola.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/7969-7654",
+        "frase": "Siamo di fronte a un confine millenario."
+      },
+      {
+        "articolo": "statoechiese/907-1143",
+        "frase": "Siamo di fronte al fenomeno della procedimentalizzazione."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-risultato-006",
+    "testo": "Nel caso in esame, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che vale nel caso specifico"
+      }
+    ],
+    "funzione": [
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Riporta il discorso dal generale al caso concreto. «Di specie» e «che ci occupa» sono le varianti forensi.",
+    "varianti": [
+      "Nel caso di specie, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "statoechiese/857-1102",
+        "frase": "Allo stesso modo si può argomentare nel caso di specie."
+      },
+      {
+        "articolo": "statoechiese/864-1110",
+        "frase": "Ma la stessa Corte, nel caso di specie, non contesta che il licenziamento sia avvenuto per violazione del cd."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-tabella-001",
+    "testo": "Come mostra {X}, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la tabella, la figura o il dato"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che vi si legge"
+      }
+    ],
+    "funzione": [
+      "rinviare-a-tabella",
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il rinvio con lettura incorporata: non «si veda», ma «ecco cosa vedervi». La tabella mostra, il testo interpreta.",
+    "esemplari": [
+      {
+        "articolo": "rpd/9489-10036",
+        "frase": "Neri sono anche i sentimenti della protagonista espressi attraverso le parole, come emerge dal brano precedentemente citato."
+      },
+      {
+        "articolo": "smp/10473-10470",
+        "frase": "Come emerge dal brano di intervista che segue, gli operatori sono perfettamente consapevoli di questa sfida e hanno scelto di farla propria."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-tabella-002",
+    "testo": "Come si può osservare, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il materiale esibisce"
+      }
+    ],
+    "funzione": [
+      "rinviare-a-tabella",
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "risultati"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Invito all'osservazione condivisa: presuppone che il materiale sia davanti agli occhi del lettore.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/6097-6674",
+        "frase": "Come si può notare (fig. 10), entrambe le situazioni rappresentano la stessa azione."
+      },
+      {
+        "articolo": "enthymema/788-999",
+        "frase": "Ma questo è proprio ciò che oggi, come si può notare, non c'è da nessuna parte né, sembrerebbe, può esserci."
+      }
+    ],
+    "stato": "verificata"
+  },
+  {
+    "id": "ris-tabella-003",
+    "testo": "Come si vede, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ciò che il materiale mostra"
+      }
+    ],
+    "funzione": [
+      "rinviare-a-tabella",
+      "introdurre-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Compagna breve di «come si può osservare»: funziona se il materiale è davvero sotto gli occhi.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/8287-8259",
+        "frase": "Come si vede, movimento e trasformazione."
+      },
+      {
+        "articolo": "smp/10449-10446",
+        "frase": "Anche qui, come si vede, una chiara attinenza con una dimensione sacro-religiosa."
+      }
+    ],
+    "stato": "verificata"
+  }
+]
