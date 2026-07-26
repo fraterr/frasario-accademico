@@ -120,6 +120,8 @@ const tokenizza = f =>
 
 const metadati = new Map(); // "rivista/articolo" -> voce di metadata.jsonl
 const documenti = [];       // {chiave, rivista, frasi: [{originale, tokens}]}
+const impronte = new Map(); // frase -> chiave del primo articolo che la contiene
+let duplicati = 0;
 
 for (const rivista of RIVISTE) {
   const percorsoMeta = join(RADICE, 'corpus', rivista.id, 'metadata.jsonl');
@@ -134,15 +136,33 @@ for (const rivista of RIVISTE) {
       console.error(`  testo non estraibile: ${chiave}`);
       continue;
     }
-    const frasi = inFrasi(pulisci(grezzo))
+    const testo = pulisci(grezzo);
+    const frasi = inFrasi(testo)
       .map(originale => ({ originale, tokens: tokenizza(originale) }))
       .filter(f => f.tokens.length >= 4);
+    // gli archivi contengono ristampe, anche non identiche al byte: se un
+    // articolo condivide gran parte delle frasi con uno già acquisito è un
+    // duplicato, e un duplicato non è un'attestazione indipendente — non
+    // deve gonfiare il conteggio degli articoli distinti, che è il cancello
+    // di tutto il metodo
+    const condivise = new Map();
+    for (const f of frasi) {
+      const origine = impronte.get(f.originale);
+      if (origine) condivise.set(origine, (condivise.get(origine) ?? 0) + 1);
+    }
+    const [gemello, comuni] = [...condivise.entries()].sort((a, b) => b[1] - a[1])[0] ?? [null, 0];
+    if (frasi.length > 0 && comuni >= Math.max(5, frasi.length * 0.7)) {
+      duplicati++;
+      console.error(`  duplicato scartato: ${chiave} ≈ ${gemello} (${comuni}/${frasi.length} frasi in comune)`);
+      continue;
+    }
+    for (const f of frasi) if (!impronte.has(f.originale)) impronte.set(f.originale, chiave);
     documenti.push({ chiave, rivista: rivista.id, frasi });
   }
 }
 
 const totaleFrasi = documenti.reduce((n, d) => n + d.frasi.length, 0);
-console.log(`Corpus: ${documenti.length} articoli, ${totaleFrasi} frasi utilizzabili.`);
+console.log(`Corpus: ${documenti.length} articoli (${duplicati} duplicati scartati), ${totaleFrasi} frasi utilizzabili.`);
 
 // --- conteggio n-grammi (4–8) con potatura apriori -------------------------
 // Un (k+1)-gramma può superare la soglia solo se i suoi due k-grammi interni

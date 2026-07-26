@@ -2,7 +2,7 @@
   "nome": "Frasario accademico italiano",
   "descrizione": "Formule fraseologiche dell’italiano accademico, organizzate per funzione retorica.",
   "licenza": "CC BY-SA 4.0",
-  "totale": 38,
+  "totale": 54,
   "verificate": 0,
   "tassonomia": {
     "versione": 1,
@@ -782,6 +782,480 @@
       ],
       "registro": "formale-standard",
       "note": "L'inciso «almeno in parte» ridimensiona la portata causale senza rinunciare alla tesi, e si sposta su qualsiasi verbo di effetto: spiegare, chiarire, giustificare.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-006",
+      "testo": "Si potrebbe dire che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "lettura avanzata come possibile, non rivendicata"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Il condizionale lascia la porta aperta: la lettura è offerta, non difesa. Se subito dopo la si difende davvero, meglio l'indicativo: il condizionale sarebbe finta modestia.",
+      "varianti": [
+        "Si potrebbe sostenere che {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-007",
+      "testo": "Nella maggior parte dei casi, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "regolarità osservata"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "generalizzare-con-riserva"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Ancora l'affermazione ai casi invece che all'impressione («generalmente»). Se le eccezioni sono poche e note, conviene nominarle subito dopo anziché sottintenderle.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-008",
+      "testo": "{X} sembra indicare che {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la fonte dell’indizio (un dato, un esempio, un passo)"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "ciò che se ne ricava, con prudenza"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "interpretare-risultato"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Il soggetto è uno slot a pieno titolo: il corpus lo riempie con dati, esempi, prospettive, testi. «Sembra» al massimo una volta per paragrafo: ripetuto segnala insicurezza dell'autore, non prudenza sul dato.",
+      "varianti": [
+        "{X} sembra suggerire che {Y}.",
+        "{X} sembrano indicare che {Y}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-009",
+      "testo": "Può darsi che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ipotesi concessa come possibile, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "La concessione di possibilità più leggera dell'italiano; regge il congiuntivo. Spesso prepara un «ma»: si concede la possibilità per poi ridimensionarla.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-010",
+      "testo": "{X}, a quanto pare, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "inizio dell’affermazione"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "seguito dell’affermazione, ridimensionata dall’inciso"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "L'inciso scarica la responsabilità sull'evidenza disponibile («a quanto pare» = per quel che le fonti mostrano). In apertura di frase suona più giornalistico: meglio incastonato.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-011",
+      "testo": "Si ha l'impressione che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "lettura d’insieme, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Dichiara apertamente lo statuto impressionistico della lettura: onesta quando l'evidenza è d'insieme e non puntuale. Non usarla su un dato misurabile, dove l'impressione non ha corso.",
+      "varianti": [
+        "L'impressione è che {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-012",
+      "testo": "Sembrerebbe che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "conclusione provvisoria, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Doppio filtro: verbo di apparenza più condizionale. Un gradino sotto «sembra che»; per la versione con oggetto esplicito della cautela vedi «sembrerebbe lecito sostenere che».",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-013",
+      "testo": "In linea di massima, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "regola generale che ammette eccezioni"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "generalizzare-con-riserva"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Annuncia una regola che tollera eccezioni senza elencarle. Se le eccezioni contano davvero, questa formula le nasconde: meglio «nella maggior parte dei casi» seguito dai controesempi.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-014",
+      "testo": "In una prima approssimazione, {X} può definirsi {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "il concetto da definire"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "la definizione provvisoria"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "definire"
+      ],
+      "sezione": [
+        "introduzione",
+        "metodo"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-sociali"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Definizione dichiaratamente provvisoria: promette il raffinamento successivo, che deve poi arrivare. Tipica della prosa giuridica, dove la definizione si costruisce per approssimazioni successive.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-015",
+      "testo": "{X} non esaurisce {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "la definizione, lettura o categoria proposta"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "ciò che eccede e resta fuori"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Ammette il residuo senza rinunciare alla proposta: la lettura vale, ma non copre tutto. Rende di più se il residuo viene poi nominato, anche solo in nota.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-016",
+      "testo": "Se ne ricava che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "conclusione tratta da quanto appena esposto"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "dedurre"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Deduzione con il freno tirato: «ricavare» è più cauto di «dedurre», suggerisce un'operazione interpretativa e non una necessità logica. Il soggetto impersonale tiene l'autore un passo indietro.",
+      "varianti": [
+        "Se ne deduce che {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-017",
+      "testo": "Si può ipotizzare che {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "ipotesi, al congiuntivo"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "ipotizzare-causa"
+      ],
+      "sezione": [
+        "discussione"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Il corpus preferisce «si può ipotizzare» a «è possibile ipotizzare»: più agile, stessa cautela. Apre un'ipotesi senza impegnarsi; va seguita da ciò che servirebbe per verificarla.",
+      "varianti": [
+        "È possibile ipotizzare che {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-018",
+      "testo": "Pur con alcune eccezioni, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "regolarità osservata"
+        }
+      ],
+      "funzione": [
+        "attenuare",
+        "generalizzare-con-riserva"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi",
+        "relazione"
+      ],
+      "registro": "formale-standard",
+      "note": "Accettabile solo se le eccezioni sono marginali e discusse altrove: usata per coprire eccezioni scomode è una scorciatoia che il revisore individua subito.",
+      "varianti": [
+        "Salvo qualche eccezione, {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-019",
+      "testo": "Con ogni probabilità, {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "affermazione data per probabile ma non certa"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "La più assertiva delle attenuazioni probabilistiche: dichiara il margine di dubbio e insieme lo dichiara piccolo. Non accostarla a dati quantificati, dove la probabilità va data in cifre.",
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-022",
+      "testo": "È lecito chiedersi se {X}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "questione delicata, come interrogativa indiretta"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "giurisprudenza",
+        "scienze-umane"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Apre una questione scomoda proteggendola con la liceità del chiedere: non afferma, domanda. Se la risposta è già nel testo, la domanda retorica indebolisce: meglio affermare.",
+      "varianti": [
+        "È lecito supporre che {X}."
+      ],
+      "stato": "bozza"
+    },
+    {
+      "id": "int-attenuare-023",
+      "testo": "{X}, allo stato attuale, {Y}.",
+      "variabili": [
+        {
+          "nome": "X",
+          "descrizione": "inizio dell’affermazione"
+        },
+        {
+          "nome": "Y",
+          "descrizione": "seguito, datato dall’inciso"
+        }
+      ],
+      "funzione": [
+        "attenuare"
+      ],
+      "sezione": [
+        "qualsiasi"
+      ],
+      "ambito": [
+        "generico"
+      ],
+      "tipo_testo": [
+        "articolo",
+        "tesi"
+      ],
+      "registro": "formale-standard",
+      "note": "Attenua rispetto al tempo, non ai dati: la conclusione può invecchiare, non è fragile. Utile su questioni in cui la letteratura o la normativa si muovono in fretta.",
       "stato": "bozza"
     },
     {

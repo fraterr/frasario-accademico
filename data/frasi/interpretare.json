@@ -190,6 +190,640 @@
     "stato": "bozza"
   },
   {
+    "id": "int-attenuare-006",
+    "testo": "Si potrebbe dire che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "lettura avanzata come possibile, non rivendicata"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Il condizionale lascia la porta aperta: la lettura è offerta, non difesa. Se subito dopo la si difende davvero, meglio l'indicativo: il condizionale sarebbe finta modestia.",
+    "varianti": [
+      "Si potrebbe sostenere che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/415-564",
+        "frase": "A questo riguardo, si potrebbe dire che le inaccessibilità di base mettano in moto la «costruzione del mondo»."
+      },
+      {
+        "articolo": "enthymema/587-777",
+        "frase": "Si potrebbe dire che la filosofia di Derrida non ignora il conflitto, perché, in fondo, nei testi letterari, per come li vede Derrida, c'è conflitto tra il principio dell'univocità da un lato e la moltiplicazione omonimica, il gioco della libera differenza, dell'energia, dall'altro."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-007",
+    "testo": "Nella maggior parte dei casi, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "regolarità osservata"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Ancora l'affermazione ai casi invece che all'impressione («generalmente»). Se le eccezioni sono poche e note, conviene nominarle subito dopo anziché sottintenderle.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/416-568",
+        "frase": "Tuttavia, nella maggior parte dei casi e delle epoche la letteratura idealizza potentemente i personaggi, le situazioni e i riferimenti: li semplifica, li esagera, li traspone a un‟altezza inaccessibile ai comuni mortali o li proietta all‟interno dei bassifondi anch‟essi inaccessibili."
+      },
+      {
+        "articolo": "enthymema/775-982",
+        "frase": "Naturalmente nella maggior parte dei casi tali giudizi non trovarono un seguito e assunsero un carattere piuttosto diretto e impulsivo, sebbene trattassero anche la sostanza della questione."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-008",
+    "testo": "{X} sembra indicare che {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la fonte dell’indizio (un dato, un esempio, un passo)"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che se ne ricava, con prudenza"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "interpretare-risultato"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Il soggetto è uno slot a pieno titolo: il corpus lo riempie con dati, esempi, prospettive, testi. «Sembra» al massimo una volta per paragrafo: ripetuto segnala insicurezza dell'autore, non prudenza sul dato.",
+    "varianti": [
+      "{X} sembra suggerire che {Y}.",
+      "{X} sembrano indicare che {Y}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/587-777",
+        "frase": "Per tanti aspetti sembra confermare la prospettiva che ho enunciato finora: un'immagine molto dinamica del testo, l'importanza dell'interpretazione come fattore di crescita del testo."
+      },
+      {
+        "articolo": "enthymema/754-963",
+        "frase": "Ti odio», sembrano confermare questa interpretazione."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-009",
+    "testo": "Può darsi che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ipotesi concessa come possibile, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "La concessione di possibilità più leggera dell'italiano; regge il congiuntivo. Spesso prepara un «ma»: si concede la possibilità per poi ridimensionarla.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/421-598",
+        "frase": "Due parole, può darsi che interessino, su Lampedusa e sul perché, secondo me, gli era piaciuto moltissimo: la stessa testimonianza biografica dice che Lampedusa, scherzosamente e senza nessuna pretesa di rigore, soleva dividere gli scrittori in grassi e magri."
+      },
+      {
+        "articolo": "enthymema/775-982",
+        "frase": "Può darsi che in futuro questo materiale salti fuori, ma una cosa del genere accadrà soltanto quando un metodo di questo tipo si priverà di quella unitarietà che ha ora e si farà contaminare un po' dall'estetica. [...] l'essenza delle opere artistiche si divide nell'enigmatica «parola» e nel «procedimento»."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-010",
+    "testo": "{X}, a quanto pare, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "inizio dell’affermazione"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "seguito dell’affermazione, ridimensionata dall’inciso"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "L'inciso scarica la responsabilità sull'evidenza disponibile («a quanto pare» = per quel che le fonti mostrano). In apertura di frase suona più giornalistico: meglio incastonato.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/2212-2439",
+        "frase": "La tripartizione tra demi-habiles, habiles e dévots offre, a quanto pare, la possibilità per ciascuno, di diventare un perfetto cristiano, capace di assurgere a un sapere superiore."
+      },
+      {
+        "articolo": "enthymema/4948-4997",
+        "frase": "Poteva accadere che determinati resoconti non andassero a genio ai diretti interessati, per via di aneddoti scabrosi o dettagli censurabili, emersi, nella vita reale, durante alterchi o liti con il diarista (a quanto pare non del tutto infrequenti)."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-011",
+    "testo": "Si ha l'impressione che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "lettura d’insieme, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Dichiara apertamente lo statuto impressionistico della lettura: onesta quando l'evidenza è d'insieme e non puntuale. Non usarla su un dato misurabile, dove l'impressione non ha corso.",
+    "varianti": [
+      "L'impressione è che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/779-985",
+        "frase": "L'impressione è che parlino attraverso le pagine dei loro diari; in realtà, Parini, per sua stessa ammissione, rielabora a proprio piacimento i frammenti della memorialistica (le uniche pagine autentiche sono quelle di Tolstoj), ricostruendo dialoghi da discorsi indiretti o inventandone di nuovi."
+      },
+      {
+        "articolo": "enthymema/6703-6648",
+        "frase": "Anzi, si ha l'impressione che il poeta abbia mirato del tutto consapevolmente a modificarle in base al capriccioso movimento del tema lirico da un sonetto all'altro."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-012",
+    "testo": "Sembrerebbe che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "conclusione provvisoria, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Doppio filtro: verbo di apparenza più condizionale. Un gradino sotto «sembra che»; per la versione con oggetto esplicito della cautela vedi «sembrerebbe lecito sostenere che».",
+    "esemplari": [
+      {
+        "articolo": "enthymema/586-776",
+        "frase": "Cet ainsi que la poésie romantique en vint à s'orienter vers la musique [...].98 Il punto d'arrivo, pertanto, è la costruzione di una teoria del cambiamento delle forme nella storia: forme nelle quali sembrerebbe che 'nulla si crea e nulla si distrugge' ma vi sia una continua redistribuzione dei rapporti di forza."
+      },
+      {
+        "articolo": "enthymema/4826-5023",
+        "frase": "Poi però c'era vitello e ananasso, sembrerebbe che insieme non c'entrano un cazzo invece era squisito."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-013",
+    "testo": "In linea di massima, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "regola generale che ammette eccezioni"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Annuncia una regola che tollera eccezioni senza elencarle. Se le eccezioni contano davvero, questa formula le nasconde: meglio «nella maggior parte dei casi» seguito dai controesempi.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/893-1131",
+        "frase": "Realisticamente considerando l'impossibilità sul piano pratico di mutare l'impostazione di fondo del progetto e venendo ai contenuti del medesimo, essi, a giudizio di chi scrive, possono essere in linea di massima condivisi a parte le notazioni seguenti. 2."
+      },
+      {
+        "articolo": "statoechiese/946-1172",
+        "frase": "Contrario in linea di massima alla comunicazione dell'atto posto sotto segreto all'avvocato della parte ed anche alle parti pubbliche P."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-014",
+    "testo": "In una prima approssimazione, {X} può definirsi {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "il concetto da definire"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "la definizione provvisoria"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "definire"
+    ],
+    "sezione": [
+      "introduzione",
+      "metodo"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-sociali"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Definizione dichiaratamente provvisoria: promette il raffinamento successivo, che deve poi arrivare. Tipica della prosa giuridica, dove la definizione si costruisce per approssimazioni successive.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/889-1127",
+        "frase": "In una prima approssimazione essa può definirsi quella libertà che garantisce ad ogni soggetto il diritto di scegliere e professare le proprie credenze in materia religiosa, ma è ben noto che i contenuti e le implicazioni del diritto non si esauriscono nella definizione espressa."
+      },
+      {
+        "articolo": "statoechiese/941-1167",
+        "frase": "Sin qui soccorre – in linea di prima approssimazione sistematica – una rassicurante similarità di ratio rispetto alla consueta disciplinarità confessionale."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-015",
+    "testo": "{X} non esaurisce {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "la definizione, lettura o categoria proposta"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "ciò che eccede e resta fuori"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Ammette il residuo senza rinunciare alla proposta: la lettura vale, ma non copre tutto. Rende di più se il residuo viene poi nominato, anche solo in nota.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/580-770",
+        "frase": "Sebbene la scrittura possa essere usata anche solo per registrare il parlato, come avviene sotto dettatura, questo non esaurisce affatto ciò che si intende con il termine scrittura; si riferisce solo al prendere nota [taking down], al trascrivere [writing down]."
+      },
+      {
+        "articolo": "statoechiese/4613-4732",
+        "frase": "L'«idea di laicità» non esaurisce la propria energia contestatrice nel contraddire al «dogmatismo dei teologi», vincolato alla «superlativa delibera di Dio»."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-016",
+    "testo": "Se ne ricava che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "conclusione tratta da quanto appena esposto"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "dedurre"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Deduzione con il freno tirato: «ricavare» è più cauto di «dedurre», suggerisce un'operazione interpretativa e non una necessità logica. Il soggetto impersonale tiene l'autore un passo indietro.",
+    "varianti": [
+      "Se ne deduce che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/756-965",
+        "frase": "Da un lato se ne deduce che secondo Girard, la filosofia occidentale e tante altre discipline che ne hanno desunto le premesse teoriche e metafisiche, si sono ingarbugliate in teorie incapaci di far fronte ai compiti interpretativi che si erano premesse."
+      },
+      {
+        "articolo": "enthymema/4687-5029",
+        "frase": "Se ne ricava una teoria dello stile lacunoso secondo le tre direzioni indicate sopra: senso, testo e realtà."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-017",
+    "testo": "Si può ipotizzare che {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "ipotesi, al congiuntivo"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "ipotizzare-causa"
+    ],
+    "sezione": [
+      "discussione"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Il corpus preferisce «si può ipotizzare» a «è possibile ipotizzare»: più agile, stessa cautela. Apre un'ipotesi senza impegnarsi; va seguita da ciò che servirebbe per verificarla.",
+    "varianti": [
+      "È possibile ipotizzare che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/418-577",
+        "frase": "Si può ipotizzare che il PDV possa essere attribuito a un personaggio saliente nel co(n)testo anche in assenza di un verbo di percezione, per quanto poco il personaggio sia in una situazione che presuppone che egli possa percepire, e che sottintende che egli guardi effettivamente: (8) P1 Pierre entrò nel villaggio."
+      },
+      {
+        "articolo": "rpd/1513-888",
+        "frase": "Si può ipotizzare che la percezione del problema vari con il variare della situazione anagrafica (forse in relazione alla possibilità di viverlo direttamente?)."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-018",
+    "testo": "Pur con alcune eccezioni, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "regolarità osservata"
+      }
+    ],
+    "funzione": [
+      "attenuare",
+      "generalizzare-con-riserva"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi",
+      "relazione"
+    ],
+    "registro": "formale-standard",
+    "note": "Accettabile solo se le eccezioni sono marginali e discusse altrove: usata per coprire eccezioni scomode è una scorciatoia che il revisore individua subito.",
+    "varianti": [
+      "Salvo qualche eccezione, {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/760-969",
+        "frase": "Pur con alcune eccezioni, essi sono rintracciabili oltre che nell'aspetto riguardante la «superficie della forma», anche in quelli che attengono alle «parti essenziali della forma» e alla «sostanza»."
+      },
+      {
+        "articolo": "statoechiese/6413-6355",
+        "frase": "Può essere utile ricordare incidentalmente che l'attuale disciplina dei licenziamenti risultante dal c.d. jobs act (applicabile, salvo qualche eccezione, ai soli lavoratori assunti dopo la data di entrata in vigore della riforma), conferma la validità di tale ricostruzione."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-019",
+    "testo": "Con ogni probabilità, {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "affermazione data per probabile ma non certa"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "La più assertiva delle attenuazioni probabilistiche: dichiara il margine di dubbio e insieme lo dichiara piccolo. Non accostarla a dati quantificati, dove la probabilità va data in cifre.",
+    "esemplari": [
+      {
+        "articolo": "statoechiese/4713-4823",
+        "frase": "Nell'analisi proposta da Massimo La Torre, le critiche più incisive che possono essere mosse a questa teoria metaetica sono due: (i) \"L'esistenza di Dio è controversa, inverificata e con ogni probabilità inverificabile dal punto di vista scientifico."
+      },
+      {
+        "articolo": "rpd/6214-5981",
+        "frase": "Le fondamenta del pensiero riflessivo L'opera fondamentale nella quale Dewey ha analizzato il nesso esperienzasoggetto-conoscenza con maggiore potenza e profondità è, con ogni probabilità, Experience and Nature."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-022",
+    "testo": "È lecito chiedersi se {X}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "questione delicata, come interrogativa indiretta"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "giurisprudenza",
+      "scienze-umane"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Apre una questione scomoda proteggendola con la liceità del chiedere: non afferma, domanda. Se la risposta è già nel testo, la domanda retorica indebolisce: meglio affermare.",
+    "varianti": [
+      "È lecito supporre che {X}."
+    ],
+    "esemplari": [
+      {
+        "articolo": "enthymema/6958-7648",
+        "frase": "Come è stato ipotizzato per Creonte nei riguardi di Edipo, è lecito chiedersi se alla base del gesto di Nodier a discapito del Folletto non vi siano motivazioni di odio invidioso verso don Mariano, legate a questioni di prestigio."
+      },
+      {
+        "articolo": "statoechiese/939-1165",
+        "frase": "Con questa premessa è lecito chiedersi quale sia il fine che il neo bolscevico Tjul'kin si propone di raggiungere con la sua proposta di modifica della Legge vigente."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
+    "id": "int-attenuare-023",
+    "testo": "{X}, allo stato attuale, {Y}.",
+    "variabili": [
+      {
+        "nome": "X",
+        "descrizione": "inizio dell’affermazione"
+      },
+      {
+        "nome": "Y",
+        "descrizione": "seguito, datato dall’inciso"
+      }
+    ],
+    "funzione": [
+      "attenuare"
+    ],
+    "sezione": [
+      "qualsiasi"
+    ],
+    "ambito": [
+      "generico"
+    ],
+    "tipo_testo": [
+      "articolo",
+      "tesi"
+    ],
+    "registro": "formale-standard",
+    "note": "Attenua rispetto al tempo, non ai dati: la conclusione può invecchiare, non è fragile. Utile su questioni in cui la letteratura o la normativa si muovono in fretta.",
+    "esemplari": [
+      {
+        "articolo": "enthymema/415-564",
+        "frase": "Ciò che possiamo concludere dallo stato attuale del mercato dell'interpretazione è quanto segue: partire da presupposti – a prescindere dal fatto che siano reificati o assunti euristicamente – è certamente un possibile approccio, che tuttavia non può essere equiparato a ciò che accade nell'interpretazione."
+      },
+      {
+        "articolo": "statoechiese/909-1144",
+        "frase": "L'argomento sentimentale teso all'avvicinamento gnoseologico di Dio è, tra l'altro, come già accennato, incontestabile dai positivisti (almeno allo stato attuale delle conoscenze scientifiche): anzi appartiene tout court all'universo fenomenologico."
+      }
+    ],
+    "stato": "bozza"
+  },
+  {
     "id": "int-interpretare-001",
     "testo": "Il che sta a significare che {X}.",
     "variabili": [
