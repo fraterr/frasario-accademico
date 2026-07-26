@@ -25,6 +25,19 @@ intellettuale di quell'ateneo), e nessuna immissione in blocco di frasi
 generate da modelli direttamente nel dataset — la generazione può al
 massimo produrre *proposte da attestare*, mai frasi.
 
+### Lo stato «verificata»
+
+Per decisione del responsabile del progetto (luglio 2026), lo stato
+`verificata` è assegnato da un cancello meccanico stringente, non da una
+revisione manuale frase per frase: **almeno 3 articoli reali distinti**
+dopo la deduplicazione del corpus, **almeno 2 riviste** (oppure almeno 4
+articoli, per le formule proprie di un solo ambito), **almeno 2 esemplari
+puliti con riempimenti diversi dello stesso slot**, e **almeno 2 forme
+distinte** della frase attestante — le ripetizioni identiche (boilerplate,
+ristampe, tic d'autore) contano come una sola attestazione. Le frasi che
+superano la soglia minima ma non il cancello pieno restano `bozza`,
+visibili nel sito solo con il filtro esplicito.
+
 ## Come nascono le proposte
 
 Tre passaggi complementari, tutti con lo stesso cancello (≥3 articoli

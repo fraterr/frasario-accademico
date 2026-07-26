@@ -38,7 +38,7 @@
         "frase": "Se da un lato XXXII David Herman, Cognitive Narratology, cit."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "arg-concedere-002",
@@ -82,7 +82,7 @@
         "frase": "Senza dimenticare che, se è vero che, come osserva l'on."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "arg-concedere-003",
@@ -126,7 +126,7 @@
         "frase": "Ma pur non essendo arrivato al punto di agire,visse tenendosi sempre pronto."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "arg-concedere-004",
@@ -166,7 +166,7 @@
         "frase": "È pur vero che il dramma necessità di una compattezza unidirezio- 40."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "arg-concedere-005",
@@ -203,7 +203,7 @@
         "frase": "Ciò detto, non si può negare che anche in Spagna il fenomeno del razzismo sostenuto da frange con posizioni estreme sia in aumento."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "arg-obiettare-001",
@@ -221,8 +221,7 @@
       "qualsiasi"
     ],
     "ambito": [
-      "giurisprudenza",
-      "scienze-umane"
+      "generico"
     ],
     "tipo_testo": [
       "articolo",
@@ -241,43 +240,7 @@
         "frase": "Perché allora la contemporaneità, a ben vedere, non si è realizzata?"
       }
     ],
-    "stato": "bozza"
-  },
-  {
-    "id": "arg-obiettare-002",
-    "testo": "Tuttavia, le cose non stanno esattamente così: {X}.",
-    "variabili": [
-      {
-        "nome": "X",
-        "descrizione": "la correzione che si introduce"
-      }
-    ],
-    "funzione": [
-      "obiettare"
-    ],
-    "sezione": [
-      "qualsiasi"
-    ],
-    "ambito": [
-      "scienze-sociali"
-    ],
-    "tipo_testo": [
-      "articolo",
-      "tesi"
-    ],
-    "registro": "formale-standard",
-    "note": "Obiezione frontale con «esattamente» come ammortizzatore: non nega tutto, corregge. Le attestazioni vengono da una sola rivista: verificare in triage che non sia un tic d'autore.",
-    "esemplari": [
-      {
-        "articolo": "smp/10259-10256",
-        "frase": "Tuttavia, le cose non stanno esattamente così."
-      },
-      {
-        "articolo": "smp/10449-10446",
-        "frase": "Tuttavia, le cose non stanno esattamente in questo modo e meritano una più approfondita analisi."
-      }
-    ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "arg-obiettare-003",
@@ -316,6 +279,6 @@
         "frase": "Tutto ciò non significa che il sé sia l'autore o la radice del pensiero e delle sensazioni, né il suo luogo esclusivo” (Ibid."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   }
 ]

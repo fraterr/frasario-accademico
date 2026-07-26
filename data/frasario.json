@@ -2,8 +2,8 @@
   "nome": "Frasario accademico italiano",
   "descrizione": "Formule fraseologiche dell’italiano accademico, organizzate per funzione retorica.",
   "licenza": "CC BY-SA 4.0",
-  "totale": 54,
-  "verificate": 0,
+  "totale": 51,
+  "verificate": 51,
   "tassonomia": {
     "versione": 1,
     "macroaree": [
@@ -426,7 +426,8 @@
         "abstract"
       ],
       "ambito": [
-        "generico"
+        "giurisprudenza",
+        "scienze-umane"
       ],
       "tipo_testo": [
         "articolo",
@@ -438,7 +439,7 @@
       "varianti": [
         "Il presente lavoro si propone di {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "imp-obiettivo-002",
@@ -465,7 +466,7 @@
       ],
       "registro": "formale-standard",
       "note": "Più asciutta di «si propone di», e funziona anche a metà testo per rimettere a fuoco. La costruzione «è quello di» è idiomatica: «l'obiettivo è di» suona monco.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "imp-struttura-001",
@@ -491,7 +492,7 @@
       ],
       "registro": "formale-standard",
       "note": "Il futuro («cercherò di», «si vedrà») è la marca dell'annuncio; regge sia la prima persona sia l'impersonale. In un articolo breve un annuncio basta: ripetuto diventa un tic.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "imp-struttura-002",
@@ -517,38 +518,7 @@
       ],
       "registro": "formale-standard",
       "note": "Rinvio in avanti che crea attesa senza dettagliare. Da usare solo se la promessa viene poi mantenuta in un punto riconoscibile del testo.",
-      "stato": "bozza"
-    },
-    {
-      "id": "imp-struttura-003",
-      "testo": "{X}, come meglio si vedrà, {Y}.",
-      "variabili": [
-        {
-          "nome": "X",
-          "descrizione": "inizio dell'affermazione che l'inciso sospende"
-        },
-        {
-          "nome": "Y",
-          "descrizione": "seguito dell'affermazione"
-        }
-      ],
-      "funzione": [
-        "annunciare-struttura"
-      ],
-      "sezione": [
-        "qualsiasi"
-      ],
-      "ambito": [
-        "giurisprudenza",
-        "scienze-sociali"
-      ],
-      "tipo_testo": [
-        "articolo",
-        "tesi"
-      ],
-      "registro": "formale-standard",
-      "note": "Inciso prolettico: promette l'approfondimento senza interrompere l'argomentazione. «Meglio» presuppone che il punto sia già stato toccato di sfuggita.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "imp-struttura-004",
@@ -578,7 +548,7 @@
       "varianti": [
         "Il testo si articola in {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "let-lacuna-002",
@@ -611,7 +581,7 @@
         "Resta da stabilire {X}.",
         "Resta da chiarire {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "let-lacuna-003",
@@ -642,7 +612,7 @@
       "varianti": [
         "{X} è ancora poco studiato."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-001",
@@ -669,7 +639,7 @@
       ],
       "registro": "formale-alto",
       "note": "Doppia cautela: condizionale più «lecito». Da riservare alle conclusioni che scavalcano i dati; per attenuazioni di routine basta «sembra».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-002",
@@ -695,7 +665,7 @@
       ],
       "registro": "formale-standard",
       "note": "Impersonale e lieve: presenta la lettura come impressione condivisibile più che come tesi. Con dati forti alle spalle suona falsa modestia: lì meglio asserire.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-003",
@@ -722,7 +692,7 @@
       ],
       "registro": "formale-standard",
       "note": "«Forse» dentro il modale: l'ipotesi resta avanzata ma revocabile. Regge bene le proposte terminologiche («si può forse parlare di...»).",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-004",
@@ -750,7 +720,7 @@
       ],
       "registro": "formale-standard",
       "note": "Litote che attenua rafforzando: nega l'eccesso invece di dichiarare la cautela. Più assertiva di «sembrerebbe»: da usare quando gli indizi convergono.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-005",
@@ -782,7 +752,7 @@
       ],
       "registro": "formale-standard",
       "note": "L'inciso «almeno in parte» ridimensiona la portata causale senza rinunciare alla tesi, e si sposta su qualsiasi verbo di effetto: spiegare, chiarire, giustificare.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-006",
@@ -811,7 +781,7 @@
       "varianti": [
         "Si potrebbe sostenere che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-007",
@@ -839,7 +809,7 @@
       ],
       "registro": "formale-standard",
       "note": "Ancora l'affermazione ai casi invece che all'impressione («generalmente»). Se le eccezioni sono poche e note, conviene nominarle subito dopo anziché sottintenderle.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-008",
@@ -875,7 +845,7 @@
         "{X} sembra suggerire che {Y}.",
         "{X} sembrano indicare che {Y}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-009",
@@ -902,7 +872,7 @@
       ],
       "registro": "formale-standard",
       "note": "La concessione di possibilità più leggera dell'italiano; regge il congiuntivo. Spesso prepara un «ma»: si concede la possibilità per poi ridimensionarla.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-010",
@@ -932,7 +902,7 @@
       ],
       "registro": "formale-standard",
       "note": "L'inciso scarica la responsabilità sull'evidenza disponibile («a quanto pare» = per quel che le fonti mostrano). In apertura di frase suona più giornalistico: meglio incastonato.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-011",
@@ -961,7 +931,7 @@
       "varianti": [
         "L'impressione è che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-012",
@@ -987,7 +957,7 @@
       ],
       "registro": "formale-standard",
       "note": "Doppio filtro: verbo di apparenza più condizionale. Un gradino sotto «sembra che»; per la versione con oggetto esplicito della cautela vedi «sembrerebbe lecito sostenere che».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-013",
@@ -1015,7 +985,7 @@
       ],
       "registro": "formale-standard",
       "note": "Annuncia una regola che tollera eccezioni senza elencarle. Se le eccezioni contano davvero, questa formula le nasconde: meglio «nella maggior parte dei casi» seguito dai controesempi.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-014",
@@ -1048,7 +1018,7 @@
       ],
       "registro": "formale-standard",
       "note": "Definizione dichiaratamente provvisoria: promette il raffinamento successivo, che deve poi arrivare. Tipica della prosa giuridica, dove la definizione si costruisce per approssimazioni successive.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-015",
@@ -1078,7 +1048,7 @@
       ],
       "registro": "formale-standard",
       "note": "Ammette il residuo senza rinunciare alla proposta: la lettura vale, ma non copre tutto. Rende di più se il residuo viene poi nominato, anche solo in nota.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-016",
@@ -1108,7 +1078,7 @@
       "varianti": [
         "Se ne deduce che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-017",
@@ -1139,7 +1109,7 @@
       "varianti": [
         "È possibile ipotizzare che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-018",
@@ -1170,7 +1140,7 @@
       "varianti": [
         "Salvo qualche eccezione, {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-019",
@@ -1196,7 +1166,7 @@
       ],
       "registro": "formale-standard",
       "note": "La più assertiva delle attenuazioni probabilistiche: dichiara il margine di dubbio e insieme lo dichiara piccolo. Non accostarla a dati quantificati, dove la probabilità va data in cifre.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-022",
@@ -1226,7 +1196,7 @@
       "varianti": [
         "È lecito supporre che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-attenuare-023",
@@ -1256,7 +1226,7 @@
       ],
       "registro": "formale-standard",
       "note": "Attenua rispetto al tempo, non ai dati: la conclusione può invecchiare, non è fragile. Utile su questioni in cui la letteratura o la normativa si muovono in fretta.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-interpretare-001",
@@ -1282,7 +1252,7 @@
       ],
       "registro": "formale-standard",
       "note": "«Il che» aggancia l'interpretazione a quanto appena detto; più discorsiva di «ciò significa». Adatta a esplicitare la portata di una norma, di un passo, di un risultato.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-interpretare-002",
@@ -1315,7 +1285,7 @@
       "varianti": [
         "{X} lascia supporre che {Y}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-interpretare-003",
@@ -1337,37 +1307,6 @@
         "qualsiasi"
       ],
       "ambito": [
-        "giurisprudenza",
-        "scienze-sociali"
-      ],
-      "tipo_testo": [
-        "articolo",
-        "tesi"
-      ],
-      "registro": "formale-standard",
-      "note": "Più impegnativa di «lascia intendere»: il dato spinge verso la conclusione. Il soggetto è sempre la prova, mai l'autore.",
-      "stato": "bozza"
-    },
-    {
-      "id": "int-interpretare-004",
-      "testo": "{X} è indice di {Y}.",
-      "variabili": [
-        {
-          "nome": "X",
-          "descrizione": "il dato letto come sintomo"
-        },
-        {
-          "nome": "Y",
-          "descrizione": "il fenomeno di cui è sintomo"
-        }
-      ],
-      "funzione": [
-        "interpretare-risultato"
-      ],
-      "sezione": [
-        "qualsiasi"
-      ],
-      "ambito": [
         "giurisprudenza"
       ],
       "tipo_testo": [
@@ -1375,8 +1314,8 @@
         "tesi"
       ],
       "registro": "formale-standard",
-      "note": "Legge il dato come sintomo; formula asciutta cara alla prosa giuridica. Regge gli elenchi: «è indice di un mutamento, di una fiducia...».",
-      "stato": "bozza"
+      "note": "Più impegnativa di «lascia intendere»: il dato spinge verso la conclusione. Il soggetto è sempre la prova, mai l'autore.",
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-001",
@@ -1402,7 +1341,7 @@
       ],
       "registro": "formale-standard",
       "note": "Regge il congiuntivo («non è un caso che conduca...»). Trasforma una coincidenza in indizio: il legame va poi argomentato, altrimenti è allusività a buon mercato.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-002",
@@ -1431,7 +1370,7 @@
       "varianti": [
         "Non v'è dubbio che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-003",
@@ -1457,7 +1396,7 @@
       ],
       "registro": "formale-standard",
       "note": "Chiude una concessione riportando il punto fermo: ciò che resta in piedi dopo le obiezioni appena riconosciute. Naturale dopo «pur», «sebbene», «nondimeno».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-004",
@@ -1483,7 +1422,7 @@
       ],
       "registro": "formale-standard",
       "note": "Dichiara l'ovvietà condivisa e insieme la mette agli atti. Usarla per ciò che il lettore concederebbe comunque, non per la tesi principale: quella va argomentata.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-005",
@@ -1509,7 +1448,7 @@
       ],
       "registro": "formale-standard",
       "note": "Riporta la discussione sul terreno fattuale dopo ipotesi o valutazioni divergenti; regge bene l'apertura di paragrafo. Spesso preceduta da una concessiva («che sia X o Y, sta di fatto che...»).",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-006",
@@ -1539,7 +1478,7 @@
       ],
       "registro": "formale-standard",
       "note": "Inciso enfatico, un gradino sopra «senza dubbio». Una sola occorrenza per testo: ripetuta, svaluta sé stessa.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "int-rafforzare-007",
@@ -1565,7 +1504,7 @@
       ],
       "registro": "formale-standard",
       "note": "Litote per necessità argomentativa: presenta la propria mossa come obbligata. Il doppio «non» è volutamente enfatico; in un testo piano meglio «occorre».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-concedere-001",
@@ -1596,7 +1535,7 @@
       ],
       "registro": "formale-standard",
       "note": "Bilancia due verità in tensione; il punto proprio va nel secondo membro, posizione naturalmente enfatica. Non usarla se i due lati non sono entrambi difendibili.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-concedere-002",
@@ -1630,7 +1569,7 @@
       "varianti": [
         "Se è vero che {X}, è anche vero che {Y}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-concedere-003",
@@ -1664,7 +1603,7 @@
       ],
       "registro": "formale-standard",
       "note": "Concessione in miniatura dentro la frase: nega un requisito atteso e afferma lo stesso. Il gerundio risparmia un'intera subordinata concessiva.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-concedere-004",
@@ -1694,7 +1633,7 @@
       ],
       "registro": "formale-alto",
       "note": "Somma «pur» ed «è però»: la concessione più cerimoniosa della famiglia. In un testo asciutto preferire «se è vero che..., è altrettanto vero che...».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-concedere-005",
@@ -1721,7 +1660,7 @@
       ],
       "registro": "formale-standard",
       "note": "Concede il punto prima della replica e regge il congiuntivo («che esista»). Se non segue una replica, non è una concessione: è una resa.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-obiettare-001",
@@ -1739,8 +1678,7 @@
         "qualsiasi"
       ],
       "ambito": [
-        "giurisprudenza",
-        "scienze-umane"
+        "generico"
       ],
       "tipo_testo": [
         "articolo",
@@ -1749,33 +1687,7 @@
       ],
       "registro": "formale-standard",
       "note": "Annuncia il secondo sguardo che corregge l'apparenza. Funziona dopo aver esposto con onestà la posizione da rivedere, non come scorciatoia per liquidarla.",
-      "stato": "bozza"
-    },
-    {
-      "id": "arg-obiettare-002",
-      "testo": "Tuttavia, le cose non stanno esattamente così: {X}.",
-      "variabili": [
-        {
-          "nome": "X",
-          "descrizione": "la correzione che si introduce"
-        }
-      ],
-      "funzione": [
-        "obiettare"
-      ],
-      "sezione": [
-        "qualsiasi"
-      ],
-      "ambito": [
-        "scienze-sociali"
-      ],
-      "tipo_testo": [
-        "articolo",
-        "tesi"
-      ],
-      "registro": "formale-standard",
-      "note": "Obiezione frontale con «esattamente» come ammortizzatore: non nega tutto, corregge. Le attestazioni vengono da una sola rivista: verificare in triage che non sia un tic d'autore.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "arg-obiettare-003",
@@ -1804,7 +1716,7 @@
       "varianti": [
         "Ciò però non significa che {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "chi-limiti-001",
@@ -1831,7 +1743,7 @@
       ],
       "registro": "formale-standard",
       "note": "Rinuncia dichiarata e cortese: ammette la questione, ne rinvia la trattazione. Se possibile indicare dove la sede sia (una nota, un altro lavoro), o suona elusiva.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "chi-sintesi-001",
@@ -1858,7 +1770,7 @@
       ],
       "registro": "formale-standard",
       "note": "Chiude una linea di ragionamento, non necessariamente il testo. Più conclusiva di «insomma», meno solenne di «in conclusione».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "chi-sintesi-002",
@@ -1886,7 +1798,7 @@
       ],
       "registro": "formale-standard",
       "note": "Da spendere una volta sola: dice al lettore che può rallentare. Se il testo ha già una sezione «Conclusioni», aprirla così è ridondante.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "chi-sintesi-003",
@@ -1913,7 +1825,7 @@
       ],
       "registro": "formale-standard",
       "note": "Ricapitolazione retrospettiva: arriva dopo l'elenco, non prima. L'inciso funziona anche a metà frase: «possiamo sottolineare – in estrema sintesi – ...».",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "chi-sintesi-004",
@@ -1940,7 +1852,7 @@
       ],
       "registro": "formale-standard",
       "note": "Trasforma il riepilogo in premessa: quanto detto diventa base per l'ultima mossa. Regge bene la proposta finale o la riformulazione della tesi.",
-      "stato": "bozza"
+      "stato": "verificata"
     },
     {
       "id": "chi-sintesi-005",
@@ -1970,7 +1882,7 @@
       "varianti": [
         "Come si è cercato di mettere in evidenza, {X}."
       ],
-      "stato": "bozza"
+      "stato": "verificata"
     }
   ]
 }

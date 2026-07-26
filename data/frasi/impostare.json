@@ -16,7 +16,8 @@
       "abstract"
     ],
     "ambito": [
-      "generico"
+      "giurisprudenza",
+      "scienze-umane"
     ],
     "tipo_testo": [
       "articolo",
@@ -38,7 +39,7 @@
         "frase": "Lasciando da parte la questione dei piaceri, il presente lavoro si propone di raggiungere un equilibrio analogo nel rapporto tra parti e intero, argomento estremamente significativo ora che nell'approccio alla temporalità narrativa stiamo volgendo da una trattazione empirica a una cogenza logica e teleologica."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "imp-obiettivo-002",
@@ -75,7 +76,7 @@
         "frase": "L'obiettivo è quello di attivare strategie di prevenzione a partire dal mondo giovanile, dalla famiglia alla scuola, all'università, alle istituzioni culturali extrascolastiche, agli spazi pubblici."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "imp-struttura-001",
@@ -111,7 +112,7 @@
         "frase": "Nelle pagine che seguono tratterò di un solo colore, il “rosso”."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "imp-struttura-002",
@@ -147,48 +148,7 @@
         "frase": "Come vedremo in seguito, il modello mediterraneo di welfare è caratterizzato dall'importanza della famiglia (fondamentalmente delle donne) per quel che concerne l'offerta di forme assistenziali."
       }
     ],
-    "stato": "bozza"
-  },
-  {
-    "id": "imp-struttura-003",
-    "testo": "{X}, come meglio si vedrà, {Y}.",
-    "variabili": [
-      {
-        "nome": "X",
-        "descrizione": "inizio dell'affermazione che l'inciso sospende"
-      },
-      {
-        "nome": "Y",
-        "descrizione": "seguito dell'affermazione"
-      }
-    ],
-    "funzione": [
-      "annunciare-struttura"
-    ],
-    "sezione": [
-      "qualsiasi"
-    ],
-    "ambito": [
-      "giurisprudenza",
-      "scienze-sociali"
-    ],
-    "tipo_testo": [
-      "articolo",
-      "tesi"
-    ],
-    "registro": "formale-standard",
-    "note": "Inciso prolettico: promette l'approfondimento senza interrompere l'argomentazione. «Meglio» presuppone che il punto sia già stato toccato di sfuggita.",
-    "esemplari": [
-      {
-        "articolo": "statoechiese/4760-4849",
-        "frase": "La distinzione formale tra funzionari pubblici e altri agenti del servizio pubblico amministrativo non è peraltro rilevante, dal momento che, come meglio si vedrà, gli aspetti della disciplina della funzione pubblica che toccano l'esercizio dell'obiezione di coscienza non si differenziano sostanzialmente per gli uni e per gli altri."
-      },
-      {
-        "articolo": "smp/10449-10446",
-        "frase": "I partiti italiani, e ancor più i partiti di massa, come meglio si vedrà nel corso del presente saggio, costituivano l'alfa e l'omega del processo politico, a qualunque livello esso venisse considerato: dalla formazione dei governi sino all'organizzazione della raccolta di firme nel più piccolo e sperduto dei paesi."
-      }
-    ],
-    "stato": "bozza"
+    "stato": "verificata"
   },
   {
     "id": "imp-struttura-004",
@@ -228,6 +188,6 @@
         "frase": "Il libro si articola in due parti."
       }
     ],
-    "stato": "bozza"
+    "stato": "verificata"
   }
 ]

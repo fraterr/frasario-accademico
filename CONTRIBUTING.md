@@ -29,8 +29,10 @@ Due divieti assoluti:
    curare.
 2. **Niente frasi generate in blocco da un modello linguistico.** Un LLM
    produce con facilità italiano accademico verosimile che nessuno scrive
-   davvero. L'automazione può proporre candidati in `bozza`; solo il giudizio
-   umano promuove a `verificata`.
+   davvero. Qualunque proposta — umana o automatica — entra solo se
+   attestata nel corpus; la promozione a `verificata` richiede il cancello
+   pieno documentato in `docs/metodo-fonti.md` (articoli reali distinti,
+   più riviste, esemplari con riempimenti diversi, forme distinte).
 
 ## Checklist di ammissione
 
