@@ -1,0 +1,7 @@
+# File mai pubblicati come asset del sito (Wrangler carica dal disco,
+# non da git: il .gitignore da solo non basta).
+# Il corpus non si ridistribuisce: vedi docs/metodo-fonti.md.
+corpus/
+.git/
+node_modules/
+.claude/
