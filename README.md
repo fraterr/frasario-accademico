@@ -11,10 +11,11 @@ Chi scrive una tesi o un articolo ha le idee; quello che spesso manca è il
 repertorio per incastonarle. Le guide universitarie italiane coprono le norme
 redazionali e non toccano la lingua: questo progetto copre la lingua.
 
-**Stato del progetto**: in costruzione. Le fondamenta del dato (schema,
-tassonomia, validazione, CI) sono pronte; le frasi presenti sono esempi in
-`bozza` che servono a esercitare la validazione. Il primo nucleo curato e il
-sito di consultazione arrivano nelle prossime fasi.
+**Stato del progetto**: 293 formule (42 funzioni su 44), tutte attestate nel
+corpus con il cancello documentato in `docs/metodo-fonti.md`. Il sito statico
+di consultazione è in `sito/` (nessuna dipendenza oltre a MiniSearch,
+vendorizzata): si serve la radice del repository con un qualsiasi server
+statico e si apre `/sito/`.
 
 ## Il dataset è il progetto
 

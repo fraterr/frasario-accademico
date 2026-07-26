@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frasario accademico italiano</title>
+<meta name="description" content="Formule per scrivere tesi e articoli accademici in italiano, estratte da riviste ad accesso aperto e cercabili per funzione retorica. Dataset aperto CC BY-SA 4.0.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%232244BB'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia,serif' fill='%23FFE45C' text-anchor='middle'%3E{x}%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<a class="salta" href="#risultati">Salta alle frasi</a>
+
+<header class="testata">
+  <div class="marchio">
+    <span class="slot-logo" aria-hidden="true">{X}</span>
+    <div>
+      <h1>Frasario accademico italiano</h1>
+      <p class="motto">Le formule per scrivere tesi e articoli, estratte da riviste accademiche reali. Cerca per quello che devi <em>fare</em>: attenuare, obiettare, concedere.</p>
+    </div>
+  </div>
+  <div class="cerca">
+    <input type="search" id="q" placeholder="Cerca una formula: «sembra», «obiezione», «in conclusione»…" aria-label="Cerca nel frasario" autocomplete="off">
+  </div>
+</header>
+
+<div class="colonne">
+  <nav class="funzioni" aria-label="Funzioni retoriche" id="nav-funzioni">
+    <!-- generata da app.js -->
+  </nav>
+
+  <main id="risultati">
+    <div class="filtri" role="group" aria-label="Filtri secondari">
+      <label>Sezione <select id="f-sezione"><option value="">tutte</option></select></label>
+      <label>Registro <select id="f-registro"><option value="">tutti</option></select></label>
+      <label>Tipo di testo <select id="f-tipo"><option value="">tutti</option></select></label>
+      <label>Ambito <select id="f-ambito"><option value="">tutti</option></select></label>
+      <label class="bozze-check"><input type="checkbox" id="f-bozze"> mostra anche le bozze</label>
+    </div>
+    <p class="stato-lista" aria-live="polite" id="stato-lista"></p>
+    <ol class="lista" id="lista"></ol>
+    <div class="vuoto" id="vuoto" hidden>
+      <p>Nessuna formula per questa combinazione. Prova a partire da una funzione:</p>
+      <div class="suggerimenti">
+        <button data-suggerisci="attenuare">Attenuare un'affermazione</button>
+        <button data-suggerisci="concedere">Concedere un punto</button>
+        <button data-suggerisci="sintetizzare">Tirare le fila</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<footer class="fondo">
+  <p><strong>Il dataset è il progetto.</strong> Tutte le frasi provengono da articoli reali ad accesso aperto (quattro riviste, ambiti diversi) e ogni formula è attestata in almeno tre articoli distinti. <a href="../data/frasario.json" download>Scarica il dataset completo</a> (JSON, licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it">CC BY-SA 4.0</a>).</p>
+  <p>Metodo, fonti e criteri: <a href="../docs/metodo-fonti.md">docs/metodo-fonti.md</a> · Contributi solo via pull request: <a href="../CONTRIBUTING.md">CONTRIBUTING.md</a> · Codice MIT.</p>
+  <p>Nessun cookie, nessun tracciamento, nessuna richiesta a server terzi.</p>
+</footer>
+
+<noscript>
+  <div class="no-js">
+    <p>La consultazione interattiva richiede JavaScript. I dati però restano tuoi comunque:</p>
+    <p><a href="../data/frasario.json">Scarica il dataset completo in JSON</a> — leggibile con qualsiasi editor o linguaggio.</p>
+  </div>
+</noscript>
+
+<script src="assets/minisearch.min.js"></script>
+<script src="ricerca.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
